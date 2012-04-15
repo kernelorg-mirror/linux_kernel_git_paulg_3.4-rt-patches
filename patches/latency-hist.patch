@@ -310,7 +310,7 @@ Index: linux-3.4/include/trace/events/latency_hist.h
 ===================================================================
 --- /dev/null
 +++ linux-3.4/include/trace/events/latency_hist.h
-@@ -0,0 +1,30 @@
+@@ -0,0 +1,29 @@
 +#ifndef _LATENCY_HIST_H
 +#define _LATENCY_HIST_H
 +
@@ -340,7 +340,6 @@ Index: linux-3.4/include/trace/events/latency_hist.h
 +}
 +
 +#endif /* _LATENCY_HIST_H */
-+
 Index: linux-3.4/kernel/hrtimer.c
 ===================================================================
 --- linux-3.4.orig/kernel/hrtimer.c

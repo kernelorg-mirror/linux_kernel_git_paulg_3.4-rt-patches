@@ -791,7 +791,7 @@ Index: linux-3.2/kernel/workqueue.c
  
 -	cpu_notifier(workqueue_cpu_callback, CPU_PRI_WORKQUEUE);
 +	cpu_notifier(workqueue_cpu_up_callback, CPU_PRI_WORKQUEUE_ACTIVE);
-+ 	hotcpu_notifier(workqueue_cpu_down_callback, CPU_PRI_WORKQUEUE_INACTIVE);
++	hotcpu_notifier(workqueue_cpu_down_callback, CPU_PRI_WORKQUEUE_INACTIVE);
  
  	/* initialize gcwqs */
  	for_each_gcwq_cpu(cpu) {
