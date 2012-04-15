@@ -1,5 +1,5 @@
-Subject: workqueue: Use get_cpu_light() in flush_gcwq()
 From: Yong Zhang <yong.zhang0@gmail.com>
+Subject: workqueue: Use get_cpu_light() in flush_gcwq()
 Date: Sun, 16 Oct 2011 18:56:46 +0800
 
 BUG: sleeping function called from invalid context at kernel/rtmutex.c:645

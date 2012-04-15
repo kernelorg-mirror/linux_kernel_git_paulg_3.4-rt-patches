@@ -1,5 +1,5 @@
-Subject: sched/rt: Fix wait_task_interactive() to test rt_spin_lock state
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: sched/rt: Fix wait_task_interactive() to test rt_spin_lock state
 Date: Thu, 01 Mar 2012 13:55:33 -0500
 
 The wait_task_interactive() will have a task sleep waiting for another

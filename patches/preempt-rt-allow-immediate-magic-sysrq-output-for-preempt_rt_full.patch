@@ -1,5 +1,5 @@
-Subject: sysrq: Allow immediate Magic SysRq output for PREEMPT_RT_FULL
 From: Frank Rowand <frank.rowand@am.sony.com>
+Subject: sysrq: Allow immediate Magic SysRq output for PREEMPT_RT_FULL
 Date: Fri, 23 Sep 2011 13:43:12 -0700
 
 Add a CONFIG option to allow the output from Magic SysRq to be output

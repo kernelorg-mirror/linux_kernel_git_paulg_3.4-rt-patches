@@ -1,5 +1,5 @@
-Subject: rcu: Make ksoftirqd do RCU quiescent states
 From: "Paul E. McKenney" <paulmck@linux.vnet.ibm.com>
+Subject: rcu: Make ksoftirqd do RCU quiescent states
 Date: Wed, 5 Oct 2011 11:45:18 -0700
 
 Implementing RCU-bh in terms of RCU-preempt makes the system vulnerable

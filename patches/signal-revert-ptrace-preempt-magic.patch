@@ -1,5 +1,5 @@
-Subject: signal-revert-ptrace-preempt-magic.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: signal-revert-ptrace-preempt-magic.patch
 Date: Wed, 21 Sep 2011 19:57:12 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

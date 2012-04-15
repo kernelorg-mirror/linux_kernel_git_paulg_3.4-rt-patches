@@ -1,5 +1,5 @@
-Subject: hotplug: Lightweight get online cpus
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: hotplug: Lightweight get online cpus
 Date: Wed, 15 Jun 2011 12:36:06 +0200
 
 get_online_cpus() is a heavy weight function which involves a global

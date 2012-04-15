@@ -1,5 +1,5 @@
-Subject: mips-enable-interrupts-in-signal.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: mips-enable-interrupts-in-signal.patch
 Date: Mon, 18 Jul 2011 21:32:10 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

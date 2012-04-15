@@ -1,5 +1,5 @@
-Subject: arm-omap-make-wakeupgen_lock-raw.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: arm-omap-make-wakeupgen_lock-raw.patch
 Date: Wed, 11 Apr 2012 11:26:38 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,9 +1,9 @@
-Subject: softirq: Fix unplug deadlock
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: softirq: Fix unplug deadlock
 Date: Fri, 30 Sep 2011 15:59:16 +0200
 
-Subject: [RT] softirq: Fix unplug deadlock
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: [RT] softirq: Fix unplug deadlock
 Date: Fri Sep 30 15:52:14 CEST 2011
 
 If ksoftirqd gets woken during hot-unplug, __thread_do_softirq() will

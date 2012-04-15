@@ -1,5 +1,5 @@
-Subject: kconfig-disable-a-few-options-rt.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: kconfig-disable-a-few-options-rt.patch
 Date: Sun, 24 Jul 2011 12:11:43 +0200
 
 Disable stuff which is known to have issues on RT

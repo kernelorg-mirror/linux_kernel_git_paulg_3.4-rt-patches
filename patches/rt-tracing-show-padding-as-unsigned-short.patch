@@ -1,5 +1,5 @@
-Subject: tracing: Show padding as unsigned short
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: tracing: Show padding as unsigned short
 Date: Wed, 16 Nov 2011 13:19:35 -0500
 
 RT added two bytes to trace migrate disable counting to the trace events

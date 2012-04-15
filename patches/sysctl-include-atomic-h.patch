@@ -1,5 +1,5 @@
-Subject: sysctl-include-fix.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sysctl-include-fix.patch
 Date: Mon, 14 Nov 2011 10:52:34 +0100
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

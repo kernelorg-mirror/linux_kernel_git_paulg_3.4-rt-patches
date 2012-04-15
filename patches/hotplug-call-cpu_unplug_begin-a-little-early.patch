@@ -1,5 +1,5 @@
-Subject: hotplug: Call cpu_unplug_begin() before DOWN_PREPARE
 From: Yong Zhang <yong.zhang0@gmail.com>
+Subject: hotplug: Call cpu_unplug_begin() before DOWN_PREPARE
 Date: Sun, 16 Oct 2011 18:56:44 +0800
 
 cpu_unplug_begin() should be called before CPU_DOWN_PREPARE, because

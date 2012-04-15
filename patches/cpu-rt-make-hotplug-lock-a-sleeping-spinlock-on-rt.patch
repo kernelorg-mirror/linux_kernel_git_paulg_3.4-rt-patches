@@ -1,5 +1,5 @@
-Subject: cpu: Make hotplug.lock a "sleeping" spinlock on RT
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: cpu: Make hotplug.lock a "sleeping" spinlock on RT
 Date: Fri, 02 Mar 2012 10:36:57 -0500
 
 Tasks can block on hotplug.lock in pin_current_cpu(), but their state

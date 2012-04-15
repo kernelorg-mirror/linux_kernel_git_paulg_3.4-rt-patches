@@ -1,5 +1,5 @@
-Subject: mm-slab-wrap-functions.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: mm-slab-wrap-functions.patch
 Date: Sat, 18 Jun 2011 19:44:43 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

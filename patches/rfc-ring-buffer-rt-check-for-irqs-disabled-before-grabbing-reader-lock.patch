@@ -1,5 +1,5 @@
-Subject: ring-buffer/rt: Check for irqs disabled before grabbing reader lock
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: ring-buffer/rt: Check for irqs disabled before grabbing reader lock
 Date: Thu, 01 Mar 2012 13:55:32 -0500
 
 In RT the reader lock is a mutex and we can not grab it when preemption is

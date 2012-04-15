@@ -1,5 +1,5 @@
-Subject: rtmutex-lock-killable.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rtmutex-lock-killable.patch
 Date: Thu, 09 Jun 2011 11:43:52 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: locking-various-init-fixes.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: locking-various-init-fixes.patch
 Date: Sun, 17 Jul 2011 21:25:03 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

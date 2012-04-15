@@ -1,5 +1,5 @@
-Subject: x86: crypto: Reduce preempt disabled regions
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: x86: crypto: Reduce preempt disabled regions
 Date: Mon, 14 Nov 2011 18:19:27 +0100
 
 Restrict the preempt disabled regions to the actual floating point

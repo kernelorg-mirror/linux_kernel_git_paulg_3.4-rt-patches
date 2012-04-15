@@ -1,5 +1,5 @@
-Subject: sched: ttwu: Return success when only changing the saved_state value
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sched: ttwu: Return success when only changing the saved_state value
 Date: Tue, 13 Dec 2011 21:42:19 +0100
 
 When a task blocks on a rt lock, it saves the current state in

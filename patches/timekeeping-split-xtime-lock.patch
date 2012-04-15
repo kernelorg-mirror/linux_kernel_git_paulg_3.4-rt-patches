@@ -1,5 +1,5 @@
-Subject: timekeeping: Split xtime_lock
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: timekeeping: Split xtime_lock
 Date: Thu, 01 Mar 2012 15:14:06 +0100
 
 xtime_lock is going to be split apart in mainline, so we can shorten

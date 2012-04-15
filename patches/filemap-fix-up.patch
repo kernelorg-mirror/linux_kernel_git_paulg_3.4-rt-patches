@@ -1,5 +1,5 @@
-Subject: filemap-fix-up.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: filemap-fix-up.patch
 Date: Fri, 17 Jun 2011 18:56:24 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

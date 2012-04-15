@@ -1,5 +1,5 @@
-Subject: timer: Fix hotplug for -rt
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: timer: Fix hotplug for -rt
 Date: Thu, 01 Mar 2012 13:55:28 -0500
 
 Revert the RT patch:

@@ -1,5 +1,5 @@
-Subject: localversion.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: localversion.patch
 Date: Fri, 08 Jul 2011 20:25:16 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

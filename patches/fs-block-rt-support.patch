@@ -1,5 +1,5 @@
-Subject: fs-block-rt-support.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: fs-block-rt-support.patch
 Date: Tue, 14 Jun 2011 17:05:09 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: net-wireless-warn-nort.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: net-wireless-warn-nort.patch
 Date: Thu, 21 Jul 2011 21:05:33 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

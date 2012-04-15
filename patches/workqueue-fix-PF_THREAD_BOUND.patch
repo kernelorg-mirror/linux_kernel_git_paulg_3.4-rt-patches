@@ -1,5 +1,5 @@
-Subject: workqueue: Fix PF_THREAD_BOUND abuse
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: workqueue: Fix PF_THREAD_BOUND abuse
 Date: Mon Oct 03 12:43:25 CEST 2011
 
 PF_THREAD_BOUND is set by kthread_bind() and means the thread is bound

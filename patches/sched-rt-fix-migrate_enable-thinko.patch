@@ -1,5 +1,5 @@
-Subject: sched, rt: Fix migrate_enable() thinko
 From: Mike Galbraith <efault@gmx.de>
+Subject: sched, rt: Fix migrate_enable() thinko
 Date: Tue, 23 Aug 2011 16:12:43 +0200
 
 Assigning mask = tsk_cpus_allowed(p) after p->migrate_disable = 0 ensures

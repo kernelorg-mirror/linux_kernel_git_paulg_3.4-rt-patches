@@ -1,5 +1,5 @@
-Subject: RCU: Force PREEMPT_RCU for PREEMPT-RT
 From: Ingo Molnar <mingo@elte.hu>
+Subject: RCU: Force PREEMPT_RCU for PREEMPT-RT
 Date: Fri, 3 Jul 2009 08:30:30 -0500
 
 PREEMPT_RT relies on PREEMPT_RCU - only allow RCU to be configured

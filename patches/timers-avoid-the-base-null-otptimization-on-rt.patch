@@ -1,5 +1,5 @@
-Subject: timers: Avoid the switch timers base set to NULL trick on RT
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: timers: Avoid the switch timers base set to NULL trick on RT
 Date: Thu, 21 Jul 2011 15:23:39 +0200
 
 On RT that code is preemptible, so we cannot assign NULL to timers

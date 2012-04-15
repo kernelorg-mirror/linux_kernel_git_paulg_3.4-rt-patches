@@ -1,5 +1,5 @@
-Subject: local-var.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: local-var.patch
 Date: Fri, 24 Jun 2011 18:40:37 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

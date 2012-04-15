@@ -1,5 +1,5 @@
-Subject: lockdep-rt.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: lockdep-rt.patch
 Date: Sun, 17 Jul 2011 18:51:23 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: mm-page-alloc-use-list-last-entry.patch
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: mm-page-alloc-use-list-last-entry.patch
 Date: Tue, 21 Jun 2011 11:24:35 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

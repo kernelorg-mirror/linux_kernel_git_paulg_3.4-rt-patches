@@ -1,5 +1,5 @@
-Subject: stomp-machine-raw-lock.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: stomp-machine-raw-lock.patch
 Date: Wed, 29 Jun 2011 11:01:51 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

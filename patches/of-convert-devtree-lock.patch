@@ -1,5 +1,5 @@
-Subject: of-convert-devtree-lock.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: of-convert-devtree-lock.patch
 Date: Mon, 21 Mar 2011 14:35:34 +0100
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

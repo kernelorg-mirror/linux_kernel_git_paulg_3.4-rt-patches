@@ -1,5 +1,5 @@
-Subject: dm: Make rt aware
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: dm: Make rt aware
 Date: Mon, 14 Nov 2011 23:06:09 +0100
 
 Use the BUG_ON_NORT variant for the irq_disabled() checks. RT has

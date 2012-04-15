@@ -1,5 +1,5 @@
-Subject: arm-enable-interrupts-in-signal-code.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: arm-enable-interrupts-in-signal-code.patch
 Date: Sat, 16 Jul 2011 16:27:13 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

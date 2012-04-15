@@ -1,5 +1,5 @@
-Subject: mm: raw_pagefault_disable
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: mm: raw_pagefault_disable
 Date: Fri Aug 05 17:16:58 CEST 2011
 
 Adding migrate_disable() to pagefault_disable() to preserve the

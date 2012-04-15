@@ -1,5 +1,5 @@
-Subject: workqueue-avoid-the-lock-in-cpu-dying.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: workqueue-avoid-the-lock-in-cpu-dying.patch
 Date: Fri, 24 Jun 2011 20:39:24 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

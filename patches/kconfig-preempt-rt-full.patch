@@ -1,5 +1,5 @@
-Subject: kconfig-preempt-rt-full.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: kconfig-preempt-rt-full.patch
 Date: Wed, 29 Jun 2011 14:58:57 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

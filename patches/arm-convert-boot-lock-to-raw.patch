@@ -1,5 +1,5 @@
-Subject: preempt-rt: Convert arm boot_lock to raw
 From: Frank Rowand <frank.rowand@am.sony.com>
+Subject: preempt-rt: Convert arm boot_lock to raw
 Date: Mon, 19 Sep 2011 14:51:14 -0700
 
 

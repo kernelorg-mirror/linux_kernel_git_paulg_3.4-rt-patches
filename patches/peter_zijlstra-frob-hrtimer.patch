@@ -1,5 +1,5 @@
-Subject: hrtimer: Don't call the timer handler from hrtimer_start
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: hrtimer: Don't call the timer handler from hrtimer_start
 Date: Fri Aug 12 17:39:54 CEST 2011
 
  [<ffffffff812de4a9>] __delay+0xf/0x11

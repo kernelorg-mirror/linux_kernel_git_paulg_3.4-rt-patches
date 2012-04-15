@@ -1,5 +1,5 @@
-Subject: rwsem-inlcude-fix.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rwsem-inlcude-fix.patch
 Date: Fri, 15 Jul 2011 21:24:27 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

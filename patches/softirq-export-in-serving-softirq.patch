@@ -1,5 +1,5 @@
-Subject: softirq: Export in_serving_softirq()
 From: John Kacur <jkacur@redhat.com>
+Subject: softirq: Export in_serving_softirq()
 Date: Mon, 14 Nov 2011 02:44:43 +0100
 
 ERROR: "in_serving_softirq" [net/sched/cls_cgroup.ko] undefined!

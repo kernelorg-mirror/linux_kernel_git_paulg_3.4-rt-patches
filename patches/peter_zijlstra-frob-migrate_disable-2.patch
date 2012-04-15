@@ -1,5 +1,5 @@
-Subject: sched: Generic migrate_disable
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: sched: Generic migrate_disable
 Date: Thu Aug 11 15:14:58 CEST 2011
 
 Make migrate_disable() be a preempt_disable() for !rt kernels. This

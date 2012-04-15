@@ -1,5 +1,5 @@
-Subject: ping-sysrq.patch
 From: Carsten Emde <C.Emde@osadl.org>
+Subject: ping-sysrq.patch
 Date: Tue, 19 Jul 2011 13:51:17 +0100
 
 There are (probably rare) situations when a system crashed and the system

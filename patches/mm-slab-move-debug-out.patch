@@ -1,5 +1,5 @@
-Subject: mm-slab-move-debug-out.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: mm-slab-move-debug-out.patch
 Date: Mon, 20 Jun 2011 10:42:04 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

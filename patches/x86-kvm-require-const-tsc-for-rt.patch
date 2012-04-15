@@ -1,5 +1,5 @@
-Subject: x86-kvm-require-const-tsc-for-rt.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: x86-kvm-require-const-tsc-for-rt.patch
 Date: Sun, 06 Nov 2011 12:26:18 +0100
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

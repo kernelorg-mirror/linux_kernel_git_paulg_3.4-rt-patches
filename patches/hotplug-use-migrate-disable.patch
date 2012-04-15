@@ -1,5 +1,5 @@
-Subject: hotplug-use-migrate-disable.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: hotplug-use-migrate-disable.patch
 Date: Sun, 17 Jul 2011 19:35:29 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: rt/rcutree: Move misplaced prototype
 From: Ingo Molnar <mingo@elte.hu>
+Subject: rt/rcutree: Move misplaced prototype
 Date: Wed Dec 14 12:51:28 CET 2011
 
 Fix this warning on x86 defconfig:

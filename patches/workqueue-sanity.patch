@@ -1,5 +1,5 @@
-Subject: workqueue: Fix cpuhotplug trainwreck
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: workqueue: Fix cpuhotplug trainwreck
 Date: Fri Sep 30 11:57:58 CEST 2011
 
 The current workqueue code does crazy stuff on cpu unplug, it relies on

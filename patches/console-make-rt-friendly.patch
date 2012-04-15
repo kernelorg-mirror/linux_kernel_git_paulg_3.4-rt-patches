@@ -1,5 +1,5 @@
-Subject: console-make-rt-friendly.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: console-make-rt-friendly.patch
 Date: Sun, 17 Jul 2011 22:43:07 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

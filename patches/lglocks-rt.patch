@@ -1,5 +1,5 @@
-Subject: lglocks-rt.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: lglocks-rt.patch
 Date: Wed, 15 Jun 2011 11:02:21 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

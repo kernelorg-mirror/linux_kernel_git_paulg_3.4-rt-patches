@@ -1,5 +1,5 @@
-Subject: rcu: Fix macro substitution for synchronize_rcu_bh() on RT
 From: John Kacur <jkacur@redhat.com>
+Subject: rcu: Fix macro substitution for synchronize_rcu_bh() on RT
 Date: Mon, 14 Nov 2011 02:44:42 +0100
 
 kernel/rcutorture.c:492: error: ‘synchronize_rcu_bh’ undeclared here (not in a function)

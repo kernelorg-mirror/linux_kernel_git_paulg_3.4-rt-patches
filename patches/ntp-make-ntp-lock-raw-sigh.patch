@@ -1,5 +1,5 @@
-Subject: ntp: Make ntp_lock raw.
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: ntp: Make ntp_lock raw.
 Date: Tue, 10 Apr 2012 11:14:55 +0200
 
 This needs to be revisited. Not sure whether we can avoid to make this

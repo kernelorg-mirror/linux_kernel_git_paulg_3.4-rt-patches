@@ -1,9 +1,9 @@
-Subject: ipc/sem: Rework semaphore wakeups
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: ipc/sem: Rework semaphore wakeups
 Date: Wed, 14 Sep 2011 11:57:04 +0200
 
-Subject: ipc/sem: Rework semaphore wakeups
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: ipc/sem: Rework semaphore wakeups
 Date: Tue Sep 13 15:09:40 CEST 2011
 
 Current sysv sems have a weird ass wakeup scheme that involves keeping

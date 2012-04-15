@@ -1,5 +1,5 @@
-Subject: sched-delay-put-task.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sched-delay-put-task.patch
 Date: Tue, 31 May 2011 16:59:16 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: sched: Distangle worker accounting from rq-%3Elock
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sched: Distangle worker accounting from rq-%3Elock
 Date: Wed, 22 Jun 2011 19:47:03 +0200
 
 The worker accounting for cpu bound workers is plugged into the core

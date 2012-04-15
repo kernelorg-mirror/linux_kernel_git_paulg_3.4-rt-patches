@@ -1,5 +1,5 @@
-Subject: mm, rt: kmap_atomic scheduling
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: mm, rt: kmap_atomic scheduling
 Date: Thu, 28 Jul 2011 10:43:51 +0200
 
 In fact, with migrate_disable() existing one could play games with

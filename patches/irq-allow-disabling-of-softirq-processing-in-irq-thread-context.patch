@@ -1,5 +1,5 @@
-Subject: genirq: Allow disabling of softirq processing in irq thread context
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: genirq: Allow disabling of softirq processing in irq thread context
 Date: Tue, 31 Jan 2012 13:01:27 +0100
 
 The processing of softirqs in irq thread context is a performance gain

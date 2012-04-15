@@ -1,5 +1,5 @@
-Subject: rtmutex-avoid-include-hell.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rtmutex-avoid-include-hell.patch
 Date: Wed, 29 Jun 2011 20:06:39 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

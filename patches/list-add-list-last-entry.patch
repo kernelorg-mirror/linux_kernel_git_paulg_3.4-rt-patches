@@ -1,5 +1,5 @@
-Subject: list-add-list-last-entry.patch
 From: Peter Zijlstra <peterz@infradead.org>
+Subject: list-add-list-last-entry.patch
 Date: Tue, 21 Jun 2011 11:22:36 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: hardirq.h: Define softirq_count() as OUL to kill build warning
 From: Yong Zhang <yong.zhang0@gmail.com>
+Subject: hardirq.h: Define softirq_count() as OUL to kill build warning
 Date: Thu, 13 Oct 2011 17:19:09 +0800
 
 kernel/lockdep.c: In function ‘print_bad_irq_dependency’:

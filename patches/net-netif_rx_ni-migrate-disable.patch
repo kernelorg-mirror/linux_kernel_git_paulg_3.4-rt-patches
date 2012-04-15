@@ -1,5 +1,5 @@
-Subject: net-netif_rx_ni-migrate-disable.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: net-netif_rx_ni-migrate-disable.patch
 Date: Sun, 17 Jul 2011 16:29:27 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

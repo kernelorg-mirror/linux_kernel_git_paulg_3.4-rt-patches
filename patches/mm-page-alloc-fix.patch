@@ -1,5 +1,5 @@
-Subject: mm-page-alloc-fix.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: mm-page-alloc-fix.patch
 Date: Thu, 21 Jul 2011 16:47:49 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

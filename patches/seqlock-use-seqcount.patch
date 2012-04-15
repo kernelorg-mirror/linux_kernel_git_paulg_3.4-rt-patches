@@ -1,5 +1,5 @@
-Subject: seqlock: Use seqcount
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: seqlock: Use seqcount
 Date: Sat, 16 Jul 2011 18:40:26 +0200
 
 No point in having different implementations for the same thing.

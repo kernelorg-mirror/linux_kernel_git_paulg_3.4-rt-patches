@@ -1,5 +1,5 @@
-Subject: rt-add-rt-to-mutex-headers.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rt-add-rt-to-mutex-headers.patch
 Date: Wed, 29 Jun 2011 20:56:22 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

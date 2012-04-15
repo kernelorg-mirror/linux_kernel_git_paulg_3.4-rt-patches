@@ -1,5 +1,5 @@
-Subject: radix-tree-rt-aware.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: radix-tree-rt-aware.patch
 Date: Sun, 17 Jul 2011 21:33:18 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,5 +1,5 @@
-Subject: latency-hist.patch
 From: Carsten Emde <C.Emde@osadl.org>
+Subject: latency-hist.patch
 Date: Tue, 19 Jul 2011 14:03:41 +0100
 
 This patch provides a recording mechanism to store data of potential

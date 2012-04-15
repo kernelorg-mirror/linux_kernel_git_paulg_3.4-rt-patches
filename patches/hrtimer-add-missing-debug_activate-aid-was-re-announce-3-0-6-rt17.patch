@@ -1,5 +1,5 @@
-Subject: hrtimer: Add missing debug_activate() aid [Was: Re: [ANNOUNCE] 3.0.6-rt17]
 From: Yong Zhang <yong.zhang0@gmail.com>
+Subject: hrtimer: Add missing debug_activate() aid [Was: Re: [ANNOUNCE] 3.0.6-rt17]
 Date: Thu, 13 Oct 2011 15:52:30 +0800
 
 On Fri, Oct 07, 2011 at 10:25:25AM -0700, Fernando Lopez-Lezcano wrote:

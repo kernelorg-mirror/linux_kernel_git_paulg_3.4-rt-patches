@@ -1,5 +1,5 @@
-Subject: sched: Disable CONFIG_RT_GROUP_SCHED on RT
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sched: Disable CONFIG_RT_GROUP_SCHED on RT
 Date: Mon, 18 Jul 2011 17:03:52 +0200
 
 Carsten reported problems when running:

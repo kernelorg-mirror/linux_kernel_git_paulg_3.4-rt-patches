@@ -1,5 +1,5 @@
-Subject: mm: pagefault_disabled()
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Subject: mm: pagefault_disabled()
 Date: Thu Aug 11 15:31:31 CEST 2011
 
 Wrap the test for pagefault_disabled() into a helper, this allows us

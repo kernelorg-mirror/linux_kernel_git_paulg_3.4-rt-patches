@@ -1,6 +1,6 @@
-Subject: sched: Have migrate_disable ignore bounded threads
-Date: Tue, 27 Sep 2011 08:40:25 -0400
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
+Date: Tue, 27 Sep 2011 08:40:25 -0400
+Subject: sched: Have migrate_disable ignore bounded threads
 
 Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Cc: Peter Zijlstra <peterz@infradead.org>

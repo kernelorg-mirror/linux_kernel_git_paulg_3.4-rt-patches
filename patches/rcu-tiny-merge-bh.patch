@@ -1,5 +1,5 @@
-Subject: rcu-more-fallout.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rcu-more-fallout.patch
 Date: Mon, 14 Nov 2011 10:57:54 +0100
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

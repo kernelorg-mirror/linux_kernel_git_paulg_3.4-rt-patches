@@ -1,5 +1,5 @@
-Subject: cpumask: Disable CONFIG_CPUMASK_OFFSTACK for RT
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: cpumask: Disable CONFIG_CPUMASK_OFFSTACK for RT
 Date: Wed, 14 Dec 2011 01:03:49 +0100
 
 We can't deal with the cpumask allocations which happen in atomic

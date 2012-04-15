@@ -1,5 +1,5 @@
-Subject: rcu: Fix build break
 From: John Kacur <jkacur@redhat.com>
+Subject: rcu: Fix build break
 Date: Fri, 13 Apr 2012 12:54:21 +0200
 
 A build break can occur with the following config options enabled

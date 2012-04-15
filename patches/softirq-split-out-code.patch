@@ -1,5 +1,5 @@
-Subject: softirq-split-out-code.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: softirq-split-out-code.patch
 Date: Tue, 28 Jun 2011 15:46:49 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

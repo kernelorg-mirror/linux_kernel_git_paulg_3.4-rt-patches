@@ -1,5 +1,5 @@
-Subject: ipc/mqueue: Add a critical section to avoid a deadlock
 From: KOBAYASHI Yoshitake <yoshitake.kobayashi@toshiba.co.jp>
+Subject: ipc/mqueue: Add a critical section to avoid a deadlock
 Date: Sat, 23 Jul 2011 11:57:36 +0900
 
 (Repost for v3.0-rt1 and changed the distination addreses)

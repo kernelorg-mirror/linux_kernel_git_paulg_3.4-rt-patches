@@ -1,5 +1,5 @@
-Subject: signal-fix-up-rcu-wreckage.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: signal-fix-up-rcu-wreckage.patch
 Date: Fri, 22 Jul 2011 08:07:08 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

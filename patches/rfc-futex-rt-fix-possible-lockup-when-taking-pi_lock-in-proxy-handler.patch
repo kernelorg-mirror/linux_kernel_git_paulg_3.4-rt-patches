@@ -1,5 +1,5 @@
-Subject: futex/rt: Fix possible lockup when taking pi_lock in proxy handler
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: futex/rt: Fix possible lockup when taking pi_lock in proxy handler
 Date: Thu, 01 Mar 2012 13:55:29 -0500
 
 When taking the pi_lock, we must disable interrupts because the

@@ -1,5 +1,5 @@
-Subject: add /sys/kernel/realtime entry
 From: Clark Williams <williams@redhat.com>
+Subject: add /sys/kernel/realtime entry
 Date: Sat Jul 30 21:55:53 2011 -0500
 
 Add a /sys/kernel entry to indicate that the kernel is a

@@ -1,5 +1,5 @@
-Subject: scsi-fcoe-rt-aware.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: scsi-fcoe-rt-aware.patch
 Date: Sat, 12 Nov 2011 14:00:48 +0100
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

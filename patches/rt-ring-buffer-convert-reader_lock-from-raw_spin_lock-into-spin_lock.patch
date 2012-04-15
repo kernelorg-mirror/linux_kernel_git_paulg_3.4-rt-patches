@@ -1,5 +1,5 @@
-Subject: ring-buffer: Convert reader_lock from raw_spin_lock into spin_lock
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: ring-buffer: Convert reader_lock from raw_spin_lock into spin_lock
 Date: Tue, 27 Sep 2011 13:56:50 -0400
 
 The reader_lock is mostly taken in normal context with interrupts enabled.

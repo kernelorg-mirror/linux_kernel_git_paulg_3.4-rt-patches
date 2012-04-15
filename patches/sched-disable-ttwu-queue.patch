@@ -1,5 +1,5 @@
-Subject: sched-disable-ttwu-queue.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: sched-disable-ttwu-queue.patch
 Date: Tue, 13 Sep 2011 16:42:35 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

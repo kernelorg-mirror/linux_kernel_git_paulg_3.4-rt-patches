@@ -1,5 +1,5 @@
-Subject: hotplug: sync_unplug: No "\n" in task name
 From: Yong Zhang <yong.zhang0@gmail.com>
+Subject: hotplug: sync_unplug: No "\n" in task name
 Date: Sun, 16 Oct 2011 18:56:43 +0800
 
 Otherwise the output will look a little odd.

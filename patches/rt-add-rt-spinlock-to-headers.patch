@@ -1,5 +1,5 @@
-Subject: rt-add-rt-spinlocks.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rt-add-rt-spinlocks.patch
 Date: Wed, 29 Jun 2011 19:43:35 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

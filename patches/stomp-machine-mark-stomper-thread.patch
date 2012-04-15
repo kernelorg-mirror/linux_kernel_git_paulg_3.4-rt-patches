@@ -1,5 +1,5 @@
-Subject: stomp-machine-mark-stomper-thread.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: stomp-machine-mark-stomper-thread.patch
 Date: Sun, 17 Jul 2011 19:53:19 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

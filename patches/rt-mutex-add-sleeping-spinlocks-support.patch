@@ -1,5 +1,5 @@
-Subject: rt-mutex-add-sleeping-spinlocks-support.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: rt-mutex-add-sleeping-spinlocks-support.patch
 Date: Fri, 10 Jun 2011 11:21:25 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

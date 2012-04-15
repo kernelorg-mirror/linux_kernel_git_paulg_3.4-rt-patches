@@ -1,5 +1,5 @@
-Subject: workqueue-use-get-cpu-light.patch
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: workqueue-use-get-cpu-light.patch
 Date: Sun, 17 Jul 2011 21:42:26 +0200
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

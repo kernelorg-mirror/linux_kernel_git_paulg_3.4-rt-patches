@@ -1,5 +1,5 @@
-Subject: lglock/rt: Use non-rt for_each_cpu() in -rt code
 From: Steven Rostedt <rostedt@goodmis.org>
+Subject: lglock/rt: Use non-rt for_each_cpu() in -rt code
 Date: Thu, 01 Mar 2012 13:55:30 -0500
 
 Currently the RT version of the lglocks() does a for_each_online_cpu()

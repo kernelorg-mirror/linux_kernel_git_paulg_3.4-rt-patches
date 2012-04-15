@@ -1,5 +1,5 @@
-Subject: block: Shorten interrupt disabled regions
 From: Thomas Gleixner <tglx@linutronix.de>
+Subject: block: Shorten interrupt disabled regions
 Date: Wed, 22 Jun 2011 19:47:02 +0200
 
 Moving the blk_sched_flush_plug() call out of the interrupt/preempt
