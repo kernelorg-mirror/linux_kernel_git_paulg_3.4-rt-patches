@@ -448,6 +448,7 @@ rcu-merge-rcu-bh-into-rcu-preempt-for-rt.patch
 rcu-fix-macro-substitution.patch
 rcu-tiny-merge-bh.patch
 patch-to-introduce-rcu-bh-qs-where-safe-from-softirq.patch
+rcutree-fix-v3-4-rc2-rt2-build-break.patch
 rt-rcutree-warn-fix.patch
 
 # LGLOCKS - lovely
@@ -574,8 +575,9 @@ rt-introduce-cpu-chill.patch
 fs-dcache-use-cpu-chill-in-trylock-loops.patch
 net-use-cpu-chill.patch
 
-# Enable full RT
 ntp-make-ntp-lock-raw-sigh.patch
+
+# Enable full RT
 kconfig-disable-a-few-options-rt.patch
 kconfig-preempt-rt-full.patch
 

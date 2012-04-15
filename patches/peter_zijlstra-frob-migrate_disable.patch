@@ -11,11 +11,11 @@ Link: http://lkml.kernel.org/n/tip-cbz6hkl5r5mvwtx5s3tor2y6@git.kernel.org
  kernel/sched/core.c |   24 ++++++++++++++++++++----
  1 file changed, 20 insertions(+), 4 deletions(-)
 
-Index: linux-3.2/kernel/sched/core.c
+Index: linux-3.4/kernel/sched/core.c
 ===================================================================
---- linux-3.2.orig/kernel/sched/core.c
-+++ linux-3.2/kernel/sched/core.c
-@@ -6319,7 +6319,19 @@ void migrate_disable(void)
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -5071,7 +5071,19 @@ void migrate_disable(void)
  		preempt_enable();
  		return;
  	}
@@ -36,7 +36,7 @@ Index: linux-3.2/kernel/sched/core.c
  	p->migrate_disable = 1;
  	mask = tsk_cpus_allowed(p);
  
-@@ -6330,7 +6342,7 @@ void migrate_disable(void)
+@@ -5082,7 +5094,7 @@ void migrate_disable(void)
  			p->sched_class->set_cpus_allowed(p, mask);
  		p->rt.nr_cpus_allowed = cpumask_weight(mask);
  	}
@@ -44,8 +44,8 @@ Index: linux-3.2/kernel/sched/core.c
 +	raw_spin_unlock_irqrestore(&rq->lock, flags);
  	preempt_enable();
  }
- EXPORT_SYMBOL_GPL(migrate_disable);
-@@ -6358,7 +6370,11 @@ void migrate_enable(void)
+ EXPORT_SYMBOL(migrate_disable);
+@@ -5110,7 +5122,11 @@ void migrate_enable(void)
  		return;
  	}
  
@@ -58,7 +58,7 @@ Index: linux-3.2/kernel/sched/core.c
  	p->migrate_disable = 0;
  	mask = tsk_cpus_allowed(p);
  
-@@ -6370,7 +6386,7 @@ void migrate_enable(void)
+@@ -5122,7 +5138,7 @@ void migrate_enable(void)
  		p->rt.nr_cpus_allowed = cpumask_weight(mask);
  	}
  

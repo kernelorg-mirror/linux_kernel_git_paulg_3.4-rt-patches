@@ -19,14 +19,14 @@ Link: http://lkml.kernel.org/r/20110927124422.779693167@goodmis.org
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 
 ---
- kernel/sched/core.c |  251 +++++++++++++++++++++++++++++----------------------------
+ kernel/sched/core.c |  251 +++++++++++++++++++++++++++-------------------------
  1 file changed, 132 insertions(+), 119 deletions(-)
 
-Index: linux-3.2/kernel/sched/core.c
+Index: linux-3.4/kernel/sched/core.c
 ===================================================================
---- linux-3.2.orig/kernel/sched/core.c
-+++ linux-3.2/kernel/sched/core.c
-@@ -4357,6 +4357,135 @@ static inline void schedule_debug(struct
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -3136,6 +3136,135 @@ static inline void schedule_debug(struct
  	schedstat_inc(this_rq(), sched_count);
  }
  
@@ -96,7 +96,7 @@ Index: linux-3.2/kernel/sched/core.c
 +	p->migrate_disable = 1;
 +	preempt_enable();
 +}
-+EXPORT_SYMBOL_GPL(migrate_disable);
++EXPORT_SYMBOL(migrate_disable);
 +
 +void migrate_enable(void)
 +{
@@ -153,7 +153,7 @@ Index: linux-3.2/kernel/sched/core.c
 +	unpin_current_cpu();
 +	preempt_enable();
 +}
-+EXPORT_SYMBOL_GPL(migrate_enable);
++EXPORT_SYMBOL(migrate_enable);
 +#else
 +static inline void update_migrate_disable(struct task_struct *p) { }
 +#define migrate_disabled_updated(p)		0
@@ -162,7 +162,7 @@ Index: linux-3.2/kernel/sched/core.c
  static void put_prev_task(struct rq *rq, struct task_struct *prev)
  {
  	if (prev->on_rq || rq->skip_clock_update < 0)
-@@ -4416,6 +4545,8 @@ need_resched:
+@@ -3195,6 +3324,8 @@ need_resched:
  
  	raw_spin_lock_irq(&rq->lock);
  
@@ -171,7 +171,7 @@ Index: linux-3.2/kernel/sched/core.c
  	switch_count = &prev->nivcsw;
  	if (prev->state && !(preempt_count() & PREEMPT_ACTIVE)) {
  		if (unlikely(signal_pending_state(prev->state, prev))) {
-@@ -6224,7 +6355,7 @@ static inline void sched_init_granularit
+@@ -4976,7 +5107,7 @@ void __cpuinit init_idle(struct task_str
  #ifdef CONFIG_SMP
  void do_set_cpus_allowed(struct task_struct *p, const struct cpumask *new_mask)
  {
@@ -180,7 +180,7 @@ Index: linux-3.2/kernel/sched/core.c
  		if (p->sched_class && p->sched_class->set_cpus_allowed)
  			p->sched_class->set_cpus_allowed(p, new_mask);
  		p->rt.nr_cpus_allowed = cpumask_weight(new_mask);
-@@ -6299,124 +6430,6 @@ out:
+@@ -5051,124 +5182,6 @@ out:
  }
  EXPORT_SYMBOL_GPL(set_cpus_allowed_ptr);
  
@@ -242,7 +242,7 @@ Index: linux-3.2/kernel/sched/core.c
 -	raw_spin_unlock_irqrestore(&rq->lock, flags);
 -	preempt_enable();
 -}
--EXPORT_SYMBOL_GPL(migrate_disable);
+-EXPORT_SYMBOL(migrate_disable);
 -
 -void migrate_enable(void)
 -{
@@ -299,7 +299,7 @@ Index: linux-3.2/kernel/sched/core.c
 -	unpin_current_cpu();
 -	preempt_enable();
 -}
--EXPORT_SYMBOL_GPL(migrate_enable);
+-EXPORT_SYMBOL(migrate_enable);
 -#endif /* CONFIG_PREEMPT_RT_FULL */
 -
  /*
