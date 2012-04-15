@@ -120,6 +120,7 @@ arm-convert-boot-lock-to-raw.patch
 # PREEMPT_ENABLE_NO_RESCHED
 
 # SIGNALS / POSIXTIMERS
+arm-omap-make-wakeupgen_lock-raw.patch
 signals-do-not-wake-self.patch
 posix-timers-no-broadcast.patch
 signals-allow-rt-tasks-to-cache-one-sigqueue-struct.patch
