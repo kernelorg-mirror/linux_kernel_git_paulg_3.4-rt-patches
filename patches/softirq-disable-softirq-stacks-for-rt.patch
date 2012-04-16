@@ -33,7 +33,7 @@ Index: linux-3.4/arch/powerpc/kernel/irq.c
  }
 +#endif
  
- irq_hw_number_t irqd_to_hwirq(struct irq_data *d)
+ irq_hw_number_t virq_to_hw(unsigned int virq)
  {
 Index: linux-3.4/arch/powerpc/kernel/misc_32.S
 ===================================================================
