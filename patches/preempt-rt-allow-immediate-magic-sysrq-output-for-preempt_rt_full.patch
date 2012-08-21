@@ -27,10 +27,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  lib/Kconfig.debug                           |   22 ++++++++++++++++++++++
  5 files changed, 54 insertions(+), 3 deletions(-)
 
-Index: linux-3.2/drivers/tty/serial/cpm_uart/cpm_uart_core.c
+Index: linux-3.4/drivers/tty/serial/cpm_uart/cpm_uart_core.c
 ===================================================================
---- linux-3.2.orig/drivers/tty/serial/cpm_uart/cpm_uart_core.c
-+++ linux-3.2/drivers/tty/serial/cpm_uart/cpm_uart_core.c
+--- linux-3.4.orig/drivers/tty/serial/cpm_uart/cpm_uart_core.c
++++ linux-3.4/drivers/tty/serial/cpm_uart/cpm_uart_core.c
 @@ -1226,7 +1226,7 @@ static void cpm_uart_console_write(struc
  {
  	struct uart_cpm_port *pinfo = &cpm_uart_ports[co->index];
@@ -40,11 +40,11 @@ Index: linux-3.2/drivers/tty/serial/cpm_uart/cpm_uart_core.c
  
  	if (unlikely(nolock)) {
  		local_irq_save(flags);
-Index: linux-3.2/drivers/tty/sysrq.c
+Index: linux-3.4/drivers/tty/sysrq.c
 ===================================================================
---- linux-3.2.orig/drivers/tty/sysrq.c
-+++ linux-3.2/drivers/tty/sysrq.c
-@@ -492,6 +492,23 @@ static void __sysrq_put_key_op(int key, 
+--- linux-3.4.orig/drivers/tty/sysrq.c
++++ linux-3.4/drivers/tty/sysrq.c
+@@ -495,6 +495,23 @@ static void __sysrq_put_key_op(int key, 
                  sysrq_key_table[i] = op_p;
  }
  
@@ -68,7 +68,7 @@ Index: linux-3.2/drivers/tty/sysrq.c
  void __handle_sysrq(int key, bool check_mask)
  {
  	struct sysrq_key_op *op_p;
-@@ -500,6 +517,9 @@ void __handle_sysrq(int key, bool check_
+@@ -503,6 +520,9 @@ void __handle_sysrq(int key, bool check_
  	unsigned long flags;
  
  	spin_lock_irqsave(&sysrq_key_table_lock, flags);
@@ -78,7 +78,7 @@ Index: linux-3.2/drivers/tty/sysrq.c
  	/*
  	 * Raise the apparent loglevel to maximum so that the sysrq header
  	 * is shown to provide the user with positive feedback.  We do not
-@@ -541,6 +561,9 @@ void __handle_sysrq(int key, bool check_
+@@ -544,6 +564,9 @@ void __handle_sysrq(int key, bool check_
  		printk("\n");
  		console_loglevel = orig_log_level;
  	}
@@ -88,10 +88,10 @@ Index: linux-3.2/drivers/tty/sysrq.c
  	spin_unlock_irqrestore(&sysrq_key_table_lock, flags);
  }
  
-Index: linux-3.2/include/linux/sysrq.h
+Index: linux-3.4/include/linux/sysrq.h
 ===================================================================
---- linux-3.2.orig/include/linux/sysrq.h
-+++ linux-3.2/include/linux/sysrq.h
+--- linux-3.4.orig/include/linux/sysrq.h
++++ linux-3.4/include/linux/sysrq.h
 @@ -38,6 +38,11 @@ struct sysrq_key_op {
  	int enable_mask;
  };
@@ -104,10 +104,10 @@ Index: linux-3.2/include/linux/sysrq.h
  #ifdef CONFIG_MAGIC_SYSRQ
  
  /* Generic SysRq interface -- you may call it from any device driver, supplying
-Index: linux-3.2/kernel/printk.c
+Index: linux-3.4/kernel/printk.c
 ===================================================================
---- linux-3.2.orig/kernel/printk.c
-+++ linux-3.2/kernel/printk.c
+--- linux-3.4.orig/kernel/printk.c
++++ linux-3.4/kernel/printk.c
 @@ -21,6 +21,7 @@
  #include <linux/tty.h>
  #include <linux/tty_driver.h>
@@ -116,7 +116,7 @@ Index: linux-3.2/kernel/printk.c
  #include <linux/init.h>
  #include <linux/jiffies.h>
  #include <linux/nmi.h>
-@@ -834,8 +835,8 @@ static int console_trylock_for_printk(un
+@@ -846,8 +847,8 @@ static int console_trylock_for_printk(un
  {
  	int retval = 0, wake = 0;
  #ifdef CONFIG_PREEMPT_RT_FULL
@@ -127,10 +127,10 @@ Index: linux-3.2/kernel/printk.c
  #else
  	int lock = 1;
  #endif
-Index: linux-3.2/lib/Kconfig.debug
+Index: linux-3.4/lib/Kconfig.debug
 ===================================================================
---- linux-3.2.orig/lib/Kconfig.debug
-+++ linux-3.2/lib/Kconfig.debug
+--- linux-3.4.orig/lib/Kconfig.debug
++++ linux-3.4/lib/Kconfig.debug
 @@ -62,6 +62,28 @@ config MAGIC_SYSRQ
  	  keys are documented in <file:Documentation/sysrq.txt>. Don't say Y
  	  unless you really know what this hack does.

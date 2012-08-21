@@ -37,7 +37,7 @@ Index: linux-3.4/kernel/sched/core.c
 ===================================================================
 --- linux-3.4.orig/kernel/sched/core.c
 +++ linux-3.4/kernel/sched/core.c
-@@ -7082,7 +7082,8 @@ void __init sched_init(void)
+@@ -7092,7 +7092,8 @@ void __init sched_init(void)
  #ifdef CONFIG_DEBUG_ATOMIC_SLEEP
  static inline int preempt_count_equals(int preempt_offset)
  {

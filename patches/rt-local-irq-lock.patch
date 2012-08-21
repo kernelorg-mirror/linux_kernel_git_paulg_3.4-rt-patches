@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/locallock.h |  230 ++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 230 insertions(+)
 
-Index: linux-3.2/include/linux/locallock.h
+Index: linux-3.4/include/linux/locallock.h
 ===================================================================
 --- /dev/null
-+++ linux-3.2/include/linux/locallock.h
++++ linux-3.4/include/linux/locallock.h
 @@ -0,0 +1,230 @@
 +#ifndef _LINUX_LOCALLOCK_H
 +#define _LINUX_LOCALLOCK_H

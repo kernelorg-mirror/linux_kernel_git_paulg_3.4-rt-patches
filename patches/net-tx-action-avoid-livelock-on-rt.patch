@@ -42,11 +42,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  net/core/dev.c |   32 +++++++++++++++++++++++++++++++-
  1 file changed, 31 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/net/core/dev.c
+Index: linux-3.4/net/core/dev.c
 ===================================================================
---- linux-3.2.orig/net/core/dev.c
-+++ linux-3.2/net/core/dev.c
-@@ -3044,6 +3044,36 @@ int netif_rx_ni(struct sk_buff *skb)
+--- linux-3.4.orig/net/core/dev.c
++++ linux-3.4/net/core/dev.c
+@@ -2996,6 +2996,36 @@ int netif_rx_ni(struct sk_buff *skb)
  }
  EXPORT_SYMBOL(netif_rx_ni);
  
@@ -83,7 +83,7 @@ Index: linux-3.2/net/core/dev.c
  static void net_tx_action(struct softirq_action *h)
  {
  	struct softnet_data *sd = &__get_cpu_var(softnet_data);
-@@ -3082,7 +3112,7 @@ static void net_tx_action(struct softirq
+@@ -3034,7 +3064,7 @@ static void net_tx_action(struct softirq
  			head = head->next_sched;
  
  			root_lock = qdisc_lock(q);

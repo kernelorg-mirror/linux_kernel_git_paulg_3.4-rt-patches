@@ -44,11 +44,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/trace/ring_buffer.c |  151 ++++++++++++++++++++++++---------------------
  1 file changed, 81 insertions(+), 70 deletions(-)
 
-Index: linux-3.2/kernel/trace/ring_buffer.c
+Index: linux-3.4/kernel/trace/ring_buffer.c
 ===================================================================
---- linux-3.2.orig/kernel/trace/ring_buffer.c
-+++ linux-3.2/kernel/trace/ring_buffer.c
-@@ -478,7 +478,7 @@ struct ring_buffer_per_cpu {
+--- linux-3.4.orig/kernel/trace/ring_buffer.c
++++ linux-3.4/kernel/trace/ring_buffer.c
+@@ -446,7 +446,7 @@ struct ring_buffer_per_cpu {
  	int				cpu;
  	atomic_t			record_disabled;
  	struct ring_buffer		*buffer;
@@ -57,7 +57,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	arch_spinlock_t			lock;
  	struct lock_class_key		lock_key;
  	struct list_head		*pages;
-@@ -1049,6 +1049,44 @@ static int rb_allocate_pages(struct ring
+@@ -1017,6 +1017,44 @@ static int rb_allocate_pages(struct ring
  	return -ENOMEM;
  }
  
@@ -102,7 +102,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  static struct ring_buffer_per_cpu *
  rb_allocate_cpu_buffer(struct ring_buffer *buffer, int cpu)
  {
-@@ -1064,7 +1102,7 @@ rb_allocate_cpu_buffer(struct ring_buffe
+@@ -1032,7 +1070,7 @@ rb_allocate_cpu_buffer(struct ring_buffe
  
  	cpu_buffer->cpu = cpu;
  	cpu_buffer->buffer = buffer;
@@ -111,7 +111,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	lockdep_set_class(&cpu_buffer->reader_lock, buffer->reader_lock_key);
  	cpu_buffer->lock = (arch_spinlock_t)__ARCH_SPIN_LOCK_UNLOCKED;
  
-@@ -1259,9 +1297,11 @@ rb_remove_pages(struct ring_buffer_per_c
+@@ -1227,9 +1265,11 @@ rb_remove_pages(struct ring_buffer_per_c
  {
  	struct buffer_page *bpage;
  	struct list_head *p;
@@ -124,7 +124,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	rb_head_page_deactivate(cpu_buffer);
  
  	for (i = 0; i < nr_pages; i++) {
-@@ -1279,7 +1319,7 @@ rb_remove_pages(struct ring_buffer_per_c
+@@ -1247,7 +1287,7 @@ rb_remove_pages(struct ring_buffer_per_c
  	rb_check_pages(cpu_buffer);
  
  out:
@@ -133,7 +133,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  }
  
  static void
-@@ -1288,9 +1328,11 @@ rb_insert_pages(struct ring_buffer_per_c
+@@ -1256,9 +1296,11 @@ rb_insert_pages(struct ring_buffer_per_c
  {
  	struct buffer_page *bpage;
  	struct list_head *p;
@@ -146,7 +146,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	rb_head_page_deactivate(cpu_buffer);
  
  	for (i = 0; i < nr_pages; i++) {
-@@ -1305,7 +1347,7 @@ rb_insert_pages(struct ring_buffer_per_c
+@@ -1273,7 +1315,7 @@ rb_insert_pages(struct ring_buffer_per_c
  	rb_check_pages(cpu_buffer);
  
  out:
@@ -155,7 +155,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  }
  
  /**
-@@ -2689,7 +2731,7 @@ unsigned long ring_buffer_oldest_event_t
+@@ -2714,7 +2756,7 @@ unsigned long ring_buffer_oldest_event_t
  		return 0;
  
  	cpu_buffer = buffer->buffers[cpu];
@@ -164,7 +164,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	/*
  	 * if the tail is on reader_page, oldest time stamp is on the reader
  	 * page
-@@ -2699,7 +2741,7 @@ unsigned long ring_buffer_oldest_event_t
+@@ -2724,7 +2766,7 @@ unsigned long ring_buffer_oldest_event_t
  	else
  		bpage = rb_set_head_page(cpu_buffer);
  	ret = bpage->page->time_stamp;
@@ -173,7 +173,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	return ret;
  }
-@@ -2863,15 +2905,16 @@ void ring_buffer_iter_reset(struct ring_
+@@ -2888,15 +2930,16 @@ void ring_buffer_iter_reset(struct ring_
  {
  	struct ring_buffer_per_cpu *cpu_buffer;
  	unsigned long flags;
@@ -192,7 +192,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  }
  EXPORT_SYMBOL_GPL(ring_buffer_iter_reset);
  
-@@ -3289,21 +3332,6 @@ rb_iter_peek(struct ring_buffer_iter *it
+@@ -3314,21 +3357,6 @@ rb_iter_peek(struct ring_buffer_iter *it
  }
  EXPORT_SYMBOL_GPL(ring_buffer_iter_peek);
  
@@ -214,7 +214,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  /**
   * ring_buffer_peek - peek at the next event to be read
   * @buffer: The ring buffer to read
-@@ -3321,22 +3349,17 @@ ring_buffer_peek(struct ring_buffer *buf
+@@ -3346,22 +3374,17 @@ ring_buffer_peek(struct ring_buffer *buf
  	struct ring_buffer_per_cpu *cpu_buffer = buffer->buffers[cpu];
  	struct ring_buffer_event *event;
  	unsigned long flags;
@@ -240,7 +240,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	if (event && event->type_len == RINGBUF_TYPE_PADDING)
  		goto again;
-@@ -3358,11 +3381,12 @@ ring_buffer_iter_peek(struct ring_buffer
+@@ -3383,11 +3406,12 @@ ring_buffer_iter_peek(struct ring_buffer
  	struct ring_buffer_per_cpu *cpu_buffer = iter->cpu_buffer;
  	struct ring_buffer_event *event;
  	unsigned long flags;
@@ -255,7 +255,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	if (event && event->type_len == RINGBUF_TYPE_PADDING)
  		goto again;
-@@ -3388,9 +3412,7 @@ ring_buffer_consume(struct ring_buffer *
+@@ -3413,9 +3437,7 @@ ring_buffer_consume(struct ring_buffer *
  	struct ring_buffer_per_cpu *cpu_buffer;
  	struct ring_buffer_event *event = NULL;
  	unsigned long flags;
@@ -266,7 +266,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
   again:
  	/* might be called in atomic */
-@@ -3400,9 +3422,7 @@ ring_buffer_consume(struct ring_buffer *
+@@ -3425,9 +3447,7 @@ ring_buffer_consume(struct ring_buffer *
  		goto out;
  
  	cpu_buffer = buffer->buffers[cpu];
@@ -277,7 +277,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	event = rb_buffer_peek(cpu_buffer, ts, lost_events);
  	if (event) {
-@@ -3410,9 +3430,8 @@ ring_buffer_consume(struct ring_buffer *
+@@ -3435,9 +3455,8 @@ ring_buffer_consume(struct ring_buffer *
  		rb_advance_reader(cpu_buffer);
  	}
  
@@ -289,7 +289,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
   out:
  	preempt_enable();
-@@ -3497,17 +3516,18 @@ ring_buffer_read_start(struct ring_buffe
+@@ -3522,17 +3541,18 @@ ring_buffer_read_start(struct ring_buffe
  {
  	struct ring_buffer_per_cpu *cpu_buffer;
  	unsigned long flags;
@@ -310,7 +310,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  }
  EXPORT_SYMBOL_GPL(ring_buffer_read_start);
  
-@@ -3541,8 +3561,9 @@ ring_buffer_read(struct ring_buffer_iter
+@@ -3566,8 +3586,9 @@ ring_buffer_read(struct ring_buffer_iter
  	struct ring_buffer_event *event;
  	struct ring_buffer_per_cpu *cpu_buffer = iter->cpu_buffer;
  	unsigned long flags;
@@ -321,7 +321,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
   again:
  	event = rb_iter_peek(iter, ts);
  	if (!event)
-@@ -3553,7 +3574,7 @@ ring_buffer_read(struct ring_buffer_iter
+@@ -3578,7 +3599,7 @@ ring_buffer_read(struct ring_buffer_iter
  
  	rb_advance_iter(iter);
   out:
@@ -330,7 +330,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	return event;
  }
-@@ -3618,13 +3639,14 @@ void ring_buffer_reset_cpu(struct ring_b
+@@ -3643,13 +3664,14 @@ void ring_buffer_reset_cpu(struct ring_b
  {
  	struct ring_buffer_per_cpu *cpu_buffer = buffer->buffers[cpu];
  	unsigned long flags;
@@ -346,7 +346,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	if (RB_WARN_ON(cpu_buffer, local_read(&cpu_buffer->committing)))
  		goto out;
-@@ -3636,7 +3658,7 @@ void ring_buffer_reset_cpu(struct ring_b
+@@ -3661,7 +3683,7 @@ void ring_buffer_reset_cpu(struct ring_b
  	arch_spin_unlock(&cpu_buffer->lock);
  
   out:
@@ -355,7 +355,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	atomic_dec(&cpu_buffer->record_disabled);
  }
-@@ -3663,22 +3685,16 @@ int ring_buffer_empty(struct ring_buffer
+@@ -3688,22 +3710,16 @@ int ring_buffer_empty(struct ring_buffer
  {
  	struct ring_buffer_per_cpu *cpu_buffer;
  	unsigned long flags;
@@ -381,7 +381,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  		if (!ret)
  			return 0;
-@@ -3697,22 +3713,16 @@ int ring_buffer_empty_cpu(struct ring_bu
+@@ -3722,22 +3738,16 @@ int ring_buffer_empty_cpu(struct ring_bu
  {
  	struct ring_buffer_per_cpu *cpu_buffer;
  	unsigned long flags;
@@ -407,7 +407,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	return ret;
  }
-@@ -3887,6 +3897,7 @@ int ring_buffer_read_page(struct ring_bu
+@@ -3912,6 +3922,7 @@ int ring_buffer_read_page(struct ring_bu
  	unsigned int commit;
  	unsigned int read;
  	u64 save_timestamp;
@@ -415,7 +415,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  	int ret = -1;
  
  	if (!cpumask_test_cpu(cpu, buffer->cpumask))
-@@ -3908,7 +3919,7 @@ int ring_buffer_read_page(struct ring_bu
+@@ -3933,7 +3944,7 @@ int ring_buffer_read_page(struct ring_bu
  	if (!bpage)
  		goto out;
  
@@ -424,7 +424,7 @@ Index: linux-3.2/kernel/trace/ring_buffer.c
  
  	reader = rb_get_reader_page(cpu_buffer);
  	if (!reader)
-@@ -4032,7 +4043,7 @@ int ring_buffer_read_page(struct ring_bu
+@@ -4057,7 +4068,7 @@ int ring_buffer_read_page(struct ring_bu
  		memset(&bpage->data[commit], 0, BUF_PAGE_SIZE - commit);
  
   out_unlock:

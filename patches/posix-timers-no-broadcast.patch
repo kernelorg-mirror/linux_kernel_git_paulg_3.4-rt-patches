@@ -11,10 +11,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/posix-timers.c |    4 +++-
  1 file changed, 3 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/posix-timers.c
+Index: linux-3.4/kernel/posix-timers.c
 ===================================================================
---- linux-3.2.orig/kernel/posix-timers.c
-+++ linux-3.2/kernel/posix-timers.c
+--- linux-3.4.orig/kernel/posix-timers.c
++++ linux-3.4/kernel/posix-timers.c
 @@ -439,6 +439,7 @@ static enum hrtimer_restart posix_timer_
  static struct pid *good_sigevent(sigevent_t * event)
  {

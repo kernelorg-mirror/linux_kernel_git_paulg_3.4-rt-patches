@@ -12,11 +12,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/sched/core.c |   14 +++++---------
  1 file changed, 5 insertions(+), 9 deletions(-)
 
-Index: linux-3.2/kernel/sched/core.c
+Index: linux-3.4/kernel/sched/core.c
 ===================================================================
---- linux-3.2.orig/kernel/sched/core.c
-+++ linux-3.2/kernel/sched/core.c
-@@ -4385,16 +4385,12 @@ static inline void update_migrate_disabl
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -3164,16 +3164,12 @@ static inline void update_migrate_disabl
  	 */
  	mask = tsk_cpus_allowed(p);
  

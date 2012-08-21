@@ -10,11 +10,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/arm/kernel/perf_event.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/arch/arm/kernel/perf_event.c
+Index: linux-3.4/arch/arm/kernel/perf_event.c
 ===================================================================
---- linux-3.2.orig/arch/arm/kernel/perf_event.c
-+++ linux-3.2/arch/arm/kernel/perf_event.c
-@@ -441,7 +441,7 @@ armpmu_reserve_hardware(struct arm_pmu *
+--- linux-3.4.orig/arch/arm/kernel/perf_event.c
++++ linux-3.4/arch/arm/kernel/perf_event.c
+@@ -433,7 +433,7 @@ armpmu_reserve_hardware(struct arm_pmu *
  		}
  
  		err = request_irq(irq, handle_irq,

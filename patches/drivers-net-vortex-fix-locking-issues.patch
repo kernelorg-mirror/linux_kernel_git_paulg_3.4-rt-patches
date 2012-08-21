@@ -17,10 +17,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 
 Signed-off-by: Ingo Molnar <mingo@elte.hu>
 
-Index: linux-3.2/drivers/net/ethernet/3com/3c59x.c
+Index: linux-3.4/drivers/net/ethernet/3com/3c59x.c
 ===================================================================
---- linux-3.2.orig/drivers/net/ethernet/3com/3c59x.c
-+++ linux-3.2/drivers/net/ethernet/3com/3c59x.c
+--- linux-3.4.orig/drivers/net/ethernet/3com/3c59x.c
++++ linux-3.4/drivers/net/ethernet/3com/3c59x.c
 @@ -843,9 +843,9 @@ static void poll_vortex(struct net_devic
  {
  	struct vortex_private *vp = netdev_priv(dev);
@@ -33,7 +33,7 @@ Index: linux-3.2/drivers/net/ethernet/3com/3c59x.c
  }
  #endif
  
-@@ -1921,12 +1921,12 @@ static void vortex_tx_timeout(struct net
+@@ -1920,12 +1920,12 @@ static void vortex_tx_timeout(struct net
  			 * Block interrupts because vortex_interrupt does a bare spin_lock()
  			 */
  			unsigned long flags;

@@ -24,7 +24,7 @@ Index: linux-3.4/net/core/dev.c
 ===================================================================
 --- linux-3.4.orig/net/core/dev.c
 +++ linux-3.4/net/core/dev.c
-@@ -2968,7 +2968,7 @@ int netif_rx_ni(struct sk_buff *skb)
+@@ -2989,7 +2989,7 @@ int netif_rx_ni(struct sk_buff *skb)
  	preempt_disable();
  	err = netif_rx(skb);
  	if (local_softirq_pending())

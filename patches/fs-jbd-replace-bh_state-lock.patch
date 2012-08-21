@@ -13,10 +13,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/jbd_common.h  |   24 ++++++++++++++++++++++++
  2 files changed, 34 insertions(+)
 
-Index: linux-3.2/include/linux/buffer_head.h
+Index: linux-3.4/include/linux/buffer_head.h
 ===================================================================
---- linux-3.2.orig/include/linux/buffer_head.h
-+++ linux-3.2/include/linux/buffer_head.h
+--- linux-3.4.orig/include/linux/buffer_head.h
++++ linux-3.4/include/linux/buffer_head.h
 @@ -74,6 +74,11 @@ struct buffer_head {
  	atomic_t b_count;		/* users using this buffer_head */
  #ifdef CONFIG_PREEMPT_RT_BASE
@@ -41,10 +41,10 @@ Index: linux-3.2/include/linux/buffer_head.h
  #endif
  }
  
-Index: linux-3.2/include/linux/jbd_common.h
+Index: linux-3.4/include/linux/jbd_common.h
 ===================================================================
---- linux-3.2.orig/include/linux/jbd_common.h
-+++ linux-3.2/include/linux/jbd_common.h
+--- linux-3.4.orig/include/linux/jbd_common.h
++++ linux-3.4/include/linux/jbd_common.h
 @@ -37,32 +37,56 @@ static inline struct journal_head *bh2jh
  
  static inline void jbd_lock_bh_state(struct buffer_head *bh)

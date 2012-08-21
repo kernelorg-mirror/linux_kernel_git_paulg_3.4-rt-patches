@@ -42,7 +42,7 @@ Index: linux-3.4/include/linux/irq.h
 ===================================================================
 --- linux-3.4.orig/include/linux/irq.h
 +++ linux-3.4/include/linux/irq.h
-@@ -67,6 +67,7 @@ typedef	void (*irq_preflow_handler_t)(st
+@@ -73,6 +73,7 @@ typedef	void (*irq_preflow_handler_t)(st
   * IRQ_MOVE_PCNTXT		- Interrupt can be migrated from process context
   * IRQ_NESTED_TRHEAD		- Interrupt nests into another thread
   * IRQ_PER_CPU_DEVID		- Dev_id is a per-cpu variable
@@ -50,7 +50,7 @@ Index: linux-3.4/include/linux/irq.h
   */
  enum {
  	IRQ_TYPE_NONE		= 0x00000000,
-@@ -90,12 +91,14 @@ enum {
+@@ -97,12 +98,14 @@ enum {
  	IRQ_NESTED_THREAD	= (1 << 15),
  	IRQ_NOTHREAD		= (1 << 16),
  	IRQ_PER_CPU_DEVID	= (1 << 17),

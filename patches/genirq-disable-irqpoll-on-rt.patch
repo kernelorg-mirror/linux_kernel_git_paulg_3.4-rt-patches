@@ -11,10 +11,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/irq/spurious.c |   10 ++++++++++
  1 file changed, 10 insertions(+)
 
-Index: linux-3.2/kernel/irq/spurious.c
+Index: linux-3.4/kernel/irq/spurious.c
 ===================================================================
---- linux-3.2.orig/kernel/irq/spurious.c
-+++ linux-3.2/kernel/irq/spurious.c
+--- linux-3.4.orig/kernel/irq/spurious.c
++++ linux-3.4/kernel/irq/spurious.c
 @@ -341,6 +341,11 @@ MODULE_PARM_DESC(noirqdebug, "Disable ir
  
  static int __init irqfixup_setup(char *str)

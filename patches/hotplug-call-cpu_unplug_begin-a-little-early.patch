@@ -25,11 +25,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/cpu.c |   16 +++++++---------
  1 file changed, 7 insertions(+), 9 deletions(-)
 
-Index: linux-3.2/kernel/cpu.c
+Index: linux-3.4/kernel/cpu.c
 ===================================================================
---- linux-3.2.orig/kernel/cpu.c
-+++ linux-3.2/kernel/cpu.c
-@@ -338,22 +338,20 @@ static int __ref _cpu_down(unsigned int 
+--- linux-3.4.orig/kernel/cpu.c
++++ linux-3.4/kernel/cpu.c
+@@ -337,22 +337,20 @@ static int __ref _cpu_down(unsigned int 
  		return -EBUSY;
  	}
  

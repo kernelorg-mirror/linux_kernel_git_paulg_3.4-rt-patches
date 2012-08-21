@@ -38,11 +38,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  mm/slab.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/mm/slab.c
+Index: linux-3.4/mm/slab.c
 ===================================================================
---- linux-3.2.orig/mm/slab.c
-+++ linux-3.2/mm/slab.c
-@@ -2573,7 +2573,7 @@ static void __do_drain(void *arg, unsign
+--- linux-3.4.orig/mm/slab.c
++++ linux-3.4/mm/slab.c
+@@ -2638,7 +2638,7 @@ static void __do_drain(void *arg, unsign
  	struct array_cache *ac;
  	int node = cpu_to_mem(cpu);
  

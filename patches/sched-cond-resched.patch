@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/sched/core.c |   14 +++++++++++---
  1 file changed, 11 insertions(+), 3 deletions(-)
 
-Index: linux-3.2/kernel/sched/core.c
+Index: linux-3.4/kernel/sched/core.c
 ===================================================================
---- linux-3.2.orig/kernel/sched/core.c
-+++ linux-3.2/kernel/sched/core.c
-@@ -5775,9 +5775,17 @@ static inline int should_resched(void)
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -4554,9 +4554,17 @@ static inline int should_resched(void)
  
  static void __cond_resched(void)
  {

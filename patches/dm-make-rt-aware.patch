@@ -13,10 +13,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  drivers/md/dm.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/drivers/md/dm.c
+Index: linux-3.4/drivers/md/dm.c
 ===================================================================
---- linux-3.2.orig/drivers/md/dm.c
-+++ linux-3.2/drivers/md/dm.c
+--- linux-3.4.orig/drivers/md/dm.c
++++ linux-3.4/drivers/md/dm.c
 @@ -1648,14 +1648,14 @@ static void dm_request_fn(struct request
  		if (map_request(ti, clone, md))
  			goto requeued;

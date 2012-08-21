@@ -215,7 +215,7 @@ Index: linux-3.4/kernel/rcutree.c
  
  /*
   * Record the number of times rcutorture tests have been initiated and
-@@ -1885,6 +1889,7 @@ void call_rcu_sched(struct rcu_head *hea
+@@ -1884,6 +1888,7 @@ void call_rcu_sched(struct rcu_head *hea
  }
  EXPORT_SYMBOL_GPL(call_rcu_sched);
  
@@ -223,7 +223,7 @@ Index: linux-3.4/kernel/rcutree.c
  /*
   * Queue an RCU callback for invocation after a quicker grace period.
   */
-@@ -1893,6 +1898,7 @@ void call_rcu_bh(struct rcu_head *head, 
+@@ -1892,6 +1897,7 @@ void call_rcu_bh(struct rcu_head *head, 
  	__call_rcu(head, func, &rcu_bh_state, 0);
  }
  EXPORT_SYMBOL_GPL(call_rcu_bh);
@@ -231,7 +231,7 @@ Index: linux-3.4/kernel/rcutree.c
  
  /**
   * synchronize_sched - wait until an rcu-sched grace period has elapsed.
-@@ -1929,6 +1935,7 @@ void synchronize_sched(void)
+@@ -1928,6 +1934,7 @@ void synchronize_sched(void)
  }
  EXPORT_SYMBOL_GPL(synchronize_sched);
  
@@ -239,7 +239,7 @@ Index: linux-3.4/kernel/rcutree.c
  /**
   * synchronize_rcu_bh - wait until an rcu_bh grace period has elapsed.
   *
-@@ -1949,6 +1956,7 @@ void synchronize_rcu_bh(void)
+@@ -1948,6 +1955,7 @@ void synchronize_rcu_bh(void)
  	wait_rcu_gp(call_rcu_bh);
  }
  EXPORT_SYMBOL_GPL(synchronize_rcu_bh);
@@ -247,7 +247,7 @@ Index: linux-3.4/kernel/rcutree.c
  
  static atomic_t sync_sched_expedited_started = ATOMIC_INIT(0);
  static atomic_t sync_sched_expedited_done = ATOMIC_INIT(0);
-@@ -2224,6 +2232,7 @@ static void _rcu_barrier(struct rcu_stat
+@@ -2223,6 +2231,7 @@ static void _rcu_barrier(struct rcu_stat
  	mutex_unlock(&rcu_barrier_mutex);
  }
  
@@ -255,7 +255,7 @@ Index: linux-3.4/kernel/rcutree.c
  /**
   * rcu_barrier_bh - Wait until all in-flight call_rcu_bh() callbacks complete.
   */
-@@ -2232,6 +2241,7 @@ void rcu_barrier_bh(void)
+@@ -2231,6 +2240,7 @@ void rcu_barrier_bh(void)
  	_rcu_barrier(&rcu_bh_state, call_rcu_bh);
  }
  EXPORT_SYMBOL_GPL(rcu_barrier_bh);

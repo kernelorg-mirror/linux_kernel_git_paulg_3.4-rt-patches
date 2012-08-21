@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  net/core/dev.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/net/core/dev.c
+Index: linux-3.4/net/core/dev.c
 ===================================================================
---- linux-3.2.orig/net/core/dev.c
-+++ linux-3.2/net/core/dev.c
-@@ -3034,11 +3034,11 @@ int netif_rx_ni(struct sk_buff *skb)
+--- linux-3.4.orig/net/core/dev.c
++++ linux-3.4/net/core/dev.c
+@@ -2986,11 +2986,11 @@ int netif_rx_ni(struct sk_buff *skb)
  {
  	int err;
  

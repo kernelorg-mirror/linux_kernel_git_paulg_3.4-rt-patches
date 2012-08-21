@@ -34,14 +34,14 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 Link: http://lkml.kernel.org/n/tip-wbot4vsmwhi8vmbf83hsclk6@git.kernel.org
 ---
  include/linux/sched.h |    3 +++
- kernel/sched/core.c        |   21 +++++++++++++++++++++
+ kernel/sched/core.c   |   21 +++++++++++++++++++++
  2 files changed, 24 insertions(+)
 
-Index: linux-3.2/include/linux/sched.h
+Index: linux-3.4/include/linux/sched.h
 ===================================================================
---- linux-3.2.orig/include/linux/sched.h
-+++ linux-3.2/include/linux/sched.h
-@@ -1261,6 +1261,9 @@ struct task_struct {
+--- linux-3.4.orig/include/linux/sched.h
++++ linux-3.4/include/linux/sched.h
+@@ -1304,6 +1304,9 @@ struct task_struct {
  	unsigned int policy;
  #ifdef CONFIG_PREEMPT_RT_FULL
  	int migrate_disable;
@@ -51,11 +51,11 @@ Index: linux-3.2/include/linux/sched.h
  #endif
  	cpumask_t cpus_allowed;
  
-Index: linux-3.2/kernel/sched/core.c
+Index: linux-3.4/kernel/sched/core.c
 ===================================================================
---- linux-3.2.orig/kernel/sched/core.c
-+++ linux-3.2/kernel/sched/core.c
-@@ -6307,6 +6307,17 @@ void migrate_disable(void)
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -5059,6 +5059,17 @@ void migrate_disable(void)
  	unsigned long flags;
  	struct rq *rq;
  
@@ -73,7 +73,7 @@ Index: linux-3.2/kernel/sched/core.c
  	preempt_disable();
  	if (p->migrate_disable) {
  		p->migrate_disable++;
-@@ -6355,6 +6366,16 @@ void migrate_enable(void)
+@@ -5107,6 +5118,16 @@ void migrate_enable(void)
  	unsigned long flags;
  	struct rq *rq;
  

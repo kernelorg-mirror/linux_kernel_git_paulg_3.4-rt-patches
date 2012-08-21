@@ -31,10 +31,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  ipc/sem.c |   10 ++++++++++
  1 file changed, 10 insertions(+)
 
-Index: linux-3.2/ipc/sem.c
+Index: linux-3.4/ipc/sem.c
 ===================================================================
---- linux-3.2.orig/ipc/sem.c
-+++ linux-3.2/ipc/sem.c
+--- linux-3.4.orig/ipc/sem.c
++++ linux-3.4/ipc/sem.c
 @@ -461,6 +461,13 @@ undo:
  static void wake_up_sem_queue_prepare(struct list_head *pt,
  				struct sem_queue *q, int error)

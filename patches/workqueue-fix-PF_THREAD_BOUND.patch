@@ -28,11 +28,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/workqueue.c |   29 ++++++++++++++++++++---------
  1 file changed, 20 insertions(+), 9 deletions(-)
 
-Index: linux-3.2/kernel/workqueue.c
+Index: linux-3.4/kernel/workqueue.c
 ===================================================================
---- linux-3.2.orig/kernel/workqueue.c
-+++ linux-3.2/kernel/workqueue.c
-@@ -1286,8 +1286,14 @@ __acquires(&gcwq->lock)
+--- linux-3.4.orig/kernel/workqueue.c
++++ linux-3.4/kernel/workqueue.c
+@@ -1283,8 +1283,14 @@ __acquires(&gcwq->lock)
  			return false;
  		if (task_cpu(task) == gcwq->cpu &&
  		    cpumask_equal(&current->cpus_allowed,
@@ -48,7 +48,7 @@ Index: linux-3.2/kernel/workqueue.c
  		spin_unlock_irq(&gcwq->lock);
  
  		/*
-@@ -1301,6 +1307,18 @@ __acquires(&gcwq->lock)
+@@ -1298,6 +1304,18 @@ __acquires(&gcwq->lock)
  	}
  }
  
@@ -67,7 +67,7 @@ Index: linux-3.2/kernel/workqueue.c
  static struct worker *alloc_worker(void)
  {
  	struct worker *worker;
-@@ -1363,15 +1381,9 @@ static struct worker *create_worker(stru
+@@ -1360,15 +1378,9 @@ static struct worker *create_worker(stru
  	if (IS_ERR(worker->task))
  		goto fail;
  
@@ -83,7 +83,7 @@ Index: linux-3.2/kernel/workqueue.c
  		if (on_unbound_cpu)
  			worker->flags |= WORKER_UNBOUND;
  	}
-@@ -2048,7 +2060,7 @@ repeat:
+@@ -2045,7 +2057,7 @@ repeat:
  		if (keep_working(gcwq))
  			wake_up_worker(gcwq);
  
@@ -92,7 +92,7 @@ Index: linux-3.2/kernel/workqueue.c
  	}
  
  	schedule();
-@@ -2997,7 +3009,6 @@ struct workqueue_struct *__alloc_workque
+@@ -2995,7 +3007,6 @@ struct workqueue_struct *__alloc_workque
  		if (IS_ERR(rescuer->task))
  			goto err;
  

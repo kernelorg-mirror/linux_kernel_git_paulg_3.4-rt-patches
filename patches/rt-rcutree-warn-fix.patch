@@ -17,11 +17,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/rcutree.h |    1 -
  2 files changed, 2 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/rcutree.c
+Index: linux-3.4/kernel/rcutree.c
 ===================================================================
---- linux-3.2.orig/kernel/rcutree.c
-+++ linux-3.2/kernel/rcutree.c
-@@ -171,6 +171,8 @@ void rcu_sched_qs(int cpu)
+--- linux-3.4.orig/kernel/rcutree.c
++++ linux-3.4/kernel/rcutree.c
+@@ -173,6 +173,8 @@ void rcu_sched_qs(int cpu)
  }
  
  #ifdef CONFIG_PREEMPT_RT_FULL
@@ -30,11 +30,11 @@ Index: linux-3.2/kernel/rcutree.c
  void rcu_bh_qs(int cpu)
  {
  	rcu_preempt_qs(cpu);
-Index: linux-3.2/kernel/rcutree.h
+Index: linux-3.4/kernel/rcutree.h
 ===================================================================
---- linux-3.2.orig/kernel/rcutree.h
-+++ linux-3.2/kernel/rcutree.h
-@@ -430,7 +430,6 @@ DECLARE_PER_CPU(char, rcu_cpu_has_work);
+--- linux-3.4.orig/kernel/rcutree.h
++++ linux-3.4/kernel/rcutree.h
+@@ -423,7 +423,6 @@ DECLARE_PER_CPU(char, rcu_cpu_has_work);
  /* Forward declarations for rcutree_plugin.h */
  static void rcu_bootup_announce(void);
  long rcu_batches_completed(void);

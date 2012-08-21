@@ -17,10 +17,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/cpu.c |    4 +++-
  1 file changed, 3 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/cpu.c
+Index: linux-3.4/kernel/cpu.c
 ===================================================================
---- linux-3.2.orig/kernel/cpu.c
-+++ linux-3.2/kernel/cpu.c
+--- linux-3.4.orig/kernel/cpu.c
++++ linux-3.4/kernel/cpu.c
 @@ -76,9 +76,11 @@ static DEFINE_PER_CPU(struct hotplug_pcp
   */
  void pin_current_cpu(void)

@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/seqlock.h |   21 ---------------------
  1 file changed, 21 deletions(-)
 
-Index: linux-3.2/include/linux/seqlock.h
+Index: linux-3.4/include/linux/seqlock.h
 ===================================================================
---- linux-3.2.orig/include/linux/seqlock.h
-+++ linux-3.2/include/linux/seqlock.h
+--- linux-3.4.orig/include/linux/seqlock.h
++++ linux-3.4/include/linux/seqlock.h
 @@ -69,17 +69,6 @@ static inline void write_sequnlock(seqlo
  	spin_unlock(&sl->lock);
  }

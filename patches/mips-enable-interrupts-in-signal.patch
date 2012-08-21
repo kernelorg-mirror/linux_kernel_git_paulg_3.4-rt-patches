@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/mips/kernel/signal.c |    3 +++
  1 file changed, 3 insertions(+)
 
-Index: linux-3.2/arch/mips/kernel/signal.c
+Index: linux-3.4/arch/mips/kernel/signal.c
 ===================================================================
---- linux-3.2.orig/arch/mips/kernel/signal.c
-+++ linux-3.2/arch/mips/kernel/signal.c
-@@ -604,6 +604,9 @@ static void do_signal(struct pt_regs *re
+--- linux-3.4.orig/arch/mips/kernel/signal.c
++++ linux-3.4/arch/mips/kernel/signal.c
+@@ -605,6 +605,9 @@ static void do_signal(struct pt_regs *re
  	if (!user_mode(regs))
  		return;
  

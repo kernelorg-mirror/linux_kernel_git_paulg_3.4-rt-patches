@@ -153,11 +153,11 @@ Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
  kernel/rcutree_plugin.h |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/rcutree_plugin.h
+Index: linux-3.4/kernel/rcutree_plugin.h
 ===================================================================
---- linux-3.2.orig/kernel/rcutree_plugin.h
-+++ linux-3.2/kernel/rcutree_plugin.h
-@@ -336,7 +336,7 @@ static noinline void rcu_read_unlock_spe
+--- linux-3.4.orig/kernel/rcutree_plugin.h
++++ linux-3.4/kernel/rcutree_plugin.h
+@@ -339,7 +339,7 @@ static noinline void rcu_read_unlock_spe
  	}
  
  	/* Hardware IRQ handlers cannot block. */

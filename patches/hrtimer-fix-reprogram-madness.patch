@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/hrtimer.c |    8 +++++++-
  1 file changed, 7 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/hrtimer.c
+Index: linux-3.4/kernel/hrtimer.c
 ===================================================================
---- linux-3.2.orig/kernel/hrtimer.c
-+++ linux-3.2/kernel/hrtimer.c
+--- linux-3.4.orig/kernel/hrtimer.c
++++ linux-3.4/kernel/hrtimer.c
 @@ -1317,7 +1317,11 @@ static void hrtimer_rt_reprogram(int res
  		if (!enqueue_hrtimer(timer, base))
  			return;

@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/workqueue.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/kernel/workqueue.c
+Index: linux-3.4/kernel/workqueue.c
 ===================================================================
---- linux-3.2.orig/kernel/workqueue.c
-+++ linux-3.2/kernel/workqueue.c
-@@ -1061,8 +1061,8 @@ int queue_work(struct workqueue_struct *
+--- linux-3.4.orig/kernel/workqueue.c
++++ linux-3.4/kernel/workqueue.c
+@@ -1058,8 +1058,8 @@ int queue_work(struct workqueue_struct *
  {
  	int ret;
  

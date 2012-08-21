@@ -33,10 +33,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/trace/trace_events.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/trace/trace_events.c
+Index: linux-3.4/kernel/trace/trace_events.c
 ===================================================================
---- linux-3.2.orig/kernel/trace/trace_events.c
-+++ linux-3.2/kernel/trace/trace_events.c
+--- linux-3.4.orig/kernel/trace/trace_events.c
++++ linux-3.4/kernel/trace/trace_events.c
 @@ -117,7 +117,7 @@ static int trace_define_common_fields(vo
  	__common_field(unsigned char, preempt_count);
  	__common_field(int, pid);

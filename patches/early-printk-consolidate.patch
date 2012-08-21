@@ -128,7 +128,7 @@ Index: linux-3.4/arch/microblaze/kernel/early_printk.c
  		return;
  	printk(KERN_INFO "early_printk_console remapping from 0x%x to ",
  								base_addr);
-@@ -193,9 +175,9 @@ void __init remap_early_printk(void)
+@@ -195,9 +177,9 @@ void __init remap_early_printk(void)
  
  void __init disable_early_printk(void)
  {

@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  mm/page_alloc.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/mm/page_alloc.c
+Index: linux-3.4/mm/page_alloc.c
 ===================================================================
---- linux-3.2.orig/mm/page_alloc.c
-+++ linux-3.2/mm/page_alloc.c
-@@ -625,7 +625,7 @@ static void free_pcppages_bulk(struct zo
+--- linux-3.4.orig/mm/page_alloc.c
++++ linux-3.4/mm/page_alloc.c
+@@ -663,7 +663,7 @@ static void free_pcppages_bulk(struct zo
  			batch_free = to_free;
  
  		do {

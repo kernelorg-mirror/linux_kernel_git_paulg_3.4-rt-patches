@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/x86/kvm/x86.c |    7 +++++++
  1 file changed, 7 insertions(+)
 
-Index: linux-3.2/arch/x86/kvm/x86.c
+Index: linux-3.4/arch/x86/kvm/x86.c
 ===================================================================
---- linux-3.2.orig/arch/x86/kvm/x86.c
-+++ linux-3.2/arch/x86/kvm/x86.c
-@@ -5184,6 +5184,13 @@ int kvm_arch_init(void *opaque)
+--- linux-3.4.orig/arch/x86/kvm/x86.c
++++ linux-3.4/arch/x86/kvm/x86.c
+@@ -4882,6 +4882,13 @@ int kvm_arch_init(void *opaque)
  		goto out;
  	}
  

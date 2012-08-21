@@ -9,11 +9,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  drivers/scsi/libfc/fc_exch.c  |    4 ++--
  3 files changed, 12 insertions(+), 12 deletions(-)
 
-Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
+Index: linux-3.4/drivers/scsi/fcoe/fcoe.c
 ===================================================================
---- linux-3.2.orig/drivers/scsi/fcoe/fcoe.c
-+++ linux-3.2/drivers/scsi/fcoe/fcoe.c
-@@ -1156,7 +1156,7 @@ static void fcoe_percpu_thread_destroy(u
+--- linux-3.4.orig/drivers/scsi/fcoe/fcoe.c
++++ linux-3.4/drivers/scsi/fcoe/fcoe.c
+@@ -1222,7 +1222,7 @@ static void fcoe_percpu_thread_destroy(u
  	struct sk_buff *skb;
  #ifdef CONFIG_SMP
  	struct fcoe_percpu_s *p0;
@@ -22,7 +22,7 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
  #endif /* CONFIG_SMP */
  
  	FCOE_DBG("Destroying receive thread for CPU %d\n", cpu);
-@@ -1212,7 +1212,7 @@ static void fcoe_percpu_thread_destroy(u
+@@ -1278,7 +1278,7 @@ static void fcoe_percpu_thread_destroy(u
  			kfree_skb(skb);
  		spin_unlock_bh(&p->fcoe_rx_list.lock);
  	}
@@ -31,7 +31,7 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
  #else
  	/*
  	 * This a non-SMP scenario where the singular Rx thread is
-@@ -1435,11 +1435,11 @@ err2:
+@@ -1494,11 +1494,11 @@ err2:
  static int fcoe_alloc_paged_crc_eof(struct sk_buff *skb, int tlen)
  {
  	struct fcoe_percpu_s *fps;
@@ -46,7 +46,7 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
  
  	return rc;
  }
-@@ -1680,7 +1680,7 @@ static void fcoe_recv_frame(struct sk_bu
+@@ -1738,7 +1738,7 @@ static void fcoe_recv_frame(struct sk_bu
  	 */
  	hp = (struct fcoe_hdr *) skb_network_header(skb);
  
@@ -55,7 +55,7 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
  	if (unlikely(FC_FCOE_DECAPS_VER(hp) != FC_FCOE_VER)) {
  		if (stats->ErrorFrames < 5)
  			printk(KERN_WARNING "fcoe: FCoE version "
-@@ -1712,13 +1712,13 @@ static void fcoe_recv_frame(struct sk_bu
+@@ -1770,13 +1770,13 @@ static void fcoe_recv_frame(struct sk_bu
  		goto drop;
  
  	if (!fcoe_filter_frames(lport, fp)) {
@@ -71,10 +71,10 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe.c
  	kfree_skb(skb);
  }
  
-Index: linux-3.2/drivers/scsi/fcoe/fcoe_ctlr.c
+Index: linux-3.4/drivers/scsi/fcoe/fcoe_ctlr.c
 ===================================================================
---- linux-3.2.orig/drivers/scsi/fcoe/fcoe_ctlr.c
-+++ linux-3.2/drivers/scsi/fcoe/fcoe_ctlr.c
+--- linux-3.4.orig/drivers/scsi/fcoe/fcoe_ctlr.c
++++ linux-3.4/drivers/scsi/fcoe/fcoe_ctlr.c
 @@ -719,7 +719,7 @@ static unsigned long fcoe_ctlr_age_fcfs(
  	unsigned long sel_time = 0;
  	struct fcoe_dev_stats *stats;
@@ -93,10 +93,10 @@ Index: linux-3.2/drivers/scsi/fcoe/fcoe_ctlr.c
  	if (sel_time && !fip->sel_fcf && !fip->sel_time) {
  		sel_time += msecs_to_jiffies(FCOE_CTLR_START_DELAY);
  		fip->sel_time = sel_time;
-Index: linux-3.2/drivers/scsi/libfc/fc_exch.c
+Index: linux-3.4/drivers/scsi/libfc/fc_exch.c
 ===================================================================
---- linux-3.2.orig/drivers/scsi/libfc/fc_exch.c
-+++ linux-3.2/drivers/scsi/libfc/fc_exch.c
+--- linux-3.4.orig/drivers/scsi/libfc/fc_exch.c
++++ linux-3.4/drivers/scsi/libfc/fc_exch.c
 @@ -724,10 +724,10 @@ static struct fc_exch *fc_exch_em_alloc(
  	}
  	memset(ep, 0, sizeof(*ep));

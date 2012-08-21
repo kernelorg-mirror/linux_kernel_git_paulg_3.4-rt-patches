@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/stop_machine.c |   58 +++++++++++++++++++++++++++++++++++---------------
  1 file changed, 41 insertions(+), 17 deletions(-)
 
-Index: linux-3.2/kernel/stop_machine.c
+Index: linux-3.4/kernel/stop_machine.c
 ===================================================================
---- linux-3.2.orig/kernel/stop_machine.c
-+++ linux-3.2/kernel/stop_machine.c
+--- linux-3.4.orig/kernel/stop_machine.c
++++ linux-3.4/kernel/stop_machine.c
 @@ -29,12 +29,12 @@ struct cpu_stop_done {
  	atomic_t		nr_todo;	/* nr left to execute */
  	bool			executed;	/* actually executed? */

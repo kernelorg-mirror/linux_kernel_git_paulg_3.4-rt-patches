@@ -30,11 +30,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/softirq.c |    8 ++------
  1 file changed, 2 insertions(+), 6 deletions(-)
 
-Index: linux-3.2/kernel/softirq.c
+Index: linux-3.4/kernel/softirq.c
 ===================================================================
---- linux-3.2.orig/kernel/softirq.c
-+++ linux-3.2/kernel/softirq.c
-@@ -1086,9 +1086,8 @@ static int __cpuinit cpu_callback(struct
+--- linux-3.4.orig/kernel/softirq.c
++++ linux-3.4/kernel/softirq.c
+@@ -1078,9 +1078,8 @@ static int __cpuinit cpu_callback(struct
  	int hotcpu = (unsigned long)hcpu;
  	struct task_struct *p;
  
@@ -45,7 +45,7 @@ Index: linux-3.2/kernel/softirq.c
  		p = kthread_create_on_node(run_ksoftirqd,
  					   hcpu,
  					   cpu_to_node(hotcpu),
-@@ -1101,19 +1100,16 @@ static int __cpuinit cpu_callback(struct
+@@ -1093,19 +1092,16 @@ static int __cpuinit cpu_callback(struct
    		per_cpu(ksoftirqd, hotcpu) = p;
   		break;
  	case CPU_ONLINE:

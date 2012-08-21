@@ -20,13 +20,13 @@ Link: http://lkml.kernel.org/r/20120301190345.979435764@goodmis.org
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
  kernel/sched/core.c |    6 ++++--
- 1 files changed, 4 insertions(+), 2 deletions(-)
+ 1 file changed, 4 insertions(+), 2 deletions(-)
 
-diff --git a/kernel/sched/core.c b/kernel/sched.c
-index 81b340d..1cc706d 100644
---- a/kernel/sched/core.c
-+++ b/kernel/sched/core.c
-@@ -2450,7 +2450,8 @@ unsigned long wait_task_inactive(struct task_struct *p, long match_state)
+Index: linux-3.4/kernel/sched/core.c
+===================================================================
+--- linux-3.4.orig/kernel/sched/core.c
++++ linux-3.4/kernel/sched/core.c
+@@ -1174,7 +1174,8 @@ unsigned long wait_task_inactive(struct 
  		 * is actually now running somewhere else!
  		 */
  		while (task_running(rq, p)) {
@@ -36,7 +36,7 @@ index 81b340d..1cc706d 100644
  				return 0;
  			cpu_relax();
  		}
-@@ -2465,7 +2466,8 @@ unsigned long wait_task_inactive(struct task_struct *p, long match_state)
+@@ -1189,7 +1190,8 @@ unsigned long wait_task_inactive(struct 
  		running = task_running(rq, p);
  		on_rq = p->on_rq;
  		ncsw = 0;
@@ -46,13 +46,3 @@ index 81b340d..1cc706d 100644
  			ncsw = p->nvcsw | LONG_MIN; /* sets MSB */
  		task_rq_unlock(rq, p, &flags);
  
--- 
-1.7.3.4
-
-
---
-To unsubscribe from this list: send the line "unsubscribe linux-rt-users" in
-the body of a message to majordomo@vger.kernel.org
-More majordomo info at  http://vger.kernel.org/majordomo-info.html
-
-

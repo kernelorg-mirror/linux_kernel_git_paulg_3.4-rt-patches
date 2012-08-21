@@ -17,10 +17,10 @@ Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
  kernel/ksysfs.c |   12 ++++++++++++
  1 file changed, 12 insertions(+)
 
-Index: linux-3.2/kernel/ksysfs.c
+Index: linux-3.4/kernel/ksysfs.c
 ===================================================================
---- linux-3.2.orig/kernel/ksysfs.c
-+++ linux-3.2/kernel/ksysfs.c
+--- linux-3.4.orig/kernel/ksysfs.c
++++ linux-3.4/kernel/ksysfs.c
 @@ -133,6 +133,15 @@ KERNEL_ATTR_RO(vmcoreinfo);
  
  #endif /* CONFIG_KEXEC */

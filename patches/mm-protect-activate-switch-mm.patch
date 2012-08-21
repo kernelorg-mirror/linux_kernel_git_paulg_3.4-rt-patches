@@ -8,11 +8,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  mm/mmu_context.c |    2 ++
  2 files changed, 4 insertions(+)
 
-Index: linux-3.2/fs/exec.c
+Index: linux-3.4/fs/exec.c
 ===================================================================
---- linux-3.2.orig/fs/exec.c
-+++ linux-3.2/fs/exec.c
-@@ -837,10 +837,12 @@ static int exec_mmap(struct mm_struct *m
+--- linux-3.4.orig/fs/exec.c
++++ linux-3.4/fs/exec.c
+@@ -840,10 +840,12 @@ static int exec_mmap(struct mm_struct *m
  		}
  	}
  	task_lock(tsk);
@@ -25,10 +25,10 @@ Index: linux-3.2/fs/exec.c
  	task_unlock(tsk);
  	arch_pick_mmap_layout(mm);
  	if (old_mm) {
-Index: linux-3.2/mm/mmu_context.c
+Index: linux-3.4/mm/mmu_context.c
 ===================================================================
---- linux-3.2.orig/mm/mmu_context.c
-+++ linux-3.2/mm/mmu_context.c
+--- linux-3.4.orig/mm/mmu_context.c
++++ linux-3.4/mm/mmu_context.c
 @@ -26,6 +26,7 @@ void use_mm(struct mm_struct *mm)
  	struct task_struct *tsk = current;
  

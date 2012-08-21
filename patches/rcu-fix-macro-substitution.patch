@@ -20,10 +20,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/rcutree.h |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/include/linux/rcutree.h
+Index: linux-3.4/include/linux/rcutree.h
 ===================================================================
---- linux-3.2.orig/include/linux/rcutree.h
-+++ linux-3.2/include/linux/rcutree.h
+--- linux-3.4.orig/include/linux/rcutree.h
++++ linux-3.4/include/linux/rcutree.h
 @@ -60,7 +60,7 @@ static inline void exit_rcu(void)
  #ifndef CONFIG_PREEMPT_RT_FULL
  extern void synchronize_rcu_bh(void);

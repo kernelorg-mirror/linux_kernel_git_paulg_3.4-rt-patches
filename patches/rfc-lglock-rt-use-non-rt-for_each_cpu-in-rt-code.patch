@@ -31,12 +31,12 @@ Link: http://lkml.kernel.org/r/20120301190345.374756214@goodmis.org
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
  include/linux/lglock.h |   35 ++++++++++++++++++++++++++++++++---
- 1 files changed, 32 insertions(+), 3 deletions(-)
+ 1 file changed, 32 insertions(+), 3 deletions(-)
 
-diff --git a/include/linux/lglock.h b/include/linux/lglock.h
-index 52b289f..cdfcef3 100644
---- a/include/linux/lglock.h
-+++ b/include/linux/lglock.h
+Index: linux-3.4/include/linux/lglock.h
+===================================================================
+--- linux-3.4.orig/include/linux/lglock.h
++++ linux-3.4/include/linux/lglock.h
 @@ -203,9 +203,31 @@
  #else /* !PREEMPT_RT_FULL */
  #define DEFINE_LGLOCK(name)						\
@@ -106,13 +106,3 @@ index 52b289f..cdfcef3 100644
   }									\
   EXPORT_SYMBOL(name##_global_unlock_online);				\
  									\
--- 
-1.7.3.4
-
-
---
-To unsubscribe from this list: send the line "unsubscribe linux-rt-users" in
-the body of a message to majordomo@vger.kernel.org
-More majordomo info at  http://vger.kernel.org/majordomo-info.html
-
-

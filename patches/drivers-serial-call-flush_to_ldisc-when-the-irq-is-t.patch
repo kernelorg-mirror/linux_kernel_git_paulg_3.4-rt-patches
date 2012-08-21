@@ -13,7 +13,7 @@ Index: linux-3.4/drivers/tty/serial/8250/8250.c
 ===================================================================
 --- linux-3.4.orig/drivers/tty/serial/8250/8250.c
 +++ linux-3.4/drivers/tty/serial/8250/8250.c
-@@ -1586,12 +1586,14 @@ static irqreturn_t serial8250_interrupt(
+@@ -1584,12 +1584,14 @@ static irqreturn_t serial8250_interrupt(
  
  		l = l->next;
  

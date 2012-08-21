@@ -15,11 +15,11 @@ Tested-by: Xianghua Xiao <xiaoxianghua@gmail.com>
  drivers/net/ethernet/freescale/gianfar.c |    8 ++++----
  1 file changed, 4 insertions(+), 4 deletions(-)
 
-Index: linux-3.2/drivers/net/ethernet/freescale/gianfar.c
+Index: linux-3.4/drivers/net/ethernet/freescale/gianfar.c
 ===================================================================
---- linux-3.2.orig/drivers/net/ethernet/freescale/gianfar.c
-+++ linux-3.2/drivers/net/ethernet/freescale/gianfar.c
-@@ -1671,7 +1671,7 @@ void stop_gfar(struct net_device *dev)
+--- linux-3.4.orig/drivers/net/ethernet/freescale/gianfar.c
++++ linux-3.4/drivers/net/ethernet/freescale/gianfar.c
+@@ -1643,7 +1643,7 @@ void stop_gfar(struct net_device *dev)
  
  
  	/* Lock it down */
@@ -28,7 +28,7 @@ Index: linux-3.2/drivers/net/ethernet/freescale/gianfar.c
  	lock_tx_qs(priv);
  	lock_rx_qs(priv);
  
-@@ -1679,7 +1679,7 @@ void stop_gfar(struct net_device *dev)
+@@ -1651,7 +1651,7 @@ void stop_gfar(struct net_device *dev)
  
  	unlock_rx_qs(priv);
  	unlock_tx_qs(priv);
@@ -37,7 +37,7 @@ Index: linux-3.2/drivers/net/ethernet/freescale/gianfar.c
  
  	/* Free the IRQs */
  	if (priv->device_flags & FSL_GIANFAR_DEV_HAS_MULTI_INTR) {
-@@ -2949,7 +2949,7 @@ static void adjust_link(struct net_devic
+@@ -2948,7 +2948,7 @@ static void adjust_link(struct net_devic
  	struct phy_device *phydev = priv->phydev;
  	int new_state = 0;
  
@@ -46,7 +46,7 @@ Index: linux-3.2/drivers/net/ethernet/freescale/gianfar.c
  	lock_tx_qs(priv);
  
  	if (phydev->link) {
-@@ -3016,7 +3016,7 @@ static void adjust_link(struct net_devic
+@@ -3015,7 +3015,7 @@ static void adjust_link(struct net_devic
  	if (new_state && netif_msg_link(priv))
  		phy_print_status(phydev);
  	unlock_tx_qs(priv);

@@ -56,10 +56,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/hrtimer.c |    1 +
  1 file changed, 1 insertion(+)
 
-Index: linux-3.2/kernel/hrtimer.c
+Index: linux-3.4/kernel/hrtimer.c
 ===================================================================
---- linux-3.2.orig/kernel/hrtimer.c
-+++ linux-3.2/kernel/hrtimer.c
+--- linux-3.4.orig/kernel/hrtimer.c
++++ linux-3.4/kernel/hrtimer.c
 @@ -1042,6 +1042,7 @@ int __hrtimer_start_range_ns(struct hrti
  			 * remove it again and report a failure. This avoids
  			 * stale base->first entries.

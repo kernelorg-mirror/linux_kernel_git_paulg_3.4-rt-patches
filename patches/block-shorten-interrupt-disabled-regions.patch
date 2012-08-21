@@ -63,7 +63,7 @@ Index: linux-3.4/block/blk-core.c
  	q->request_fn(q);
  }
  EXPORT_SYMBOL(__blk_run_queue);
-@@ -2778,11 +2782,11 @@ static void queue_unplugged(struct reque
+@@ -2779,11 +2783,11 @@ static void queue_unplugged(struct reque
  	 * this lock).
  	 */
  	if (from_schedule) {
@@ -77,7 +77,7 @@ Index: linux-3.4/block/blk-core.c
  	}
  
  }
-@@ -2808,7 +2812,6 @@ static void flush_plug_callbacks(struct 
+@@ -2809,7 +2813,6 @@ static void flush_plug_callbacks(struct 
  void blk_flush_plug_list(struct blk_plug *plug, bool from_schedule)
  {
  	struct request_queue *q;
@@ -85,7 +85,7 @@ Index: linux-3.4/block/blk-core.c
  	struct request *rq;
  	LIST_HEAD(list);
  	unsigned int depth;
-@@ -2829,11 +2832,6 @@ void blk_flush_plug_list(struct blk_plug
+@@ -2830,11 +2833,6 @@ void blk_flush_plug_list(struct blk_plug
  	q = NULL;
  	depth = 0;
  
@@ -97,7 +97,7 @@ Index: linux-3.4/block/blk-core.c
  	while (!list_empty(&list)) {
  		rq = list_entry_rq(list.next);
  		list_del_init(&rq->queuelist);
-@@ -2846,7 +2844,7 @@ void blk_flush_plug_list(struct blk_plug
+@@ -2847,7 +2845,7 @@ void blk_flush_plug_list(struct blk_plug
  				queue_unplugged(q, depth, from_schedule);
  			q = rq->q;
  			depth = 0;
@@ -106,7 +106,7 @@ Index: linux-3.4/block/blk-core.c
  		}
  
  		/*
-@@ -2873,8 +2871,6 @@ void blk_flush_plug_list(struct blk_plug
+@@ -2874,8 +2872,6 @@ void blk_flush_plug_list(struct blk_plug
  	 */
  	if (q)
  		queue_unplugged(q, depth, from_schedule);

@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  lib/Kconfig.debug |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/lib/Kconfig.debug
+Index: linux-3.4/lib/Kconfig.debug
 ===================================================================
---- linux-3.2.orig/lib/Kconfig.debug
-+++ linux-3.2/lib/Kconfig.debug
+--- linux-3.4.orig/lib/Kconfig.debug
++++ linux-3.4/lib/Kconfig.debug
 @@ -151,7 +151,7 @@ config DEBUG_KERNEL
  
  config DEBUG_SHIRQ

@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/lglock.h |   99 +++++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 99 insertions(+)
 
-Index: linux-3.2/include/linux/lglock.h
+Index: linux-3.4/include/linux/lglock.h
 ===================================================================
---- linux-3.2.orig/include/linux/lglock.h
-+++ linux-3.2/include/linux/lglock.h
+--- linux-3.4.orig/include/linux/lglock.h
++++ linux-3.4/include/linux/lglock.h
 @@ -71,6 +71,8 @@
   extern void name##_global_lock_online(void);				\
   extern void name##_global_unlock_online(void);				\

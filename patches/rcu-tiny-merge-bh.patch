@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/rcutiny.c |    2 ++
  1 file changed, 2 insertions(+)
 
-Index: linux-3.2/kernel/rcutiny.c
+Index: linux-3.4/kernel/rcutiny.c
 ===================================================================
---- linux-3.2.orig/kernel/rcutiny.c
-+++ linux-3.2/kernel/rcutiny.c
-@@ -243,6 +243,7 @@ void call_rcu_sched(struct rcu_head *hea
+--- linux-3.4.orig/kernel/rcutiny.c
++++ linux-3.4/kernel/rcutiny.c
+@@ -368,6 +368,7 @@ void call_rcu_sched(struct rcu_head *hea
  }
  EXPORT_SYMBOL_GPL(call_rcu_sched);
  
@@ -19,7 +19,7 @@ Index: linux-3.2/kernel/rcutiny.c
  /*
   * Post an RCU bottom-half callback to be invoked after any subsequent
   * quiescent state.
-@@ -252,3 +253,4 @@ void call_rcu_bh(struct rcu_head *head, 
+@@ -377,3 +378,4 @@ void call_rcu_bh(struct rcu_head *head, 
  	__call_rcu(head, func, &rcu_bh_ctrlblk);
  }
  EXPORT_SYMBOL_GPL(call_rcu_bh);

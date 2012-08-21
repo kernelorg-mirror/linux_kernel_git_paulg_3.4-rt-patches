@@ -18,11 +18,11 @@ Tested-by: Udo van den Heuvel <udovdh@xs4all.nl>
  drivers/md/raid5.h |    1 +
  2 files changed, 6 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/drivers/md/raid5.c
+Index: linux-3.4/drivers/md/raid5.c
 ===================================================================
---- linux-3.2.orig/drivers/md/raid5.c
-+++ linux-3.2/drivers/md/raid5.c
-@@ -1245,8 +1245,9 @@ static void __raid_run_ops(struct stripe
+--- linux-3.4.orig/drivers/md/raid5.c
++++ linux-3.4/drivers/md/raid5.c
+@@ -1309,8 +1309,9 @@ static void __raid_run_ops(struct stripe
  	struct raid5_percpu *percpu;
  	unsigned long cpu;
  
@@ -33,7 +33,7 @@ Index: linux-3.2/drivers/md/raid5.c
  	if (test_bit(STRIPE_OP_BIOFILL, &ops_request)) {
  		ops_run_biofill(sh);
  		overlap_clear++;
-@@ -1298,7 +1299,8 @@ static void __raid_run_ops(struct stripe
+@@ -1362,7 +1363,8 @@ static void __raid_run_ops(struct stripe
  			if (test_and_clear_bit(R5_Overlap, &dev->flags))
  				wake_up(&sh->raid_conf->wait_for_overlap);
  		}
@@ -43,7 +43,7 @@ Index: linux-3.2/drivers/md/raid5.c
  }
  
  #ifdef CONFIG_MULTICORE_RAID456
-@@ -4539,6 +4541,7 @@ static int raid5_alloc_percpu(struct r5c
+@@ -4758,6 +4760,7 @@ static int raid5_alloc_percpu(struct r5c
  			break;
  		}
  		per_cpu_ptr(conf->percpu, cpu)->scribble = scribble;
@@ -51,11 +51,11 @@ Index: linux-3.2/drivers/md/raid5.c
  	}
  #ifdef CONFIG_HOTPLUG_CPU
  	conf->cpu_notify.notifier_call = raid456_cpu_notify;
-Index: linux-3.2/drivers/md/raid5.h
+Index: linux-3.4/drivers/md/raid5.h
 ===================================================================
---- linux-3.2.orig/drivers/md/raid5.h
-+++ linux-3.2/drivers/md/raid5.h
-@@ -405,6 +405,7 @@ struct r5conf {
+--- linux-3.4.orig/drivers/md/raid5.h
++++ linux-3.4/drivers/md/raid5.h
+@@ -417,6 +417,7 @@ struct r5conf {
  	int			recovery_disabled;
  	/* per cpu variables */
  	struct raid5_percpu {

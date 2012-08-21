@@ -157,7 +157,7 @@ Index: linux-3.4/mm/page_alloc.c
  	}
  }
  
-@@ -1301,8 +1331,15 @@ void free_hot_cold_page(struct page *pag
+@@ -1302,8 +1332,15 @@ void free_hot_cold_page(struct page *pag
  		list_add(&page->lru, &pcp->lists[migratetype]);
  	pcp->count++;
  	if (pcp->count >= pcp->high) {
@@ -174,7 +174,7 @@ Index: linux-3.4/mm/page_alloc.c
  	}
  
  out:
-@@ -3873,12 +3910,14 @@ static int __zone_pcp_update(void *data)
+@@ -3874,12 +3911,14 @@ static int __zone_pcp_update(void *data)
  	for_each_possible_cpu(cpu) {
  		struct per_cpu_pageset *pset;
  		struct per_cpu_pages *pcp;

@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/timer.c              |    7 ++++---
  3 files changed, 16 insertions(+), 10 deletions(-)
 
-Index: linux-3.2/include/linux/spinlock_rt.h
+Index: linux-3.4/include/linux/spinlock_rt.h
 ===================================================================
---- linux-3.2.orig/include/linux/spinlock_rt.h
-+++ linux-3.2/include/linux/spinlock_rt.h
+--- linux-3.4.orig/include/linux/spinlock_rt.h
++++ linux-3.4/include/linux/spinlock_rt.h
 @@ -51,7 +51,17 @@ extern void __lockfunc __rt_spin_unlock(
  
  #define spin_lock_irq(lock)		spin_lock(lock)
@@ -32,10 +32,10 @@ Index: linux-3.2/include/linux/spinlock_rt.h
  
  #ifdef CONFIG_LOCKDEP
  # define spin_lock_nested(lock, subclass)		\
-Index: linux-3.2/kernel/rtmutex.c
+Index: linux-3.4/kernel/rtmutex.c
 ===================================================================
---- linux-3.2.orig/kernel/rtmutex.c
-+++ linux-3.2/kernel/rtmutex.c
+--- linux-3.4.orig/kernel/rtmutex.c
++++ linux-3.4/kernel/rtmutex.c
 @@ -861,15 +861,10 @@ EXPORT_SYMBOL(rt_spin_unlock_wait);
  
  int __lockfunc rt_spin_trylock(spinlock_t *lock)
@@ -53,11 +53,11 @@ Index: linux-3.2/kernel/rtmutex.c
  	return ret;
  }
  EXPORT_SYMBOL(rt_spin_trylock);
-Index: linux-3.2/kernel/timer.c
+Index: linux-3.4/kernel/timer.c
 ===================================================================
---- linux-3.2.orig/kernel/timer.c
-+++ linux-3.2/kernel/timer.c
-@@ -1323,13 +1323,14 @@ unsigned long get_next_timer_interrupt(u
+--- linux-3.4.orig/kernel/timer.c
++++ linux-3.4/kernel/timer.c
+@@ -1373,13 +1373,14 @@ unsigned long get_next_timer_interrupt(u
  	/*
  	 * On PREEMPT_RT we cannot sleep here. If the trylock does not
  	 * succeed then we return the worst-case 'expires in 1 tick'

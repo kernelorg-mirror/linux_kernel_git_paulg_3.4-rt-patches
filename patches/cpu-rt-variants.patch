@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/smp.h |    8 ++++++++
  1 file changed, 8 insertions(+)
 
-Index: linux-3.2/include/linux/smp.h
+Index: linux-3.4/include/linux/smp.h
 ===================================================================
---- linux-3.2.orig/include/linux/smp.h
-+++ linux-3.2/include/linux/smp.h
-@@ -173,6 +173,14 @@ smp_call_function_any(const struct cpuma
+--- linux-3.4.orig/include/linux/smp.h
++++ linux-3.4/include/linux/smp.h
+@@ -219,6 +219,14 @@ smp_call_function_any(const struct cpuma
  #define get_cpu()		({ preempt_disable(); smp_processor_id(); })
  #define put_cpu()		preempt_enable()
  

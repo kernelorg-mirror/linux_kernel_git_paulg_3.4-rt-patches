@@ -14,11 +14,11 @@ Link: http://lkml.kernel.org/n/tip-j1y0phicu6s6pu8guku2vca0@git.kernel.org
  init/Kconfig |    1 -
  1 file changed, 1 deletion(-)
 
-Index: linux-3.2/init/Kconfig
+Index: linux-3.4/init/Kconfig
 ===================================================================
---- linux-3.2.orig/init/Kconfig
-+++ linux-3.2/init/Kconfig
-@@ -731,7 +731,6 @@ config RT_GROUP_SCHED
+--- linux-3.4.orig/init/Kconfig
++++ linux-3.4/init/Kconfig
+@@ -746,7 +746,6 @@ config RT_GROUP_SCHED
  	bool "Group scheduling for SCHED_RR/FIFO"
  	depends on EXPERIMENTAL
  	depends on CGROUP_SCHED

@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/powerpc/Kconfig |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/arch/powerpc/Kconfig
+Index: linux-3.4/arch/powerpc/Kconfig
 ===================================================================
---- linux-3.2.orig/arch/powerpc/Kconfig
-+++ linux-3.2/arch/powerpc/Kconfig
-@@ -276,7 +276,7 @@ menu "Kernel options"
+--- linux-3.4.orig/arch/powerpc/Kconfig
++++ linux-3.4/arch/powerpc/Kconfig
+@@ -283,7 +283,7 @@ menu "Kernel options"
  
  config HIGHMEM
  	bool "High memory support"

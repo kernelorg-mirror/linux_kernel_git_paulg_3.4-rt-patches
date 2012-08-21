@@ -89,7 +89,7 @@ Index: linux-3.4/MAINTAINERS
 ===================================================================
 --- linux-3.4.orig/MAINTAINERS
 +++ linux-3.4/MAINTAINERS
-@@ -3083,6 +3083,15 @@ L:	linuxppc-dev@lists.ozlabs.org
+@@ -3082,6 +3082,15 @@ L:	linuxppc-dev@lists.ozlabs.org
  S:	Odd Fixes
  F:	drivers/tty/hvc/
  

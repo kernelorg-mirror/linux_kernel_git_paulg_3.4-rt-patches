@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  fs/eventpoll.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/fs/eventpoll.c
+Index: linux-3.4/fs/eventpoll.c
 ===================================================================
---- linux-3.2.orig/fs/eventpoll.c
-+++ linux-3.2/fs/eventpoll.c
-@@ -464,12 +464,12 @@ static int ep_poll_wakeup_proc(void *pri
+--- linux-3.4.orig/fs/eventpoll.c
++++ linux-3.4/fs/eventpoll.c
+@@ -488,12 +488,12 @@ static int ep_poll_wakeup_proc(void *pri
   */
  static void ep_poll_safewake(wait_queue_head_t *wq)
  {

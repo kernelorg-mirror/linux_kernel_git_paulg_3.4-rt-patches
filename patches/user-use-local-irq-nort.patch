@@ -11,10 +11,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/user.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/kernel/user.c
+Index: linux-3.4/kernel/user.c
 ===================================================================
---- linux-3.2.orig/kernel/user.c
-+++ linux-3.2/kernel/user.c
+--- linux-3.4.orig/kernel/user.c
++++ linux-3.4/kernel/user.c
 @@ -129,11 +129,11 @@ void free_uid(struct user_struct *up)
  	if (!up)
  		return;

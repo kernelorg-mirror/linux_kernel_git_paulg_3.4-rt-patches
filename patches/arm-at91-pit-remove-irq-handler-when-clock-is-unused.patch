@@ -18,7 +18,7 @@ Index: linux-3.4/arch/arm/mach-at91/at91rm9200_time.c
 ===================================================================
 --- linux-3.4.orig/arch/arm/mach-at91/at91rm9200_time.c
 +++ linux-3.4/arch/arm/mach-at91/at91rm9200_time.c
-@@ -129,6 +129,7 @@ clkevt32k_mode(enum clock_event_mode mod
+@@ -130,6 +130,7 @@ clkevt32k_mode(enum clock_event_mode mod
  		break;
  	case CLOCK_EVT_MODE_SHUTDOWN:
  	case CLOCK_EVT_MODE_UNUSED:

@@ -11,10 +11,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  drivers/input/gameport/gameport.c |    8 ++++----
  1 file changed, 4 insertions(+), 4 deletions(-)
 
-Index: linux-3.2/drivers/input/gameport/gameport.c
+Index: linux-3.4/drivers/input/gameport/gameport.c
 ===================================================================
---- linux-3.2.orig/drivers/input/gameport/gameport.c
-+++ linux-3.2/drivers/input/gameport/gameport.c
+--- linux-3.4.orig/drivers/input/gameport/gameport.c
++++ linux-3.4/drivers/input/gameport/gameport.c
 @@ -87,12 +87,12 @@ static int gameport_measure_speed(struct
  	tx = 1 << 30;
  

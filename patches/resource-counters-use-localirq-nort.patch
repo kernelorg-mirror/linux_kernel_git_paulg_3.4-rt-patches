@@ -46,10 +46,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/res_counter.c |    8 ++++----
  1 file changed, 4 insertions(+), 4 deletions(-)
 
-Index: linux-3.2/kernel/res_counter.c
+Index: linux-3.4/kernel/res_counter.c
 ===================================================================
---- linux-3.2.orig/kernel/res_counter.c
-+++ linux-3.2/kernel/res_counter.c
+--- linux-3.4.orig/kernel/res_counter.c
++++ linux-3.4/kernel/res_counter.c
 @@ -43,7 +43,7 @@ int res_counter_charge(struct res_counte
  	struct res_counter *c, *u;
  
@@ -68,7 +68,7 @@ Index: linux-3.2/kernel/res_counter.c
  	return ret;
  }
  
-@@ -79,13 +79,13 @@ void res_counter_uncharge(struct res_cou
+@@ -104,13 +104,13 @@ void res_counter_uncharge(struct res_cou
  	unsigned long flags;
  	struct res_counter *c;
  

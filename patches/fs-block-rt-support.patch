@@ -8,11 +8,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  fs/file.c        |    4 ++--
  2 files changed, 3 insertions(+), 3 deletions(-)
 
-Index: linux-3.2/block/blk-core.c
+Index: linux-3.4/block/blk-core.c
 ===================================================================
---- linux-3.2.orig/block/blk-core.c
-+++ linux-3.2/block/blk-core.c
-@@ -235,7 +235,7 @@ EXPORT_SYMBOL(blk_delay_queue);
+--- linux-3.4.orig/block/blk-core.c
++++ linux-3.4/block/blk-core.c
+@@ -237,7 +237,7 @@ EXPORT_SYMBOL(blk_delay_queue);
   **/
  void blk_start_queue(struct request_queue *q)
  {
@@ -21,10 +21,10 @@ Index: linux-3.2/block/blk-core.c
  
  	queue_flag_clear(QUEUE_FLAG_STOPPED, q);
  	__blk_run_queue(q);
-Index: linux-3.2/fs/file.c
+Index: linux-3.4/fs/file.c
 ===================================================================
---- linux-3.2.orig/fs/file.c
-+++ linux-3.2/fs/file.c
+--- linux-3.4.orig/fs/file.c
++++ linux-3.4/fs/file.c
 @@ -105,14 +105,14 @@ void free_fdtable_rcu(struct rcu_head *r
  		kfree(fdt->open_fds);
  		kfree(fdt);

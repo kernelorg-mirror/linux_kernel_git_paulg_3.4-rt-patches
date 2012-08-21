@@ -13,11 +13,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/irqflags.h  |   19 +++++++++++++++++++
  2 files changed, 20 insertions(+), 1 deletion(-)
 
-Index: linux-3.2/include/linux/interrupt.h
+Index: linux-3.4/include/linux/interrupt.h
 ===================================================================
---- linux-3.2.orig/include/linux/interrupt.h
-+++ linux-3.2/include/linux/interrupt.h
-@@ -219,7 +219,7 @@ extern void devm_free_irq(struct device 
+--- linux-3.4.orig/include/linux/interrupt.h
++++ linux-3.4/include/linux/interrupt.h
+@@ -217,7 +217,7 @@ extern void devm_free_irq(struct device 
  #ifdef CONFIG_LOCKDEP
  # define local_irq_enable_in_hardirq()	do { } while (0)
  #else
@@ -26,10 +26,10 @@ Index: linux-3.2/include/linux/interrupt.h
  #endif
  
  extern void disable_irq_nosync(unsigned int irq);
-Index: linux-3.2/include/linux/irqflags.h
+Index: linux-3.4/include/linux/irqflags.h
 ===================================================================
---- linux-3.2.orig/include/linux/irqflags.h
-+++ linux-3.2/include/linux/irqflags.h
+--- linux-3.4.orig/include/linux/irqflags.h
++++ linux-3.4/include/linux/irqflags.h
 @@ -147,4 +147,23 @@
  
  #endif /* CONFIG_TRACE_IRQFLAGS_SUPPORT */

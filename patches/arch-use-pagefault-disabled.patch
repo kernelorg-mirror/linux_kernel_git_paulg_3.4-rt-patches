@@ -254,7 +254,7 @@ Index: linux-3.4/arch/sparc/mm/fault_32.c
 ===================================================================
 --- linux-3.4.orig/arch/sparc/mm/fault_32.c
 +++ linux-3.4/arch/sparc/mm/fault_32.c
-@@ -246,8 +246,8 @@ asmlinkage void do_sparc_fault(struct pt
+@@ -248,8 +248,8 @@ asmlinkage void do_sparc_fault(struct pt
  	 * If we're in an interrupt or have no user
  	 * context, we must not take the fault..
  	 */
@@ -269,7 +269,7 @@ Index: linux-3.4/arch/sparc/mm/fault_64.c
 ===================================================================
 --- linux-3.4.orig/arch/sparc/mm/fault_64.c
 +++ linux-3.4/arch/sparc/mm/fault_64.c
-@@ -322,7 +322,7 @@ asmlinkage void __kprobes do_sparc64_fau
+@@ -323,7 +323,7 @@ asmlinkage void __kprobes do_sparc64_fau
  	 * If we're in an interrupt or have no user
  	 * context, we must not take the fault..
  	 */
@@ -282,7 +282,7 @@ Index: linux-3.4/arch/tile/mm/fault.c
 ===================================================================
 --- linux-3.4.orig/arch/tile/mm/fault.c
 +++ linux-3.4/arch/tile/mm/fault.c
-@@ -345,7 +345,7 @@ static int handle_page_fault(struct pt_r
+@@ -355,7 +355,7 @@ static int handle_page_fault(struct pt_r
  	 * If we're in an interrupt, have no user context or are running in an
  	 * atomic region then we must not take the fault.
  	 */

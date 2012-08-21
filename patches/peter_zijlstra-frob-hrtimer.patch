@@ -30,10 +30,10 @@ Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
  kernel/hrtimer.c |   48 +++++++++++++++++++++++-------------------------
  1 file changed, 23 insertions(+), 25 deletions(-)
 
-Index: linux-3.2/kernel/hrtimer.c
+Index: linux-3.4/kernel/hrtimer.c
 ===================================================================
---- linux-3.2.orig/kernel/hrtimer.c
-+++ linux-3.2/kernel/hrtimer.c
+--- linux-3.4.orig/kernel/hrtimer.c
++++ linux-3.4/kernel/hrtimer.c
 @@ -646,37 +646,24 @@ static inline int hrtimer_enqueue_reprog
  					    struct hrtimer_clock_base *base,
  					    int wakeup)

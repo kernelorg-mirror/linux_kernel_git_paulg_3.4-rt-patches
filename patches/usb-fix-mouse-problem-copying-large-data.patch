@@ -15,11 +15,11 @@ Signed-off-by: Wu Zhangjin <wuzhangjin@gmail.com>
  drivers/usb/host/ohci-hcd.c |   10 +++++++---
  1 file changed, 7 insertions(+), 3 deletions(-)
 
-Index: linux-3.2/drivers/usb/host/ohci-hcd.c
+Index: linux-3.4/drivers/usb/host/ohci-hcd.c
 ===================================================================
---- linux-3.2.orig/drivers/usb/host/ohci-hcd.c
-+++ linux-3.2/drivers/usb/host/ohci-hcd.c
-@@ -830,9 +830,13 @@ static irqreturn_t ohci_irq (struct usb_
+--- linux-3.4.orig/drivers/usb/host/ohci-hcd.c
++++ linux-3.4/drivers/usb/host/ohci-hcd.c
+@@ -829,9 +829,13 @@ static irqreturn_t ohci_irq (struct usb_
  	}
  
  	if (ints & OHCI_INTR_WDH) {

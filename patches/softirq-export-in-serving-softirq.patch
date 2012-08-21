@@ -16,10 +16,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/softirq.c |    1 +
  1 file changed, 1 insertion(+)
 
-Index: linux-3.2/kernel/softirq.c
+Index: linux-3.4/kernel/softirq.c
 ===================================================================
---- linux-3.2.orig/kernel/softirq.c
-+++ linux-3.2/kernel/softirq.c
+--- linux-3.4.orig/kernel/softirq.c
++++ linux-3.4/kernel/softirq.c
 @@ -439,6 +439,7 @@ int in_serving_softirq(void)
  	preempt_enable();
  	return res;

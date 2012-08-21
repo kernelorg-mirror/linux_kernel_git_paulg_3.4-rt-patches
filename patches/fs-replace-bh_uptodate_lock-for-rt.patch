@@ -75,7 +75,7 @@ Index: linux-3.4/fs/buffer.c
  }
  EXPORT_SYMBOL(end_buffer_async_write);
  
-@@ -3186,6 +3178,7 @@ struct buffer_head *alloc_buffer_head(gf
+@@ -3185,6 +3177,7 @@ struct buffer_head *alloc_buffer_head(gf
  	struct buffer_head *ret = kmem_cache_zalloc(bh_cachep, gfp_flags);
  	if (ret) {
  		INIT_LIST_HEAD(&ret->b_assoc_buffers);

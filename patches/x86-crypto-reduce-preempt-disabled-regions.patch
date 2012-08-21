@@ -16,11 +16,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/x86/crypto/aesni-intel_glue.c |   24 +++++++++++++-----------
  1 file changed, 13 insertions(+), 11 deletions(-)
 
-Index: linux-3.2/arch/x86/crypto/aesni-intel_glue.c
+Index: linux-3.4/arch/x86/crypto/aesni-intel_glue.c
 ===================================================================
---- linux-3.2.orig/arch/x86/crypto/aesni-intel_glue.c
-+++ linux-3.2/arch/x86/crypto/aesni-intel_glue.c
-@@ -289,14 +289,14 @@ static int ecb_encrypt(struct blkcipher_
+--- linux-3.4.orig/arch/x86/crypto/aesni-intel_glue.c
++++ linux-3.4/arch/x86/crypto/aesni-intel_glue.c
+@@ -290,14 +290,14 @@ static int ecb_encrypt(struct blkcipher_
  	err = blkcipher_walk_virt(desc, &walk);
  	desc->flags &= ~CRYPTO_TFM_REQ_MAY_SLEEP;
  
@@ -38,7 +38,7 @@ Index: linux-3.2/arch/x86/crypto/aesni-intel_glue.c
  
  	return err;
  }
-@@ -313,14 +313,14 @@ static int ecb_decrypt(struct blkcipher_
+@@ -314,14 +314,14 @@ static int ecb_decrypt(struct blkcipher_
  	err = blkcipher_walk_virt(desc, &walk);
  	desc->flags &= ~CRYPTO_TFM_REQ_MAY_SLEEP;
  
@@ -55,7 +55,7 @@ Index: linux-3.2/arch/x86/crypto/aesni-intel_glue.c
  
  	return err;
  }
-@@ -359,14 +359,14 @@ static int cbc_encrypt(struct blkcipher_
+@@ -360,14 +360,14 @@ static int cbc_encrypt(struct blkcipher_
  	err = blkcipher_walk_virt(desc, &walk);
  	desc->flags &= ~CRYPTO_TFM_REQ_MAY_SLEEP;
  
@@ -72,7 +72,7 @@ Index: linux-3.2/arch/x86/crypto/aesni-intel_glue.c
  
  	return err;
  }
-@@ -383,14 +383,14 @@ static int cbc_decrypt(struct blkcipher_
+@@ -384,14 +384,14 @@ static int cbc_decrypt(struct blkcipher_
  	err = blkcipher_walk_virt(desc, &walk);
  	desc->flags &= ~CRYPTO_TFM_REQ_MAY_SLEEP;
  
@@ -89,7 +89,7 @@ Index: linux-3.2/arch/x86/crypto/aesni-intel_glue.c
  
  	return err;
  }
-@@ -445,18 +445,20 @@ static int ctr_crypt(struct blkcipher_de
+@@ -446,18 +446,20 @@ static int ctr_crypt(struct blkcipher_de
  	err = blkcipher_walk_virt_block(desc, &walk, AES_BLOCK_SIZE);
  	desc->flags &= ~CRYPTO_TFM_REQ_MAY_SLEEP;
  

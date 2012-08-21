@@ -28,11 +28,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/timer.c |   16 +++++-----------
  1 file changed, 5 insertions(+), 11 deletions(-)
 
-Index: linux-3.2/kernel/timer.c
+Index: linux-3.4/kernel/timer.c
 ===================================================================
---- linux-3.2.orig/kernel/timer.c
-+++ linux-3.2/kernel/timer.c
-@@ -1743,21 +1743,17 @@ static void __cpuinit migrate_timers(int
+--- linux-3.4.orig/kernel/timer.c
++++ linux-3.4/kernel/timer.c
+@@ -1793,21 +1793,17 @@ static void __cpuinit migrate_timers(int
  {
  	struct tvec_base *old_base;
  	struct tvec_base *new_base;
@@ -57,7 +57,7 @@ Index: linux-3.2/kernel/timer.c
  
  	BUG_ON(old_base->running_timer);
  
-@@ -1771,10 +1767,8 @@ static void __cpuinit migrate_timers(int
+@@ -1821,10 +1817,8 @@ static void __cpuinit migrate_timers(int
  	}
  
  	spin_unlock(&old_base->lock);

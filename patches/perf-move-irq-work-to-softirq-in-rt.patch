@@ -30,7 +30,7 @@ Index: linux-3.4/kernel/irq_work.c
 ===================================================================
 --- linux-3.4.orig/kernel/irq_work.c
 +++ linux-3.4/kernel/irq_work.c
-@@ -105,8 +105,10 @@ void irq_work_run(void)
+@@ -107,8 +107,10 @@ void irq_work_run(void)
  	if (llist_empty(this_list))
  		return;
  

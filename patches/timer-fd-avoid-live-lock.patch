@@ -14,10 +14,10 @@ Cc: stable-rt@vger.kernel.org
  fs/timerfd.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/fs/timerfd.c
+Index: linux-3.4/fs/timerfd.c
 ===================================================================
---- linux-3.2.orig/fs/timerfd.c
-+++ linux-3.2/fs/timerfd.c
+--- linux-3.4.orig/fs/timerfd.c
++++ linux-3.4/fs/timerfd.c
 @@ -313,7 +313,7 @@ SYSCALL_DEFINE4(timerfd_settime, int, uf
  		if (hrtimer_try_to_cancel(&ctx->tmr) >= 0)
  			break;

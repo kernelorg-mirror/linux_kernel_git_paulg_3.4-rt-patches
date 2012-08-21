@@ -102,7 +102,7 @@ Index: linux-3.4/init/main.c
 ===================================================================
 --- linux-3.4.orig/init/main.c
 +++ linux-3.4/init/main.c
-@@ -484,6 +484,7 @@ asmlinkage void __init start_kernel(void
+@@ -490,6 +490,7 @@ asmlinkage void __init start_kernel(void
   * Interrupts are still disabled. Do necessary setups, then
   * enable them
   */

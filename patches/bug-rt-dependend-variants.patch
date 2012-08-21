@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/asm-generic/bug.h |   18 ++++++++++++++++++
  1 file changed, 18 insertions(+)
 
-Index: linux-3.2/include/asm-generic/bug.h
+Index: linux-3.4/include/asm-generic/bug.h
 ===================================================================
---- linux-3.2.orig/include/asm-generic/bug.h
-+++ linux-3.2/include/asm-generic/bug.h
+--- linux-3.4.orig/include/asm-generic/bug.h
++++ linux-3.4/include/asm-generic/bug.h
 @@ -3,6 +3,10 @@
  
  #include <linux/compiler.h>

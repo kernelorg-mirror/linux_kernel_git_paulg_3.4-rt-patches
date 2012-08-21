@@ -13,11 +13,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/posix-cpu-timers.c |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/kernel/posix-cpu-timers.c
+Index: linux-3.4/kernel/posix-cpu-timers.c
 ===================================================================
---- linux-3.2.orig/kernel/posix-cpu-timers.c
-+++ linux-3.2/kernel/posix-cpu-timers.c
-@@ -1479,7 +1479,7 @@ static int posix_cpu_thread_call(struct 
+--- linux-3.4.orig/kernel/posix-cpu-timers.c
++++ linux-3.4/kernel/posix-cpu-timers.c
+@@ -1451,7 +1451,7 @@ static int posix_cpu_thread_call(struct 
  	switch (action) {
  	case CPU_UP_PREPARE:
  		p = kthread_create(posix_cpu_timers_thread, hcpu,

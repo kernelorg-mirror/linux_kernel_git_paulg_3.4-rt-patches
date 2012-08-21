@@ -25,11 +25,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  drivers/tty/tty_ldisc.c |    4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/drivers/tty/tty_ldisc.c
+Index: linux-3.4/drivers/tty/tty_ldisc.c
 ===================================================================
---- linux-3.2.orig/drivers/tty/tty_ldisc.c
-+++ linux-3.2/drivers/tty/tty_ldisc.c
-@@ -71,7 +71,7 @@ static void put_ldisc(struct tty_ldisc *
+--- linux-3.4.orig/drivers/tty/tty_ldisc.c
++++ linux-3.4/drivers/tty/tty_ldisc.c
+@@ -53,7 +53,7 @@ static void put_ldisc(struct tty_ldisc *
  	 * We really want an "atomic_dec_and_lock_irqsave()",
  	 * but we don't have it, so this does it by hand.
  	 */
@@ -38,7 +38,7 @@ Index: linux-3.2/drivers/tty/tty_ldisc.c
  	if (atomic_dec_and_lock(&ld->users, &tty_ldisc_lock)) {
  		struct tty_ldisc_ops *ldo = ld->ops;
  
-@@ -82,7 +82,7 @@ static void put_ldisc(struct tty_ldisc *
+@@ -64,7 +64,7 @@ static void put_ldisc(struct tty_ldisc *
  		kfree(ld);
  		return;
  	}

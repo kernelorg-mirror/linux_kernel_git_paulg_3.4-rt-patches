@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  lib/debugobjects.c |    7 +++++--
  1 file changed, 5 insertions(+), 2 deletions(-)
 
-Index: linux-3.2/lib/debugobjects.c
+Index: linux-3.4/lib/debugobjects.c
 ===================================================================
---- linux-3.2.orig/lib/debugobjects.c
-+++ linux-3.2/lib/debugobjects.c
-@@ -306,7 +306,10 @@ __debug_object_init(void *addr, struct d
+--- linux-3.4.orig/lib/debugobjects.c
++++ linux-3.4/lib/debugobjects.c
+@@ -310,7 +310,10 @@ __debug_object_init(void *addr, struct d
  	struct debug_obj *obj;
  	unsigned long flags;
  
@@ -23,7 +23,7 @@ Index: linux-3.2/lib/debugobjects.c
  
  	db = get_bucket((unsigned long) addr);
  
-@@ -1015,9 +1018,9 @@ static int __init debug_objects_replace_
+@@ -1053,9 +1056,9 @@ static int __init debug_objects_replace_
  		}
  	}
  

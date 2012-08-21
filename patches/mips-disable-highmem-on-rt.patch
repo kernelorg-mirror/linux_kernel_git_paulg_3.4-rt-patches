@@ -7,11 +7,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  arch/mips/Kconfig |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/arch/mips/Kconfig
+Index: linux-3.4/arch/mips/Kconfig
 ===================================================================
---- linux-3.2.orig/arch/mips/Kconfig
-+++ linux-3.2/arch/mips/Kconfig
-@@ -2040,7 +2040,7 @@ config CPU_R4400_WORKAROUNDS
+--- linux-3.4.orig/arch/mips/Kconfig
++++ linux-3.4/arch/mips/Kconfig
+@@ -2081,7 +2081,7 @@ config CPU_R4400_WORKAROUNDS
  #
  config HIGHMEM
  	bool "High Memory Support"

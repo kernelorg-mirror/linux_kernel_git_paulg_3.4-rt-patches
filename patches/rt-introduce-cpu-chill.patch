@@ -13,10 +13,10 @@ Cc: stable-rt@vger.kernel.org
  include/linux/delay.h |    6 ++++++
  1 file changed, 6 insertions(+)
 
-Index: linux-3.2/include/linux/delay.h
+Index: linux-3.4/include/linux/delay.h
 ===================================================================
---- linux-3.2.orig/include/linux/delay.h
-+++ linux-3.2/include/linux/delay.h
+--- linux-3.4.orig/include/linux/delay.h
++++ linux-3.4/include/linux/delay.h
 @@ -52,4 +52,10 @@ static inline void ssleep(unsigned int s
  	msleep(seconds * 1000);
  }

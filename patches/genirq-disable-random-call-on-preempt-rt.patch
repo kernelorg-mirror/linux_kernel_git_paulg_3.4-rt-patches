@@ -11,11 +11,11 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  kernel/irq/handle.c |    3 +++
  1 file changed, 3 insertions(+)
 
-Index: linux-3.2/kernel/irq/handle.c
+Index: linux-3.4/kernel/irq/handle.c
 ===================================================================
---- linux-3.2.orig/kernel/irq/handle.c
-+++ linux-3.2/kernel/irq/handle.c
-@@ -156,8 +156,11 @@ handle_irq_event_percpu(struct irq_desc 
+--- linux-3.4.orig/kernel/irq/handle.c
++++ linux-3.4/kernel/irq/handle.c
+@@ -172,8 +172,11 @@ handle_irq_event_percpu(struct irq_desc 
  		action = action->next;
  	} while (action);
  

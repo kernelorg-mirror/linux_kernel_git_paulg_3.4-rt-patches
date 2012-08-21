@@ -7,10 +7,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  include/linux/rtmutex.h |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-Index: linux-3.2/include/linux/rtmutex.h
+Index: linux-3.4/include/linux/rtmutex.h
 ===================================================================
---- linux-3.2.orig/include/linux/rtmutex.h
-+++ linux-3.2/include/linux/rtmutex.h
+--- linux-3.4.orig/include/linux/rtmutex.h
++++ linux-3.4/include/linux/rtmutex.h
 @@ -14,7 +14,7 @@
  
  #include <linux/linkage.h>
