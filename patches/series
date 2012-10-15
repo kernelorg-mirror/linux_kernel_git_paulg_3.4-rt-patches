@@ -27,6 +27,7 @@ x86-kprobes-remove-bogus-preempt-enable.patch
 # Stuff which needs addressing upstream, but requires more
 # information
 ############################################################
+tick-skew.patch
 x86-hpet-disable-msi-on-lenovo-w510.patch
 
 ############################################################
@@ -463,6 +464,7 @@ rt-serial-warn-fix.patch
 # FS
 fs-namespace-preemption-fix.patch
 mm-protect-activate-switch-mm.patch
+mm-protect-activate_mm-by-preempt_-disable-7cenable-_rt.patch
 fs-block-rt-support.patch
 fs-ntfs-disable-interrupt-non-rt.patch
 
@@ -498,6 +500,7 @@ perf-move-irq-work-to-softirq-in-rt.patch
 
 # CONSOLE. NEEDS more thought !!!
 console-make-rt-friendly.patch
+fix-printk-flush-of-messages-1.patch
 
 # POWERC
 power-use-generic-rwsem-on-rt.patch
@@ -529,7 +532,6 @@ peter_zijlstra-re-_3_0-rt4.patch
 ipc-sem-rework-semaphore-wakeups.patch
 
 # SYSRQ
-preempt-rt-allow-immediate-magic-sysrq-output-for-preempt_rt_full.patch
 
 # KVM require constant freq TSC (smp function call -> cpufreq)
 x86-kvm-require-const-tsc-for-rt.patch
@@ -570,6 +572,8 @@ rfc-lglock-rt-use-non-rt-for_each_cpu-in-rt-code.patch
 cpu-rt-make-hotplug-lock-a-sleeping-spinlock-on-rt.patch
 
 softirq-preempt-fix-3-re.txt
+scsi-qla2xxx-fix-bug-sleeping-function-called-from-invalid-context.patch
+upstream-net-rt-remove-preemption-disabling-in-netif_rx.patch
 
 rt-introduce-cpu-chill.patch
 fs-dcache-use-cpu-chill-in-trylock-loops.patch
@@ -578,5 +582,9 @@ net-use-cpu-chill.patch
 ntp-make-ntp-lock-raw-sigh.patch
 
 # Enable full RT
+mips-remove-smp-reserve-lock.patch
+lockdep-selftest-convert-spinlock-to-raw-spinlock.patch
+lockdep-selftest-only-do-hardirq-context-test-for-raw-spinlock.patch
+genirq-add-default-mask-cmdline-option.patch
 kconfig-disable-a-few-options-rt.patch
 kconfig-preempt-rt-full.patch

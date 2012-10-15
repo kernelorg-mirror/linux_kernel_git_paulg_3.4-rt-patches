@@ -14,4 +14,4 @@ Index: linux-3.4/localversion-rt
 --- /dev/null
 +++ linux-3.4/localversion-rt
 @@ -0,0 +1 @@
-+-rt6
++-rt8
