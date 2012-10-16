@@ -1,7 +1,7 @@
-From c4d8d60bacf033ef520a42e0117e38de740e76ad Mon Sep 17 00:00:00 2001
+From e70c3c492683490a53fb9ca2cb4864f71af5ae84 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 3 Jul 2009 08:44:43 -0500
-Subject: [PATCH 092/268] mm: More lock breaks in slab.c
+Subject: [PATCH 092/262] mm: More lock breaks in slab.c
 
 Handle __free_pages outside of the locked regions. This reduces the
 lock contention on the percpu slab locks in -rt significantly.

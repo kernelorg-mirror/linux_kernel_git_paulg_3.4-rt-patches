@@ -1,7 +1,7 @@
-From 8c0e639feec32eb7fbec794a1dcace9cdc4820f9 Mon Sep 17 00:00:00 2001
+From ea42c93e8f90122b0510c0f8c94ce7ac73beeebd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Jul 2009 22:54:51 +0200
-Subject: [PATCH 068/268] acpi: Do not disable interrupts on PREEMPT_RT
+Subject: [PATCH 068/262] acpi: Do not disable interrupts on PREEMPT_RT
 
 Use the local_irq_*_nort() variants.
 

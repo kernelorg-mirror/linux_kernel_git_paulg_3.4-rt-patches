@@ -1,7 +1,7 @@
-From 0de81bff8a99ed17592d8cb617903bc5ba83cada Mon Sep 17 00:00:00 2001
+From 2c7573264a1b1b08b49f759a84f4881447671cee Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Fri, 13 Apr 2012 12:54:21 +0200
-Subject: [PATCH 189/268] rcu: Fix build break
+Subject: [PATCH 189/262] rcu: Fix build break
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

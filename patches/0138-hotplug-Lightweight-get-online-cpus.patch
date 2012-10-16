@@ -1,7 +1,7 @@
-From a1915db1cdf38f02d293a8ca4e8db8ce0752b3be Mon Sep 17 00:00:00 2001
+From 9ce2df807c6d56bc2f5d15b45d36ce570db4178e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 15 Jun 2011 12:36:06 +0200
-Subject: [PATCH 138/268] hotplug: Lightweight get online cpus
+Subject: [PATCH 138/262] hotplug: Lightweight get online cpus
 
 get_online_cpus() is a heavy weight function which involves a global
 mutex. migrate_disable() wants a simpler construct which prevents only
@@ -18,10 +18,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 128 insertions(+), 3 deletions(-)
 
 diff --git a/include/linux/cpu.h b/include/linux/cpu.h
-index ee28844..00d2f6f8 100644
+index 78ed62f..e27c7f4 100644
 --- a/include/linux/cpu.h
 +++ b/include/linux/cpu.h
-@@ -176,6 +176,8 @@ extern struct bus_type cpu_subsys;
+@@ -177,6 +177,8 @@ extern struct bus_type cpu_subsys;
  
  extern void get_online_cpus(void);
  extern void put_online_cpus(void);
@@ -30,7 +30,7 @@ index ee28844..00d2f6f8 100644
  #define hotcpu_notifier(fn, pri)	cpu_notifier(fn, pri)
  #define register_hotcpu_notifier(nb)	register_cpu_notifier(nb)
  #define unregister_hotcpu_notifier(nb)	unregister_cpu_notifier(nb)
-@@ -198,6 +200,8 @@ static inline void cpu_hotplug_driver_unlock(void)
+@@ -199,6 +201,8 @@ static inline void cpu_hotplug_driver_unlock(void)
  
  #define get_online_cpus()	do { } while (0)
  #define put_online_cpus()	do { } while (0)

@@ -1,7 +1,7 @@
-From 63d9504fd6f97ca461ff35dc8ad45f64dfbead0f Mon Sep 17 00:00:00 2001
+From 46b5d52af257f2e7fbd6bf9ac8b52dfb20ab7fc8 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Jul 2009 16:07:37 +0200
-Subject: [PATCH 080/268] genirq: Disable random call on preempt-rt
+Subject: [PATCH 080/262] genirq: Disable random call on preempt-rt
 
 The random call introduces high latencies and is almost
 unused. Disable it for -rt.

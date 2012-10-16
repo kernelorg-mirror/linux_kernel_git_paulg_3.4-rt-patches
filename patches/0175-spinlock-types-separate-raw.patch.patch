@@ -1,7 +1,7 @@
-From 4e7c015c44e8bf6839b3e0ff65d583f01ac839e5 Mon Sep 17 00:00:00 2001
+From 538b58b7bccea7cd37ffc463013cb77739978a3d Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 19:34:01 +0200
-Subject: [PATCH 175/268] spinlock-types-separate-raw.patch
+Subject: [PATCH 175/262] spinlock-types-separate-raw.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

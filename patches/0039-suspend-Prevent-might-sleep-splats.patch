@@ -1,7 +1,7 @@
-From 3fe6d7346bf4e2bcd29f85d4a14e31998a860083 Mon Sep 17 00:00:00 2001
+From 36f3cf46cbb9216fe53e17a5f8f5b7fde22c8310 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 15 Jul 2010 10:29:00 +0200
-Subject: [PATCH 039/268] suspend: Prevent might sleep splats
+Subject: [PATCH 039/262] suspend: Prevent might sleep splats
 
 timekeeping suspend/resume calls read_persistant_clock() which takes
 rtc_lock. That results in might sleep warnings because at that point
@@ -37,7 +37,7 @@ index 645231c..e43a4a2 100644
  
  #define TAINT_PROPRIETARY_MODULE	0
 diff --git a/kernel/power/hibernate.c b/kernel/power/hibernate.c
-index e09dfbf..1aa6e1f 100644
+index 52a1817..9bba68c 100644
 --- a/kernel/power/hibernate.c
 +++ b/kernel/power/hibernate.c
 @@ -270,6 +270,8 @@ static int create_image(int platform_mode)
@@ -57,7 +57,7 @@ index e09dfbf..1aa6e1f 100644
  	local_irq_enable();
  
   Enable_cpus:
-@@ -420,6 +423,7 @@ static int resume_target_kernel(bool platform_mode)
+@@ -422,6 +425,7 @@ static int resume_target_kernel(bool platform_mode)
  		goto Enable_cpus;
  
  	local_irq_disable();
@@ -65,7 +65,7 @@ index e09dfbf..1aa6e1f 100644
  
  	error = syscore_suspend();
  	if (error)
-@@ -453,6 +457,7 @@ static int resume_target_kernel(bool platform_mode)
+@@ -455,6 +459,7 @@ static int resume_target_kernel(bool platform_mode)
  	syscore_resume();
  
   Enable_irqs:
@@ -73,7 +73,7 @@ index e09dfbf..1aa6e1f 100644
  	local_irq_enable();
  
   Enable_cpus:
-@@ -532,6 +537,7 @@ int hibernation_platform_enter(void)
+@@ -537,6 +542,7 @@ int hibernation_platform_enter(void)
  		goto Platform_finish;
  
  	local_irq_disable();
@@ -81,7 +81,7 @@ index e09dfbf..1aa6e1f 100644
  	syscore_suspend();
  	if (pm_wakeup_pending()) {
  		error = -EAGAIN;
-@@ -544,6 +550,7 @@ int hibernation_platform_enter(void)
+@@ -549,6 +555,7 @@ int hibernation_platform_enter(void)
  
   Power_up:
  	syscore_resume();
@@ -90,10 +90,10 @@ index e09dfbf..1aa6e1f 100644
  	enable_nonboot_cpus();
  
 diff --git a/kernel/power/suspend.c b/kernel/power/suspend.c
-index 396d262..d4fb331 100644
+index c8b7446..ff2dade 100644
 --- a/kernel/power/suspend.c
 +++ b/kernel/power/suspend.c
-@@ -164,6 +164,8 @@ static int suspend_enter(suspend_state_t state, bool *wakeup)
+@@ -165,6 +165,8 @@ static int suspend_enter(suspend_state_t state, bool *wakeup)
  	arch_suspend_disable_irqs();
  	BUG_ON(!irqs_disabled());
  
@@ -102,7 +102,7 @@ index 396d262..d4fb331 100644
  	error = syscore_suspend();
  	if (!error) {
  		*wakeup = pm_wakeup_pending();
-@@ -174,6 +176,8 @@ static int suspend_enter(suspend_state_t state, bool *wakeup)
+@@ -175,6 +177,8 @@ static int suspend_enter(suspend_state_t state, bool *wakeup)
  		syscore_resume();
  	}
  

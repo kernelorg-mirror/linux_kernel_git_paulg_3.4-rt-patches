@@ -1,7 +1,7 @@
-From beb04e94e8d91b3de2ad7a610d952f932430b576 Mon Sep 17 00:00:00 2001
+From 8004372e746b8df697a432d5b58bb2732bcac2ce Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 4 Nov 2011 20:48:36 +0100
-Subject: [PATCH 154/268] sched-clear-pf-thread-bound-on-fallback-rq.patch
+Subject: [PATCH 154/262] sched-clear-pf-thread-bound-on-fallback-rq.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

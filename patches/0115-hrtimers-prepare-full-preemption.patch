@@ -1,7 +1,7 @@
-From 56624b84bfff675f3e1599295030afddb3745b6a Mon Sep 17 00:00:00 2001
+From c51d676186b468e6a2f03f1b91f087ea4fdddd87 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:34 -0500
-Subject: [PATCH 115/268] hrtimers: prepare full preemption
+Subject: [PATCH 115/262] hrtimers: prepare full preemption
 
 Make cancellation of a running callback in softirq context safe
 against preemption.

@@ -1,7 +1,7 @@
-From 64f92ca4b0dbb1393046c3470cc808fd1a123785 Mon Sep 17 00:00:00 2001
+From 08d6827f70d53734276d6f769af0fb6c6aaf7a47 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 17 Aug 2009 19:49:19 +0200
-Subject: [PATCH 072/268] tty: Do not disable interrupts in put_ldisc on -rt
+Subject: [PATCH 072/262] tty: Do not disable interrupts in put_ldisc on -rt
 
 Fixes the following on PREEMPT_RT:
 

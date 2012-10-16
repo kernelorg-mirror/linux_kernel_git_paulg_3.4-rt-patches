@@ -1,7 +1,7 @@
-From 93ef7c8cd64dd128691b0ad2c2da94d6ea356035 Mon Sep 17 00:00:00 2001
+From 1a55c60d62fb1389a72246e5d958b6929ff5a022 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 10:59:58 +0200
-Subject: [PATCH 047/268] net-flip-lock-dep-thingy.patch
+Subject: [PATCH 047/262] net-flip-lock-dep-thingy.patch
 
 =======================================================
 [ INFO: possible circular locking dependency detected ]

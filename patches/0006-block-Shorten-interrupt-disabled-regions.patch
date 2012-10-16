@@ -1,7 +1,7 @@
-From b29c9f148c027636606b77a42ff10c5e09ab9dfd Mon Sep 17 00:00:00 2001
+From b7dfc94ca9b89c9f988cb4da55a9963799d36c59 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 22 Jun 2011 19:47:02 +0200
-Subject: [PATCH 006/268] block: Shorten interrupt disabled regions
+Subject: [PATCH 006/262] block: Shorten interrupt disabled regions
 
 Moving the blk_sched_flush_plug() call out of the interrupt/preempt
 disabled region in the scheduler allows us to replace

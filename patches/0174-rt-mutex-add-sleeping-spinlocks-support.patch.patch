@@ -1,7 +1,7 @@
-From 53f9c0b245385523747540f04611536459195581 Mon Sep 17 00:00:00 2001
+From 67f0d424792d7a41f866c3fc7f40b886be0c89b5 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 10 Jun 2011 11:21:25 +0200
-Subject: [PATCH 174/268] rt-mutex-add-sleeping-spinlocks-support.patch
+Subject: [PATCH 174/262] rt-mutex-add-sleeping-spinlocks-support.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -74,10 +74,10 @@ index 3561eb2..928d93e 100644
  #define DEFINE_RT_MUTEX(mutexname) \
  	struct rt_mutex mutexname = __RT_MUTEX_INITIALIZER(mutexname)
 diff --git a/kernel/futex.c b/kernel/futex.c
-index 9decb1c..3ee96ed 100644
+index 7152e87..a6abeb7 100644
 --- a/kernel/futex.c
 +++ b/kernel/futex.c
-@@ -2299,8 +2299,7 @@ static int futex_wait_requeue_pi(u32 __user *uaddr, unsigned int flags,
+@@ -2302,8 +2302,7 @@ static int futex_wait_requeue_pi(u32 __user *uaddr, unsigned int flags,
  	 * The waiter is allocated on our stack, manipulated by the requeue
  	 * code while we sleep on uaddr.
  	 */

@@ -1,7 +1,7 @@
-From f3157e3def5b15deaa7a70f36772b220fcf21e6c Mon Sep 17 00:00:00 2001
+From d8d297d5f6fe7650aedb11298d9163f957f78019 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 7 Jun 2012 07:47:03 -0400
-Subject: [PATCH 173/268] futex: Fix bug on when a requeued RT task times out
+Subject: [PATCH 173/262] futex: Fix bug on when a requeued RT task times out
 
 Requeue with timeout causes a bug with PREEMPT_RT_FULL.
 

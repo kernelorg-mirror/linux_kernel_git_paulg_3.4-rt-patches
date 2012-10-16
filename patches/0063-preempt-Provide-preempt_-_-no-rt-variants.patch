@@ -1,7 +1,7 @@
-From 314e81888939dc12563539094707d648ec6225ef Mon Sep 17 00:00:00 2001
+From 49db5bcc088bbcf18a838e1b250284c676712a4c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 24 Jul 2009 12:38:56 +0200
-Subject: [PATCH 063/268] preempt: Provide preempt_*_(no)rt variants
+Subject: [PATCH 063/262] preempt: Provide preempt_*_(no)rt variants
 
 RT needs a few preempt_disable/enable points which are not necessary
 otherwise. Implement variants to avoid #ifdeffery.

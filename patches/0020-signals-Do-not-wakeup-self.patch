@@ -1,7 +1,7 @@
-From 81f10e96d96c269fa0a0554bea18b7ddfad9ef0f Mon Sep 17 00:00:00 2001
+From b29d58785ee344340dd493e30ede04827f78b0ee Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:44 -0500
-Subject: [PATCH 020/268] signals: Do not wakeup self
+Subject: [PATCH 020/262] signals: Do not wakeup self
 
 Signals which are delivered by current to current can do without
 waking up current :)

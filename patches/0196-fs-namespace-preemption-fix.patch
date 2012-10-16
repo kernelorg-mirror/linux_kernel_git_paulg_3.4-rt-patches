@@ -1,7 +1,7 @@
-From 2a1c949dfd9a0b064364c1223581c9dfce7f501f Mon Sep 17 00:00:00 2001
+From bde930655c70f20bf3131cadc5d62acde247b97f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 19 Jul 2009 08:44:27 -0500
-Subject: [PATCH 196/268] fs: namespace preemption fix
+Subject: [PATCH 196/262] fs: namespace preemption fix
 
 On RT we cannot loop with preemption disabled here as
 mnt_make_readonly() might have been preempted. We can safely enable

@@ -1,7 +1,7 @@
-From c034b615a1575588a28904295c65a671e128126a Mon Sep 17 00:00:00 2001
+From 85acebcdb284c1e5e083b0d52f8aa5da4e5abbdb Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:33 +0200
-Subject: [PATCH 059/268] printk: 'force_early_printk' boot param to help with
+Subject: [PATCH 059/262] printk: 'force_early_printk' boot param to help with
  debugging
 
 Gives me an option to screw printk and actually see what the machine

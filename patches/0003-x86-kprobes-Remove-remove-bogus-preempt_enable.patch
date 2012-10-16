@@ -1,7 +1,7 @@
-From eb37d40499f2e795cc9e89b6ca6061330cda48ad Mon Sep 17 00:00:00 2001
+From 0f1ac0c8b91c75c6cc08ad33465c7fa64a8515b8 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 17 Mar 2011 11:02:15 +0100
-Subject: [PATCH 003/268] x86: kprobes: Remove remove bogus preempt_enable
+Subject: [PATCH 003/262] x86: kprobes: Remove remove bogus preempt_enable
 
 The CONFIG_PREEMPT=n section of setup_singlestep() contains:
 

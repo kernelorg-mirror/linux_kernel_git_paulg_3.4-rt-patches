@@ -1,7 +1,7 @@
-From 7be9536dfa0af72e8bcfe54ce731c4996fa46fc5 Mon Sep 17 00:00:00 2001
+From 8779e05c9fa84564c8d0d347d79f08f45d75f4a1 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 08:40:23 -0400
-Subject: [PATCH 151/268] sched: Postpone actual migration disalbe to schedule
+Subject: [PATCH 151/262] sched: Postpone actual migration disalbe to schedule
 
 The migrate_disable() can cause a bit of a overhead to the RT kernel,
 as changing the affinity is expensive to do at every lock encountered.

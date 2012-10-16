@@ -1,7 +1,7 @@
-From 85b306f11d24f542f083d205177c61948217c6a3 Mon Sep 17 00:00:00 2001
+From 98789c4ff44291c20d050f6a702a44bf1d7a127a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 15:44:15 +0200
-Subject: [PATCH 048/268] softirq-thread-do-softirq.patch
+Subject: [PATCH 048/262] softirq-thread-do-softirq.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

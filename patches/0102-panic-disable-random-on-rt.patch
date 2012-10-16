@@ -1,7 +1,7 @@
-From f20ac965ef8838fca88e9b689de4e3cbdd7dc7e0 Mon Sep 17 00:00:00 2001
+From 341a830a30547a79e1b4187d73440bdc550b3195 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 7 Jun 2012 07:46:55 -0400
-Subject: [PATCH 102/268] panic-disable-random-on-rt
+Subject: [PATCH 102/262] panic-disable-random-on-rt
 
 ---
  kernel/panic.c |    2 ++

@@ -1,7 +1,7 @@
-From 6eb9dda32e91e68c1612d895488ba3de1dd76d79 Mon Sep 17 00:00:00 2001
+From ddc43c6c99f9a96bf29ed4c7178864def1bcd26f Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:34 -0500
-Subject: [PATCH 108/268] timers: prepare for full preemption
+Subject: [PATCH 108/262] timers: prepare for full preemption
 
 When softirqs can be preempted we need to make sure that cancelling
 the timer from the active thread can not deadlock vs. a running timer

@@ -1,7 +1,7 @@
-From 65fb6235bb3cdda3e09a2f61b75a422eb8009788 Mon Sep 17 00:00:00 2001
+From 8cf9fa8f640ae4defe5806574ae48e8cf6e733cd Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Tue, 29 Nov 2011 20:18:22 -0500
-Subject: [PATCH 167/268] tasklet: Prevent tasklets from going into infinite
+Subject: [PATCH 167/262] tasklet: Prevent tasklets from going into infinite
  spin in RT
 
 When CONFIG_PREEMPT_RT_FULL is enabled, tasklets run as threads,

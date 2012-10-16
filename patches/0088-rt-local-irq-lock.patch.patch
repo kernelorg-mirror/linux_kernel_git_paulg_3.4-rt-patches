@@ -1,7 +1,7 @@
-From 9e57101d28853fb209e0baf76e24ea6bf26e6889 Mon Sep 17 00:00:00 2001
+From 140700840e0bfa0c0807da5685bfac7dc186dcc5 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 20 Jun 2011 09:03:47 +0200
-Subject: [PATCH 088/268] rt-local-irq-lock.patch
+Subject: [PATCH 088/262] rt-local-irq-lock.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

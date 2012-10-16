@@ -1,7 +1,7 @@
-From b439a8e43e2dacb38969825b3213a0748a3d8493 Mon Sep 17 00:00:00 2001
+From ae63055cc67c23f5dedaf3a170789ba492c2f515 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 18 Mar 2011 10:22:04 +0100
-Subject: [PATCH 079/268] genirq: Disable DEBUG_SHIRQ for rt
+Subject: [PATCH 079/262] genirq: Disable DEBUG_SHIRQ for rt
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

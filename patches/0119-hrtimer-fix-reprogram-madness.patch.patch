@@ -1,7 +1,7 @@
-From ccb1d31ca292bd1059679e642f0ec77dbb0ef309 Mon Sep 17 00:00:00 2001
+From ca67da0b17edb2f59be8842213ae1d7e2cc2363e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 14 Sep 2011 14:48:43 +0200
-Subject: [PATCH 119/268] hrtimer-fix-reprogram-madness.patch
+Subject: [PATCH 119/262] hrtimer-fix-reprogram-madness.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

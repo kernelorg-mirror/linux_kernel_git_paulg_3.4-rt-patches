@@ -1,7 +1,7 @@
-From 50e35d0470fe9ea435a3d9b6e0c87b60cc84bb5a Mon Sep 17 00:00:00 2001
+From 03f36c70410d7c2c215879a32417e57fc61d9da9 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:18 -0500
-Subject: [PATCH 028/268] drivers/net: tulip_remove_one needs to call
+Subject: [PATCH 028/262] drivers/net: tulip_remove_one needs to call
  pci_disable_device()
 
 Otherwise the device is not completely shut down.

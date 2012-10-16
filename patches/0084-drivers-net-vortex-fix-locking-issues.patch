@@ -1,7 +1,7 @@
-From d932d3ec944933cafff17c5dc5ff19f4d1867230 Mon Sep 17 00:00:00 2001
+From 398c14cfd4928fbfa44df290fb6c87b58611eae1 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Fri, 3 Jul 2009 08:30:00 -0500
-Subject: [PATCH 084/268] drivers/net: vortex fix locking issues
+Subject: [PATCH 084/262] drivers/net: vortex fix locking issues
 
 Argh, cut and paste wasn't enough...
 

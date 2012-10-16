@@ -1,7 +1,7 @@
-From 1517773d329431d0e8371eccafbc6f3251045ce6 Mon Sep 17 00:00:00 2001
+From c6e411cc917d778613c5881d5c69ec429f6ac380 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Wed, 14 Dec 2011 13:05:54 +0100
-Subject: [PATCH 195/268] rt: Improve the serial console PASS_LIMIT
+Subject: [PATCH 195/262] rt: Improve the serial console PASS_LIMIT
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

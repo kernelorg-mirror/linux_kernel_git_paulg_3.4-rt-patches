@@ -1,7 +1,7 @@
-From 3c686d84302cd39523e7938e8f49e0b31873ccbf Mon Sep 17 00:00:00 2001
+From 50fc97dfaaf23df17d42e9f372324233842d0736 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:24 -0500
-Subject: [PATCH 029/268] drivers/net: Use disable_irq_nosync() in 8139too
+Subject: [PATCH 029/262] drivers/net: Use disable_irq_nosync() in 8139too
 
 Use disable_irq_nosync() instead of disable_irq() as this might be
 called in atomic context with netpoll.

@@ -1,7 +1,7 @@
-From 6672210259b3d9f89d3de5b79d6059dfa7648717 Mon Sep 17 00:00:00 2001
+From 7741c95110fa73b7b2dc4cdf4fe000f28510dc5a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 25 Jan 2012 11:08:40 +0100
-Subject: [PATCH 120/268] timer-fd: Prevent live lock
+Subject: [PATCH 120/262] timer-fd: Prevent live lock
 
 If hrtimer_try_to_cancel() requires a retry, then depending on the
 priority setting te retry loop might prevent timer callback completion

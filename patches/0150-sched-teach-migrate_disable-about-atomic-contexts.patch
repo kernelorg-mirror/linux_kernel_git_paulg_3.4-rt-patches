@@ -1,7 +1,7 @@
-From bf54f13abe6533fd97009421c437fe6938a28f40 Mon Sep 17 00:00:00 2001
+From ff0f6f6d7b202a7f946b3803b8c8c5b7c5f5b59e Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:27 +0200
-Subject: [PATCH 150/268] sched: teach migrate_disable about atomic contexts
+Subject: [PATCH 150/262] sched: teach migrate_disable about atomic contexts
 
  <NMI>  [<ffffffff812dafd8>] spin_bug+0x94/0xa8
  [<ffffffff812db07f>] do_raw_spin_lock+0x43/0xea

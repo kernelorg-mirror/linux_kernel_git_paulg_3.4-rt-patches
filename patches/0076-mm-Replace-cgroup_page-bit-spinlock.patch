@@ -1,7 +1,7 @@
-From b44f48d4a046e67ccc5a68f26fd0e2e706264bf9 Mon Sep 17 00:00:00 2001
+From b6c2988e0ab7b69471877974f92046b323de9902 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 19 Aug 2009 09:56:42 +0200
-Subject: [PATCH 076/268] mm: Replace cgroup_page bit spinlock
+Subject: [PATCH 076/262] mm: Replace cgroup_page bit spinlock
 
 Bit spinlocks are not working on RT. Replace them.
 

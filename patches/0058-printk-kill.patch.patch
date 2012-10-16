@@ -1,7 +1,7 @@
-From ccb3aa9707a44e06d87fd92b2a0a1a02f16bfb20 Mon Sep 17 00:00:00 2001
+From 85cc2957f9e19347b2be603def7ef60b47ca90b4 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 22 Jul 2011 17:58:40 +0200
-Subject: [PATCH 058/268] printk-kill.patch
+Subject: [PATCH 058/262] printk-kill.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

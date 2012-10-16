@@ -1,7 +1,7 @@
-From 08d30ed111edfa0da51e076e0aa14a4a36260394 Mon Sep 17 00:00:00 2001
+From 648a0d2dbdf0739809175ad58231b067cf5ee20b Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:13 -0500
-Subject: [PATCH 097/268] mm: make vmstat -rt aware
+Subject: [PATCH 097/262] mm: make vmstat -rt aware
 
 Signed-off-by: Ingo Molnar <mingo@elte.hu>
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

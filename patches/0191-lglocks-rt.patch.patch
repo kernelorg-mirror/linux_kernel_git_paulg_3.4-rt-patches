@@ -1,7 +1,7 @@
-From e53be269ca6b3e0a56ad9b150ad95868de650407 Mon Sep 17 00:00:00 2001
+From 7f454f42556ee3d553ef6361695922418d576592 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 15 Jun 2011 11:02:21 +0200
-Subject: [PATCH 191/268] lglocks-rt.patch
+Subject: [PATCH 191/262] lglocks-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

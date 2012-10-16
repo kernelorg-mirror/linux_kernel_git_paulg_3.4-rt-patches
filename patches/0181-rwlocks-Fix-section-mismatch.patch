@@ -1,7 +1,7 @@
-From ae081783e734a39e67b4bbd057998191a429d7c7 Mon Sep 17 00:00:00 2001
+From 9895dba657e0e0dcac019a0b4ef48cedf4aa3ab7 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 19 Sep 2011 11:09:27 +0200
-Subject: [PATCH 181/268] rwlocks: Fix section mismatch
+Subject: [PATCH 181/262] rwlocks: Fix section mismatch
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

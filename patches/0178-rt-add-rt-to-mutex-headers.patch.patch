@@ -1,7 +1,7 @@
-From 8c2e09bc7e873fc32a9a5463c149e774f1daffb6 Mon Sep 17 00:00:00 2001
+From 53d32f8ff5703532c7612452a7c48a8ddcd3efba Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 20:56:22 +0200
-Subject: [PATCH 178/268] rt-add-rt-to-mutex-headers.patch
+Subject: [PATCH 178/262] rt-add-rt-to-mutex-headers.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

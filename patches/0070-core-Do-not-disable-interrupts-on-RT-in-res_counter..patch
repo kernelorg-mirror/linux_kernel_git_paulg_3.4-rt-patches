@@ -1,7 +1,7 @@
-From 4332df4c4364f7647b5f696c105e24433bb0059b Mon Sep 17 00:00:00 2001
+From 76bfab7d333eeb3b592bd3a89c936051c42d2e34 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:44:33 -0500
-Subject: [PATCH 070/268] core: Do not disable interrupts on RT in
+Subject: [PATCH 070/262] core: Do not disable interrupts on RT in
  res_counter.c
 
 Frederic Weisbecker reported this warning:

@@ -1,7 +1,7 @@
-From bb8d7c45e920bc194f9fbf53409fdd6f065c2187 Mon Sep 17 00:00:00 2001
+From 704379d7171c21198ead8be2588e1e9c3e925c70 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 17 Jun 2011 15:42:38 +0200
-Subject: [PATCH 089/268] cpu-rt-variants.patch
+Subject: [PATCH 089/262] cpu-rt-variants.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

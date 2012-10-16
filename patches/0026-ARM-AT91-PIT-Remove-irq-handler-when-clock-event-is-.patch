@@ -1,7 +1,7 @@
-From bb19cd0fe1a53c5aaf2b4ea2fc81629215c1ca4a Mon Sep 17 00:00:00 2001
+From fe8edd82dcced5425aaf6993164fb606892d8266 Mon Sep 17 00:00:00 2001
 From: Benedikt Spranger <b.spranger@linutronix.de>
 Date: Sat, 6 Mar 2010 17:47:10 +0100
-Subject: [PATCH 026/268] ARM: AT91: PIT: Remove irq handler when clock event
+Subject: [PATCH 026/262] ARM: AT91: PIT: Remove irq handler when clock event
  is unused
 
 Setup and remove the interrupt handler in clock event mode selection.

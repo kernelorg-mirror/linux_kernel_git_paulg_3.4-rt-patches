@@ -1,7 +1,7 @@
-From dc79de99664cc6404b822ee17a4866db45bd2f27 Mon Sep 17 00:00:00 2001
+From 303b13c8b2f0f94f149c3f23d4c6ea85dbf2b53b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 20 Jun 2011 10:42:04 +0200
-Subject: [PATCH 044/268] mm-slab-move-debug-out.patch
+Subject: [PATCH 044/262] mm-slab-move-debug-out.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

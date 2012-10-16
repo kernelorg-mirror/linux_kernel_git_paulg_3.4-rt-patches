@@ -1,7 +1,7 @@
-From 508500c0520a41083d0a54eeee6410fb6e341ae8 Mon Sep 17 00:00:00 2001
+From 919a63ad53cd652551cf8b1b09a5e549a3cf7a39 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:56 -0500
-Subject: [PATCH 022/268] signals: Allow rt tasks to cache one sigqueue struct
+Subject: [PATCH 022/262] signals: Allow rt tasks to cache one sigqueue struct
 
 To avoid allocation allow rt tasks to cache one sigqueue struct in
 task struct.
@@ -40,7 +40,7 @@ index 7987ce74..24cc7a4 100644
  /* Test if 'sig' is valid signal. Use this instead of testing _NSIG directly */
  static inline int valid_signal(unsigned long sig)
 diff --git a/kernel/exit.c b/kernel/exit.c
-index 9d81012..dcf7f95 100644
+index bfbd856..d4f8f53 100644
 --- a/kernel/exit.c
 +++ b/kernel/exit.c
 @@ -143,7 +143,7 @@ static void __exit_signal(struct task_struct *tsk)

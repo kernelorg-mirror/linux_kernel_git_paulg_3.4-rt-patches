@@ -1,7 +1,7 @@
-From 9dd70e7cd017dc9518d37a904a6a52068833efcf Mon Sep 17 00:00:00 2001
+From d09a1e924a859b2ac024a2d4f8d2f96a324d9110 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 5 Aug 2011 17:16:58 +0200
-Subject: [PATCH 035/268] mm: raw_pagefault_disable
+Subject: [PATCH 035/262] mm: raw_pagefault_disable
 
 Adding migrate_disable() to pagefault_disable() to preserve the
 per-cpu thing for kmap_atomic might not have been the best of choices.

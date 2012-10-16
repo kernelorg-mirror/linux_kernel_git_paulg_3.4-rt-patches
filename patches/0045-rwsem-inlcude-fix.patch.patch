@@ -1,7 +1,7 @@
-From f95b1ad0b7685b86b4c7e2c027eaf6ad608bbdd1 Mon Sep 17 00:00:00 2001
+From d62794d567789d7f697a3e1132aa979262710ff3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 15 Jul 2011 21:24:27 +0200
-Subject: [PATCH 045/268] rwsem-inlcude-fix.patch
+Subject: [PATCH 045/262] rwsem-inlcude-fix.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

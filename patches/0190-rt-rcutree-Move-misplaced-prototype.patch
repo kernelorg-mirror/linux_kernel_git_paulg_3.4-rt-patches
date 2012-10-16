@@ -1,7 +1,7 @@
-From 368f7cac85565e7a6fe5c5381f84556e5678249d Mon Sep 17 00:00:00 2001
+From 9535eb8ab31c7970429a0b65f6fe3d934f15e419 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Wed, 14 Dec 2011 12:51:28 +0100
-Subject: [PATCH 190/268] rt/rcutree: Move misplaced prototype
+Subject: [PATCH 190/262] rt/rcutree: Move misplaced prototype
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

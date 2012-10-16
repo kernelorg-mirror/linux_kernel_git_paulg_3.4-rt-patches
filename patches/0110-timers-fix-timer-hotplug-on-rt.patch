@@ -1,7 +1,7 @@
-From fdcb7f02cd03d6439e48f6e861a7c3050faa7c33 Mon Sep 17 00:00:00 2001
+From 44d79d68a98fdc9f3b7be7aa4d86680bd0594d28 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:32 -0500
-Subject: [PATCH 110/268] timers: fix timer hotplug on -rt
+Subject: [PATCH 110/262] timers: fix timer hotplug on -rt
 
 Here we are in the CPU_DEAD notifier, and we must not sleep nor
 enable interrupts.

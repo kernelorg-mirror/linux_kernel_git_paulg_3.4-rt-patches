@@ -1,7 +1,7 @@
-From 4ded9871b11176a9f330de3d68b568bbb3d36497 Mon Sep 17 00:00:00 2001
+From 3a8503352e34cd1dc40874dd896cebb2e176ea23 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 20 Jun 2009 11:36:54 +0200
-Subject: [PATCH 083/268] drivers/net: fix livelock issues
+Subject: [PATCH 083/262] drivers/net: fix livelock issues
 
 Preempt-RT runs into a live lock issue with the NETDEV_TX_LOCKED micro
 optimization. The reason is that the softirq thread is rescheduling
@@ -22,10 +22,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  7 files changed, 10 insertions(+), 31 deletions(-)
 
 diff --git a/drivers/net/ethernet/atheros/atl1c/atl1c_main.c b/drivers/net/ethernet/atheros/atl1c/atl1c_main.c
-index 1ef0c92..7cb889c 100644
+index 65fe632..47520ad 100644
 --- a/drivers/net/ethernet/atheros/atl1c/atl1c_main.c
 +++ b/drivers/net/ethernet/atheros/atl1c/atl1c_main.c
-@@ -2240,11 +2240,7 @@ static netdev_tx_t atl1c_xmit_frame(struct sk_buff *skb,
+@@ -2239,11 +2239,7 @@ static netdev_tx_t atl1c_xmit_frame(struct sk_buff *skb,
  	}
  
  	tpd_req = atl1c_cal_tpd_req(skb);

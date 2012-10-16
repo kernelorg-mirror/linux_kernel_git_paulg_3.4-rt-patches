@@ -1,7 +1,7 @@
-From ca8f4c59fe20dc0f9bcd39f0a74fdc862ec2fefb Mon Sep 17 00:00:00 2001
+From d1aec492c50d3ac50dc936dd3c0d135b76f7f24f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 7 Jun 2011 09:19:06 +0200
-Subject: [PATCH 128/268] sched-might-sleep-do-not-account-rcu-depth.patch
+Subject: [PATCH 128/262] sched-might-sleep-do-not-account-rcu-depth.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

@@ -1,7 +1,7 @@
-From 245b9ccad7525a4bcb632c5be254d3e968855f2f Mon Sep 17 00:00:00 2001
+From fa5e383cf6d2d181bb6a35d91af4f577275551c9 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:44 -0500
-Subject: [PATCH 123/268] posix-timers: Avoid wakeups when no timers are
+Subject: [PATCH 123/262] posix-timers: Avoid wakeups when no timers are
  active
 
 Waking the thread even when no timers are scheduled is useless.

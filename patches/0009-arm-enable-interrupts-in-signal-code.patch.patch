@@ -1,7 +1,7 @@
-From e69b5bef9c342e15a7a9c21d3d08d95e2cc369e6 Mon Sep 17 00:00:00 2001
+From 2cdd1a29f4f4722d46be35a3f543c586a7167ad4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 16:27:13 +0200
-Subject: [PATCH 009/268] arm-enable-interrupts-in-signal-code.patch
+Subject: [PATCH 009/262] arm-enable-interrupts-in-signal-code.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
