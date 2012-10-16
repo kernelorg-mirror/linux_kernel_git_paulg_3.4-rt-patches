@@ -1,7 +1,7 @@
 From b93f9b89398284da113334f7f3a6fa7ce4669922 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 30 Sep 2011 20:03:37 +0200
-Subject: [PATCH 005/254] x86: hpet: Disable MSI on Lenovo W510
+Subject: [PATCH 005/256] x86: hpet: Disable MSI on Lenovo W510
 
 MSI based per cpu timers lose interrupts when intel_idle() is enabled
 - independent of the c-state. With idle=poll the problem cannot be

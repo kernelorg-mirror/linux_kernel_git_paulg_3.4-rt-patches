@@ -1,0 +1,19 @@
+From 08ad7238f35bd9d048f61ff23b787588b6774374 Mon Sep 17 00:00:00 2001
+From: Steven Rostedt <srostedt@redhat.com>
+Date: Fri, 22 Jun 2012 19:44:35 -0400
+Subject: [PATCH 256/256] Linux 3.4.3-rt12 REBASE
+
+---
+ localversion-rt |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/localversion-rt b/localversion-rt
+index 700c857..6e44e54 100644
+--- a/localversion-rt
++++ b/localversion-rt
+@@ -1 +1 @@
+--rt8
++-rt12
+-- 
+1.7.10.4
+

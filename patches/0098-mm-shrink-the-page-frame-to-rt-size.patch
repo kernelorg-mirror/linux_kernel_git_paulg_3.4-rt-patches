@@ -1,7 +1,7 @@
 From 6257255db9d4eaffc5aeb8ed1d468a279d7ec6ed Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Fri, 3 Jul 2009 08:44:54 -0500
-Subject: [PATCH 098/254] mm: shrink the page frame to !-rt size
+Subject: [PATCH 098/256] mm: shrink the page frame to !-rt size
 
 He below is a boot-tested hack to shrink the page frame size back to
 normal.

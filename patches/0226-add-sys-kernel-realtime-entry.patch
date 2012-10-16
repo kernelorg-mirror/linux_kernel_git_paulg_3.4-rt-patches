@@ -1,7 +1,7 @@
 From ff932418ad1677de7863bea01a3618649112f9a9 Mon Sep 17 00:00:00 2001
 From: Clark Williams <williams@redhat.com>
 Date: Sat, 30 Jul 2011 21:55:53 -0500
-Subject: [PATCH 226/254] add /sys/kernel/realtime entry
+Subject: [PATCH 226/256] add /sys/kernel/realtime entry
 
 Add a /sys/kernel entry to indicate that the kernel is a
 realtime kernel.

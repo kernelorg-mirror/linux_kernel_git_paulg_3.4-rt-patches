@@ -1,7 +1,7 @@
 From eb385f251f41c0d935ba8757103da91bfea37ff4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 7 Jun 2011 11:25:03 +0200
-Subject: [PATCH 129/254] sched-cond-resched.patch
+Subject: [PATCH 129/256] sched-cond-resched.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

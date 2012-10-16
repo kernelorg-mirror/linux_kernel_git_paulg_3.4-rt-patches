@@ -1,7 +1,7 @@
 From a5b63472703b111eeac681416a5c9adfdebf974c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 14 Dec 2011 01:03:49 +0100
-Subject: [PATCH 233/254] cpumask: Disable CONFIG_CPUMASK_OFFSTACK for RT
+Subject: [PATCH 233/256] cpumask: Disable CONFIG_CPUMASK_OFFSTACK for RT
 
 We can't deal with the cpumask allocations which happen in atomic
 context (see arch/x86/kernel/apic/io_apic.c) on RT right now.

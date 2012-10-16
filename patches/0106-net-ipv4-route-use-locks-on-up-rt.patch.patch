@@ -1,7 +1,7 @@
 From 7a58629a44aee5995ac9bf89118243cbf8327a7e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 15 Jul 2011 16:24:45 +0200
-Subject: [PATCH 106/254] net-ipv4-route-use-locks-on-up-rt.patch
+Subject: [PATCH 106/256] net-ipv4-route-use-locks-on-up-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

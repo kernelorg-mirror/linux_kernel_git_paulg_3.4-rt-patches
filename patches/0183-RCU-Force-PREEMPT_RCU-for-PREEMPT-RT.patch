@@ -1,7 +1,7 @@
 From 0ffb45df3327bc3c164f55edddd809534bdd5fd5 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:30 -0500
-Subject: [PATCH 183/254] RCU: Force PREEMPT_RCU for PREEMPT-RT
+Subject: [PATCH 183/256] RCU: Force PREEMPT_RCU for PREEMPT-RT
 
 PREEMPT_RT relies on PREEMPT_RCU - only allow RCU to be configured
 interactively in the !PREEMPT_RT case.

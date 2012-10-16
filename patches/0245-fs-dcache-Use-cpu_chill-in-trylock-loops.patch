@@ -1,7 +1,7 @@
 From 85b6db2a5e388108e57ed2cdfd497718057484bd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 7 Mar 2012 21:00:34 +0100
-Subject: [PATCH 245/254] fs: dcache: Use cpu_chill() in trylock loops
+Subject: [PATCH 245/256] fs: dcache: Use cpu_chill() in trylock loops
 
 Retry loops on RT might loop forever when the modifying side was
 preempted. Use cpu_chill() instead of cpu_relax() to let the system

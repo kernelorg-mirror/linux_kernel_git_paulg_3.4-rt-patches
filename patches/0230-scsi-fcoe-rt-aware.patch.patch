@@ -1,7 +1,7 @@
 From 9baa613e3de5ece1be41ebe283bf94243f51d299 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 12 Nov 2011 14:00:48 +0100
-Subject: [PATCH 230/254] scsi-fcoe-rt-aware.patch
+Subject: [PATCH 230/256] scsi-fcoe-rt-aware.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

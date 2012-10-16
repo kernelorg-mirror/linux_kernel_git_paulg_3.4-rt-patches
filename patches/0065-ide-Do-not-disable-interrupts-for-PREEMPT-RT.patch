@@ -1,7 +1,7 @@
 From f78e7408dfebee03d7f372660083e4af6055c8a8 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:16 -0500
-Subject: [PATCH 065/254] ide: Do not disable interrupts for PREEMPT-RT
+Subject: [PATCH 065/256] ide: Do not disable interrupts for PREEMPT-RT
 
 Use the local_irq_*_nort variants.
 

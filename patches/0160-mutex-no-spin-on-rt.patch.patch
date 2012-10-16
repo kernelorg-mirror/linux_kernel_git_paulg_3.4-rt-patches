@@ -1,7 +1,7 @@
 From 53793632ac290a80d32662e3eccd2f153782a819 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:51:45 +0200
-Subject: [PATCH 160/254] mutex-no-spin-on-rt.patch
+Subject: [PATCH 160/256] mutex-no-spin-on-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

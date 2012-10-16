@@ -1,7 +1,7 @@
 From 739b46ee4ae1bf01bda5a25e53f9d5ac533430e5 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 17:09:28 +0200
-Subject: [PATCH 220/254] arm-disable-highmem-on-rt.patch
+Subject: [PATCH 220/256] arm-disable-highmem-on-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

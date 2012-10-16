@@ -1,7 +1,7 @@
 From 64817a44f529203cad1775577790f1e87ff9265b Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:28 -0500
-Subject: [PATCH 235/254] timer: Fix hotplug for -rt
+Subject: [PATCH 235/256] timer: Fix hotplug for -rt
 
 Revert the RT patch:
     Author: Ingo Molnar <mingo@elte.hu>

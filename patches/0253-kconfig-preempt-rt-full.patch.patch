@@ -1,7 +1,7 @@
 From 05348bad2b906aeb42cd5af364348eac857c4658 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 14:58:57 +0200
-Subject: [PATCH 253/254] kconfig-preempt-rt-full.patch
+Subject: [PATCH 253/256] kconfig-preempt-rt-full.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

@@ -1,7 +1,7 @@
 From 6305545190389452d153204586dbe1d2c0e8c76d Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:44 +0800
-Subject: [PATCH 143/254] hotplug: Call cpu_unplug_begin() before DOWN_PREPARE
+Subject: [PATCH 143/256] hotplug: Call cpu_unplug_begin() before DOWN_PREPARE
 
 cpu_unplug_begin() should be called before CPU_DOWN_PREPARE, because
 at CPU_DOWN_PREPARE cpu_active is cleared and sched_domain is

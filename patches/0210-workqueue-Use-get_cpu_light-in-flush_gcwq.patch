@@ -1,7 +1,7 @@
 From a9767102debd6ab7a2121638fbe6ef4839a2f86a Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:46 +0800
-Subject: [PATCH 210/254] workqueue: Use get_cpu_light() in flush_gcwq()
+Subject: [PATCH 210/256] workqueue: Use get_cpu_light() in flush_gcwq()
 
 BUG: sleeping function called from invalid context at kernel/rtmutex.c:645
 in_atomic(): 1, irqs_disabled(): 0, pid: 1739, name: bash

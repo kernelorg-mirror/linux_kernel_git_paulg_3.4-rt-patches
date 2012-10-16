@@ -1,7 +1,7 @@
 From 42bd088865832155a47f0d6adfe73d19210701a0 Mon Sep 17 00:00:00 2001
 From: Andi Kleen <ak@suse.de>
 Date: Fri, 3 Jul 2009 08:44:10 -0500
-Subject: [PATCH 204/254] x86: Disable IST stacks for debug/int 3/stack fault
+Subject: [PATCH 204/256] x86: Disable IST stacks for debug/int 3/stack fault
  for PREEMPT_RT
 
 Normally the x86-64 trap handlers for debug/int 3/stack fault run
