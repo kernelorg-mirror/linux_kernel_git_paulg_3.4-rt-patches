@@ -1,4 +1,4 @@
-From 904fe5d5a55f366513c675164b1995c9d2a1b7e5 Mon Sep 17 00:00:00 2001
+From 6dc8096eb0b3ee4d55b22929b996fa889353aa64 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 21:32:10 +0200
 Subject: [PATCH 008/262] mips-enable-interrupts-in-signal.patch

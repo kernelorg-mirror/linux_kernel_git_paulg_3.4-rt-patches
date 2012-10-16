@@ -1,4 +1,4 @@
-From 6388996c64c5f4ddaa18170da668ea6049cb3fa5 Mon Sep 17 00:00:00 2001
+From f331b8d3069c0e0a12486e929439e0b580d9cdc6 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:33 -0500
 Subject: [PATCH 234/262] sched/rt: Fix wait_task_interactive() to test
@@ -25,7 +25,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+), 2 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index b3a15fe..5c509a5 100644
+index c24fa61..f2d6e50 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1174,7 +1174,8 @@ unsigned long wait_task_inactive(struct task_struct *p, long match_state)

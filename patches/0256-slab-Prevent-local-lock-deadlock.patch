@@ -1,4 +1,4 @@
-From 105d57b4793dfeea80c4f6a8b240100926378d22 Mon Sep 17 00:00:00 2001
+From 8731f0386a5441bc0f2eebeef94ac295a01da4d6 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 11 Jul 2012 22:05:19 +0000
 Subject: [PATCH 256/262] slab: Prevent local lock deadlock

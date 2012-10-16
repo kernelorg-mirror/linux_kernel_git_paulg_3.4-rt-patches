@@ -1,4 +1,4 @@
-From 5198c64cfb0b6077f272f57a545b16d9b8e322ca Mon Sep 17 00:00:00 2001
+From 7034172c487e284cb607c4ce9dbb326fa9b655dd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 11 Apr 2012 11:26:38 +0200
 Subject: [PATCH 019/262] arm-omap-make-wakeupgen_lock-raw.patch

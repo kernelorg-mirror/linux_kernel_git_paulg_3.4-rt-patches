@@ -1,4 +1,4 @@
-From 00893829924fa3839dec2961b7f49a243cd48a9e Mon Sep 17 00:00:00 2001
+From d718eefbfa71fbda47ee677a7252235db20456db Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 22 Jun 2011 19:47:03 +0200
 Subject: [PATCH 007/262] sched: Distangle worker accounting from rq-%3Elock
@@ -30,7 +30,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  3 files changed, 47 insertions(+), 91 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 817bf70..bc3e90b 100644
+index ef6a8f2..a36a9f7 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1399,10 +1399,6 @@ static void ttwu_activate(struct rq *rq, struct task_struct *p, int en_flags)
@@ -85,7 +85,7 @@ index 817bf70..bc3e90b 100644
   * wake_up_process - Wake up a specific process
   * @p: The process to be woken up.
   *
-@@ -3331,19 +3293,6 @@ need_resched:
+@@ -3337,19 +3299,6 @@ need_resched:
  		} else {
  			deactivate_task(rq, prev, DEQUEUE_SLEEP);
  			prev->on_rq = 0;
@@ -105,7 +105,7 @@ index 817bf70..bc3e90b 100644
  		}
  		switch_count = &prev->nvcsw;
  	}
-@@ -3386,6 +3335,14 @@ static inline void sched_submit_work(struct task_struct *tsk)
+@@ -3392,6 +3341,14 @@ static inline void sched_submit_work(struct task_struct *tsk)
  {
  	if (!tsk->state || tsk_is_pi_blocked(tsk))
  		return;
@@ -120,7 +120,7 @@ index 817bf70..bc3e90b 100644
  	/*
  	 * If we are going to sleep and we have plugged IO queued,
  	 * make sure to submit it to avoid deadlocks.
-@@ -3394,12 +3351,19 @@ static inline void sched_submit_work(struct task_struct *tsk)
+@@ -3400,12 +3357,19 @@ static inline void sched_submit_work(struct task_struct *tsk)
  		blk_schedule_flush_plug(tsk);
  }
  

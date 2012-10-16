@@ -1,4 +1,4 @@
-From 12724cada09e261de240f750116ed1fa3c2cf160 Mon Sep 17 00:00:00 2001
+From b716da77029114fa9d115026981bb604abbb35ba Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 27 Sep 2011 08:40:25 -0400
 Subject: [PATCH 153/262] sched: Have migrate_disable ignore bounded threads
@@ -13,10 +13,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 9 insertions(+), 14 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index d3cb9d0..ae82471 100644
+index a42ee52..e551ace 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -3307,7 +3307,7 @@ void migrate_disable(void)
+@@ -3313,7 +3313,7 @@ void migrate_disable(void)
  {
  	struct task_struct *p = current;
  
@@ -25,7 +25,7 @@ index d3cb9d0..ae82471 100644
  #ifdef CONFIG_SCHED_DEBUG
  		p->migrate_disable_atomic++;
  #endif
-@@ -3338,7 +3338,7 @@ void migrate_enable(void)
+@@ -3344,7 +3344,7 @@ void migrate_enable(void)
  	unsigned long flags;
  	struct rq *rq;
  
@@ -34,7 +34,7 @@ index d3cb9d0..ae82471 100644
  #ifdef CONFIG_SCHED_DEBUG
  		p->migrate_disable_atomic--;
  #endif
-@@ -3359,26 +3359,21 @@ void migrate_enable(void)
+@@ -3365,26 +3365,21 @@ void migrate_enable(void)
  
  	if (unlikely(migrate_disabled_updated(p))) {
  		/*

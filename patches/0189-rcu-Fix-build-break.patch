@@ -1,4 +1,4 @@
-From 6076a7a5f230fe5526e40d19b1d42a3f8e84e52b Mon Sep 17 00:00:00 2001
+From d968602bfda32b811f03615012eaf49defc47f49 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Fri, 13 Apr 2012 12:54:21 +0200
 Subject: [PATCH 189/262] rcu: Fix build break

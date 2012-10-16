@@ -1,4 +1,4 @@
-From 331b971c1b41c4be52f6937ff44ddb6d615b9b62 Mon Sep 17 00:00:00 2001
+From 71bdff85f20120922cf6c8136ece2fc2fe056130 Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Tue, 23 Aug 2011 16:12:43 +0200
 Subject: [PATCH 149/262] sched, rt: Fix migrate_enable() thinko
@@ -21,10 +21,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 10 insertions(+), 1 deletion(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 9d892e2..40b1a85 100644
+index 21896c5..b9a0e77 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -5259,12 +5259,14 @@ void migrate_enable(void)
+@@ -5265,12 +5265,14 @@ void migrate_enable(void)
  	 */
  	rq = this_rq();
  	raw_spin_lock_irqsave(&rq->lock, flags);

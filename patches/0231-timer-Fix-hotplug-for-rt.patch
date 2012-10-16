@@ -1,4 +1,4 @@
-From a6473f3b96ae67eab5ee649c0d1eb2b3caa7d208 Mon Sep 17 00:00:00 2001
+From d92db12e08259e8a4c6a70d8372f2134ffe8242d Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:28 -0500
 Subject: [PATCH 231/262] timer: Fix hotplug for -rt

@@ -1,4 +1,4 @@
-From 764d5c743395bd58911401e5fa76cdf36e8e703b Mon Sep 17 00:00:00 2001
+From 708253b53277aaf4b98eeefbc6c23677cbfe8d10 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:27 +0200
 Subject: [PATCH 150/262] sched: teach migrate_disable about atomic contexts
@@ -49,10 +49,10 @@ index 0a4d55e..5ec238a 100644
  	cpumask_t cpus_allowed;
  
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 40b1a85..dbef25d 100644
+index b9a0e77..52e60ca 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -5190,6 +5190,17 @@ void migrate_disable(void)
+@@ -5196,6 +5196,17 @@ void migrate_disable(void)
  	unsigned long flags;
  	struct rq *rq;
  
@@ -70,7 +70,7 @@ index 40b1a85..dbef25d 100644
  	preempt_disable();
  	if (p->migrate_disable) {
  		p->migrate_disable++;
-@@ -5238,6 +5249,16 @@ void migrate_enable(void)
+@@ -5244,6 +5255,16 @@ void migrate_enable(void)
  	unsigned long flags;
  	struct rq *rq;
  

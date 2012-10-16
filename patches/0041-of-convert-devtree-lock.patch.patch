@@ -1,4 +1,4 @@
-From f8a147558afca1d34945cfe159fd591167c239e9 Mon Sep 17 00:00:00 2001
+From 167dbe67694a797bd4368a14b73b0fa2da910744 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 21 Mar 2011 14:35:34 +0100
 Subject: [PATCH 041/262] of-convert-devtree-lock.patch

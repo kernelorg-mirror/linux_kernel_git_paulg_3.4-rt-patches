@@ -1,4 +1,4 @@
-From 4beaf2c08048287f74f07405ef83a53db39c1a7c Mon Sep 17 00:00:00 2001
+From 4c674728d2fa30131564ec7c3514eeee675ff68e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 7 Jun 2011 11:25:03 +0200
 Subject: [PATCH 129/262] sched-cond-resched.patch
@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 11 insertions(+), 3 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 0198610..106743b 100644
+index 99d22ff..4294418 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -4685,9 +4685,17 @@ static inline int should_resched(void)
+@@ -4691,9 +4691,17 @@ static inline int should_resched(void)
  
  static void __cond_resched(void)
  {

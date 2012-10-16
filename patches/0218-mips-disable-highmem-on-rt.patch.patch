@@ -1,4 +1,4 @@
-From e4b252df9b96712776dca3920636bd65af240d40 Mon Sep 17 00:00:00 2001
+From 986a4438bc1c57a621edcac34394dcb22d689263 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 17:10:12 +0200
 Subject: [PATCH 218/262] mips-disable-highmem-on-rt.patch

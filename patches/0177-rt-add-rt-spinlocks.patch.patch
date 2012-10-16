@@ -1,4 +1,4 @@
-From 4598cb07c799a1c29fd1675c6dce1c7d057587f3 Mon Sep 17 00:00:00 2001
+From c5aa8622f827d739a681c62f2bc347075fa1043a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 19:43:35 +0200
 Subject: [PATCH 177/262] rt-add-rt-spinlocks.patch

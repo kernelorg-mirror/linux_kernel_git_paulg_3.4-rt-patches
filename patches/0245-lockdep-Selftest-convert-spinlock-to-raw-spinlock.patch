@@ -1,4 +1,4 @@
-From 9bd1e8732d515cb5d8278e99d05f8bbb6e75cb76 Mon Sep 17 00:00:00 2001
+From 6e1b65afa1bdbc7041d9863cee459d9d0ad3610a Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Mon, 16 Apr 2012 15:01:55 +0800
 Subject: [PATCH 245/262] lockdep: Selftest: convert spinlock to raw spinlock

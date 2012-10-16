@@ -1,4 +1,4 @@
-From ad7e25a1e1df439dcd0a6a70d1d6416240d26082 Mon Sep 17 00:00:00 2001
+From c39b5ea1442bfb0681b9afc3faf3cf54c5cfeeee Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 13 Dec 2011 21:42:19 +0100
 Subject: [PATCH 134/262] sched: ttwu: Return success when only changing the
@@ -21,7 +21,7 @@ Cc: stable-rt@vger.kernel.org
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 515dc27..5c7e533 100644
+index dc65cea..0500b63 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1593,8 +1593,10 @@ try_to_wake_up(struct task_struct *p, unsigned int state, int wake_flags)

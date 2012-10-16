@@ -1,4 +1,4 @@
-From 0acb27ff9060b3c2f8f07071a2ec8450d71c9c8c Mon Sep 17 00:00:00 2001
+From cae4821fd9b1c15f0311e973d49e5de71576ab6c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 14 Dec 2011 01:03:49 +0100
 Subject: [PATCH 229/262] cpumask: Disable CONFIG_CPUMASK_OFFSTACK for RT

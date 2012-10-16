@@ -1,4 +1,4 @@
-From 9c979669d144d9a8a9c1aee48b8fee2c0996b9cf Mon Sep 17 00:00:00 2001
+From 5072975a9f2e589bb14dd1010ce8ae90db8bc2dc Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 18 Mar 2011 09:18:52 +0100
 Subject: [PATCH 077/262] buffer_head: Replace bh_uptodate_lock for -rt
@@ -14,7 +14,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  3 files changed, 44 insertions(+), 21 deletions(-)
 
 diff --git a/fs/buffer.c b/fs/buffer.c
-index 0bc1bed..fc1a6bc 100644
+index 18669e9..6a03c04 100644
 --- a/fs/buffer.c
 +++ b/fs/buffer.c
 @@ -281,8 +281,7 @@ static void end_buffer_async_read(struct buffer_head *bh, int uptodate)
@@ -76,7 +76,7 @@ index 0bc1bed..fc1a6bc 100644
  }
  EXPORT_SYMBOL(end_buffer_async_write);
  
-@@ -3191,6 +3183,7 @@ struct buffer_head *alloc_buffer_head(gfp_t gfp_flags)
+@@ -3185,6 +3177,7 @@ struct buffer_head *alloc_buffer_head(gfp_t gfp_flags)
  	struct buffer_head *ret = kmem_cache_zalloc(bh_cachep, gfp_flags);
  	if (ret) {
  		INIT_LIST_HEAD(&ret->b_assoc_buffers);

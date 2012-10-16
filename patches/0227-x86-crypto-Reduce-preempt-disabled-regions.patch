@@ -1,4 +1,4 @@
-From 7d4ed983bb1f11c03b996a181c2f8b228d52d956 Mon Sep 17 00:00:00 2001
+From c8de0b093ca097f1437ac5eadde629b860491da0 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Mon, 14 Nov 2011 18:19:27 +0100
 Subject: [PATCH 227/262] x86: crypto: Reduce preempt disabled regions
