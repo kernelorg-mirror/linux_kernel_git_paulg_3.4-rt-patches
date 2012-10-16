@@ -1,4 +1,4 @@
-From 37a77c8c514dc179049baca9cf708cbd9ec889d5 Mon Sep 17 00:00:00 2001
+From d774c82014b7dcb179e172a1d1dd74c4a9134ef1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Apr 2010 20:20:57 +0200
 Subject: [PATCH 085/254] drivers: net: gianfar: Make RT aware

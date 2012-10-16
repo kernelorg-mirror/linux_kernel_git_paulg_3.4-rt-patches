@@ -1,4 +1,4 @@
-From 072dcd94e127102d7f7739fda0940c4bf9167729 Mon Sep 17 00:00:00 2001
+From 59251942d473c8e4f299ee9902c103a72cc21011 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 10 Apr 2012 11:14:55 +0200
 Subject: [PATCH 247/254] ntp: Make ntp_lock raw.

@@ -1,4 +1,4 @@
-From 036db7c3f65e2199b657dbb1552cf1c6e9e7d471 Mon Sep 17 00:00:00 2001
+From c7e4353ee2d2713eeec15086885b18272868ad21 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:43 +0800
 Subject: [PATCH 139/254] hotplug: sync_unplug: No " " in task name

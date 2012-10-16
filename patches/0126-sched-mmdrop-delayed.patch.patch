@@ -1,4 +1,4 @@
-From ed10eeda69cfac7525fd30348923e8bfe1cb5e97 Mon Sep 17 00:00:00 2001
+From c1b3a8f223a806714ef7449dea3f72c17dc7df02 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:20:33 +0200
 Subject: [PATCH 126/254] sched-mmdrop-delayed.patch
@@ -99,7 +99,7 @@ index e13be8a..e6cf9db 100644
   * Decrement the use count and release all resources for an mm.
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 22a962b..9f07282 100644
+index c0e6a70..f491ef7 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1934,8 +1934,12 @@ static void finish_task_switch(struct rq *rq, struct task_struct *prev)

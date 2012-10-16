@@ -251,4 +251,4 @@
 0251-genirq-Add-default-affinity-mask-command-line-option.patch
 0252-kconfig-disable-a-few-options-rt.patch.patch
 0253-kconfig-preempt-rt-full.patch.patch
-0254-Linux-3.4.2-rt10-REBASE.patch
+0254-Linux-3.4.3-rt11-REBASE.patch

@@ -1,4 +1,4 @@
-From a0898772cdac466d344b01a1c40901ef9d41df9a Mon Sep 17 00:00:00 2001
+From 080a0a26728b7755abdce03f8121e25060016599 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 3 Jul 2009 08:44:26 -0500
 Subject: [PATCH 071/254] usb: Use local_irq_*_nort() variants

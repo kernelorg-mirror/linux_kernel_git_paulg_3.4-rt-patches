@@ -1,4 +1,4 @@
-From 4ba12e13e795a5ab7f745dfe93b7509d211e8b22 Mon Sep 17 00:00:00 2001
+From 44209ae44800ce158ca708bb1db2bea4780293cf Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:14:58 +0200
 Subject: [PATCH 148/254] sched: Generic migrate_disable
@@ -122,7 +122,7 @@ index 980c525..3001ba5 100644
  /*
   * Callback to arch code if there's nosmp or maxcpus=0 on the
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index d64b1e5..bfd712b 100644
+index fb1e8bb..954dfa9 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -4976,7 +4976,7 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)

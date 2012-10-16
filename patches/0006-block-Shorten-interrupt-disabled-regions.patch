@@ -1,4 +1,4 @@
-From 4c4eaef1d39d975749f3c7da11aca53749b99052 Mon Sep 17 00:00:00 2001
+From e99d8e52a650c0c18348d634ea28798c366c86c1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 22 Jun 2011 19:47:02 +0200
 Subject: [PATCH 006/254] block: Shorten interrupt disabled regions

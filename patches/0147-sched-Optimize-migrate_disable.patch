@@ -1,4 +1,4 @@
-From 1b0ce6cde45798eb04d05af34efd4c40ba3f7220 Mon Sep 17 00:00:00 2001
+From 9a207be37e0cb2c7f9b14ba7eb53ebf4c52381cc Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:03:35 +0200
 Subject: [PATCH 147/254] sched: Optimize migrate_disable
@@ -13,7 +13,7 @@ Link: http://lkml.kernel.org/n/tip-cbz6hkl5r5mvwtx5s3tor2y6@git.kernel.org
  1 file changed, 20 insertions(+), 4 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 8109af2..d64b1e5 100644
+index 42efb3c..fb1e8bb 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -5071,7 +5071,19 @@ void migrate_disable(void)
