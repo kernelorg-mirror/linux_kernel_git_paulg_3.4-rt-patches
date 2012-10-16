@@ -1,4 +1,4 @@
-From d9a4a8832dc1117052ee55a0138d041189a7e7c5 Mon Sep 17 00:00:00 2001
+From 176f44ed17f796514140ad42a39c9be99c847e4e Mon Sep 17 00:00:00 2001
 From: Oleg Nesterov <oleg@redhat.com>
 Date: Thu, 7 Jun 2012 07:46:44 -0400
 Subject: [PATCH 023/262] signal/x86: Delay calling signals in atomic
@@ -81,10 +81,10 @@ index 115eac4..c67d83f 100644
  	if (thread_info_flags & _TIF_SIGPENDING)
  		do_signal(regs);
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 3af0fc9..30a12ca 100644
+index b336b9e..55cbb63 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1440,6 +1440,10 @@ struct task_struct {
+@@ -1443,6 +1443,10 @@ struct task_struct {
  	sigset_t blocked, real_blocked;
  	sigset_t saved_sigmask;	/* restored if set_restore_sigmask() was used */
  	struct sigpending pending;

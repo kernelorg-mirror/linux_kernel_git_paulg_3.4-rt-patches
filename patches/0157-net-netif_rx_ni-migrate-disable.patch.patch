@@ -1,4 +1,4 @@
-From c3f725778fc842ad749820d16e257711dcebc928 Mon Sep 17 00:00:00 2001
+From d3c58111e6674e1f974e99f7e1867f3142e0d396 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 16:29:27 +0200
 Subject: [PATCH 157/262] net-netif_rx_ni-migrate-disable.patch
@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/net/core/dev.c b/net/core/dev.c
-index e8d5703..198815c 100644
+index 3baf997..fe5d181 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
-@@ -2940,11 +2940,11 @@ int netif_rx_ni(struct sk_buff *skb)
+@@ -2958,11 +2958,11 @@ int netif_rx_ni(struct sk_buff *skb)
  {
  	int err;
  

@@ -1,4 +1,4 @@
-From 9de448ddda5fc2c4c74281d5910a9c496b5ddd1b Mon Sep 17 00:00:00 2001
+From 7751da779567dd4a5853f36a8db6121738ac61e0 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:37 -0500
 Subject: [PATCH 093/262] mm: page_alloc: rt-friendly per-cpu pages
@@ -17,7 +17,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 37 insertions(+), 16 deletions(-)
 
 diff --git a/mm/page_alloc.c b/mm/page_alloc.c
-index b27e8cb..dbe4146 100644
+index bace229..b0f5314 100644
 --- a/mm/page_alloc.c
 +++ b/mm/page_alloc.c
 @@ -57,6 +57,7 @@

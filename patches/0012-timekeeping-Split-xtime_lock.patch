@@ -1,4 +1,4 @@
-From 3cff1accfff48d63b7dea998b4791c763b0162f7 Mon Sep 17 00:00:00 2001
+From 21991079ba20d4000751f68bb5f5eaf8af097f45 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Mar 2012 15:14:06 +0100
 Subject: [PATCH 012/262] timekeeping: Split xtime_lock
@@ -79,7 +79,7 @@ index 4e265b9..c91100d 100644
 +extern raw_spinlock_t xtime_lock;
 +extern seqcount_t xtime_seq;
 diff --git a/kernel/time/tick-sched.c b/kernel/time/tick-sched.c
-index 5a3be35..c7c5ada 100644
+index 2a8766c..d81185f 100644
 --- a/kernel/time/tick-sched.c
 +++ b/kernel/time/tick-sched.c
 @@ -56,7 +56,8 @@ static void tick_do_update_jiffies64(ktime_t now)
@@ -119,7 +119,7 @@ index 5a3be35..c7c5ada 100644
  	return period;
  }
  
-@@ -316,11 +320,11 @@ static void tick_nohz_stop_sched_tick(struct tick_sched *ts)
+@@ -317,11 +321,11 @@ static void tick_nohz_stop_sched_tick(struct tick_sched *ts)
  	ts->idle_calls++;
  	/* Read jiffies and the time when jiffies were updated last */
  	do {
@@ -134,7 +134,7 @@ index 5a3be35..c7c5ada 100644
  	if (rcu_needs_cpu(cpu) || printk_needs_cpu(cpu) ||
  	    arch_needs_cpu(cpu)) {
 diff --git a/kernel/time/timekeeping.c b/kernel/time/timekeeping.c
-index 7c50de8..8ce6912 100644
+index 12843e9..f4e5eaf 100644
 --- a/kernel/time/timekeeping.c
 +++ b/kernel/time/timekeeping.c
 @@ -76,8 +76,9 @@ struct timekeeper {
@@ -231,7 +231,7 @@ index 7c50de8..8ce6912 100644
  	timespec_add_ns(ts_raw, nsecs_raw);
  	timespec_add_ns(ts_real, nsecs_real);
 @@ -388,7 +390,8 @@ int do_settimeofday(const struct timespec *tv)
- 	if ((unsigned long)tv->tv_nsec >= NSEC_PER_SEC)
+ 	if (!timespec_valid_strict(tv))
  		return -EINVAL;
  
 -	write_seqlock_irqsave(&timekeeper.lock, flags);
@@ -250,7 +250,7 @@ index 7c50de8..8ce6912 100644
  
  	/* signal hrtimers about time change */
  	clock_was_set();
-@@ -424,7 +428,8 @@ int timekeeping_inject_offset(struct timespec *ts)
+@@ -426,7 +430,8 @@ int timekeeping_inject_offset(struct timespec *ts)
  	if ((unsigned long)ts->tv_nsec >= NSEC_PER_SEC)
  		return -EINVAL;
  
@@ -260,8 +260,8 @@ index 7c50de8..8ce6912 100644
  
  	timekeeping_forward_now();
  
-@@ -434,7 +439,8 @@ int timekeeping_inject_offset(struct timespec *ts)
- 
+@@ -443,7 +448,8 @@ int timekeeping_inject_offset(struct timespec *ts)
+ error: /* even if we error out, we forwarded the time, so call update */
  	timekeeping_update(true);
  
 -	write_sequnlock_irqrestore(&timekeeper.lock, flags);
@@ -270,7 +270,7 @@ index 7c50de8..8ce6912 100644
  
  	/* signal hrtimers about time change */
  	clock_was_set();
-@@ -455,7 +461,8 @@ static int change_clocksource(void *data)
+@@ -464,7 +470,8 @@ static int change_clocksource(void *data)
  
  	new = (struct clocksource *) data;
  
@@ -280,7 +280,7 @@ index 7c50de8..8ce6912 100644
  
  	timekeeping_forward_now();
  	if (!new->enable || new->enable(new) == 0) {
-@@ -466,7 +473,8 @@ static int change_clocksource(void *data)
+@@ -475,7 +482,8 @@ static int change_clocksource(void *data)
  	}
  	timekeeping_update(true);
  
@@ -290,7 +290,7 @@ index 7c50de8..8ce6912 100644
  
  	return 0;
  }
-@@ -513,11 +521,11 @@ void getrawmonotonic(struct timespec *ts)
+@@ -522,11 +530,11 @@ void getrawmonotonic(struct timespec *ts)
  	s64 nsecs;
  
  	do {
@@ -304,7 +304,7 @@ index 7c50de8..8ce6912 100644
  
  	timespec_add_ns(ts, nsecs);
  }
-@@ -533,11 +541,11 @@ int timekeeping_valid_for_hres(void)
+@@ -542,11 +550,11 @@ int timekeeping_valid_for_hres(void)
  	int ret;
  
  	do {
@@ -318,7 +318,7 @@ index 7c50de8..8ce6912 100644
  
  	return ret;
  }
-@@ -550,11 +558,11 @@ u64 timekeeping_max_deferment(void)
+@@ -559,11 +567,11 @@ u64 timekeeping_max_deferment(void)
  	unsigned long seq;
  	u64 ret;
  	do {
@@ -332,9 +332,9 @@ index 7c50de8..8ce6912 100644
  
  	return ret;
  }
-@@ -601,11 +609,13 @@ void __init timekeeping_init(void)
- 	read_persistent_clock(&now);
- 	read_boot_clock(&boot);
+@@ -623,11 +631,13 @@ void __init timekeeping_init(void)
+ 		boot.tv_nsec = 0;
+ 	}
  
 -	seqlock_init(&timekeeper.lock);
 +	raw_spin_lock_init(&timekeeper.lock);
@@ -348,7 +348,7 @@ index 7c50de8..8ce6912 100644
  	clock = clocksource_default_clock();
  	if (clock->enable)
  		clock->enable(clock);
-@@ -624,7 +634,8 @@ void __init timekeeping_init(void)
+@@ -646,7 +656,8 @@ void __init timekeeping_init(void)
  	update_rt_offset();
  	timekeeper.total_sleep_time.tv_sec = 0;
  	timekeeper.total_sleep_time.tv_nsec = 0;
@@ -358,7 +358,7 @@ index 7c50de8..8ce6912 100644
  }
  
  /* time in seconds when suspend began */
-@@ -678,7 +689,8 @@ void timekeeping_inject_sleeptime(struct timespec *delta)
+@@ -700,7 +711,8 @@ void timekeeping_inject_sleeptime(struct timespec *delta)
  	if (!(ts.tv_sec == 0 && ts.tv_nsec == 0))
  		return;
  
@@ -368,7 +368,7 @@ index 7c50de8..8ce6912 100644
  
  	timekeeping_forward_now();
  
-@@ -686,7 +698,8 @@ void timekeeping_inject_sleeptime(struct timespec *delta)
+@@ -708,7 +720,8 @@ void timekeeping_inject_sleeptime(struct timespec *delta)
  
  	timekeeping_update(true);
  
@@ -378,7 +378,7 @@ index 7c50de8..8ce6912 100644
  
  	/* signal hrtimers about time change */
  	clock_was_set();
-@@ -709,7 +722,8 @@ static void timekeeping_resume(void)
+@@ -731,7 +744,8 @@ static void timekeeping_resume(void)
  
  	clocksource_resume();
  
@@ -388,7 +388,7 @@ index 7c50de8..8ce6912 100644
  
  	if (timespec_compare(&ts, &timekeeping_suspend_time) > 0) {
  		ts = timespec_sub(ts, timekeeping_suspend_time);
-@@ -720,7 +734,8 @@ static void timekeeping_resume(void)
+@@ -742,7 +756,8 @@ static void timekeeping_resume(void)
  	timekeeper.ntp_error = 0;
  	timekeeping_suspended = 0;
  	timekeeping_update(false);
@@ -398,7 +398,7 @@ index 7c50de8..8ce6912 100644
  
  	touch_softlockup_watchdog();
  
-@@ -738,7 +753,8 @@ static int timekeeping_suspend(void)
+@@ -760,7 +775,8 @@ static int timekeeping_suspend(void)
  
  	read_persistent_clock(&timekeeping_suspend_time);
  
@@ -408,7 +408,7 @@ index 7c50de8..8ce6912 100644
  	timekeeping_forward_now();
  	timekeeping_suspended = 1;
  
-@@ -761,7 +777,8 @@ static int timekeeping_suspend(void)
+@@ -783,7 +799,8 @@ static int timekeeping_suspend(void)
  		timekeeping_suspend_time =
  			timespec_add(timekeeping_suspend_time, delta_delta);
  	}
@@ -418,7 +418,7 @@ index 7c50de8..8ce6912 100644
  
  	clockevents_notify(CLOCK_EVT_NOTIFY_SUSPEND, NULL);
  	clocksource_suspend();
-@@ -1022,7 +1039,8 @@ static void update_wall_time(void)
+@@ -1044,7 +1061,8 @@ static void update_wall_time(void)
  	int shift = 0, maxshift;
  	unsigned long flags;
  
@@ -428,7 +428,7 @@ index 7c50de8..8ce6912 100644
  
  	/* Make sure we're fully resumed: */
  	if (unlikely(timekeeping_suspended))
-@@ -1112,8 +1130,8 @@ static void update_wall_time(void)
+@@ -1137,8 +1155,8 @@ static void update_wall_time(void)
  	timekeeping_update(false);
  
  out:
@@ -439,7 +439,7 @@ index 7c50de8..8ce6912 100644
  }
  
  /**
-@@ -1159,13 +1177,13 @@ void get_monotonic_boottime(struct timespec *ts)
+@@ -1184,13 +1202,13 @@ void get_monotonic_boottime(struct timespec *ts)
  	WARN_ON(timekeeping_suspended);
  
  	do {
@@ -455,7 +455,7 @@ index 7c50de8..8ce6912 100644
  
  	set_normalized_timespec(ts, ts->tv_sec + tomono.tv_sec + sleep.tv_sec,
  			ts->tv_nsec + tomono.tv_nsec + sleep.tv_nsec + nsecs);
-@@ -1216,10 +1234,10 @@ struct timespec current_kernel_time(void)
+@@ -1241,10 +1259,10 @@ struct timespec current_kernel_time(void)
  	unsigned long seq;
  
  	do {
@@ -468,7 +468,7 @@ index 7c50de8..8ce6912 100644
  
  	return now;
  }
-@@ -1231,11 +1249,11 @@ struct timespec get_monotonic_coarse(void)
+@@ -1256,11 +1274,11 @@ struct timespec get_monotonic_coarse(void)
  	unsigned long seq;
  
  	do {
@@ -482,7 +482,7 @@ index 7c50de8..8ce6912 100644
  
  	set_normalized_timespec(&now, now.tv_sec + mono.tv_sec,
  				now.tv_nsec + mono.tv_nsec);
-@@ -1267,11 +1285,11 @@ void get_xtime_and_monotonic_and_sleep_offset(struct timespec *xtim,
+@@ -1292,11 +1310,11 @@ void get_xtime_and_monotonic_and_sleep_offset(struct timespec *xtim,
  	unsigned long seq;
  
  	do {
@@ -496,7 +496,7 @@ index 7c50de8..8ce6912 100644
  }
  
  #ifdef CONFIG_HIGH_RES_TIMERS
-@@ -1317,9 +1335,9 @@ ktime_t ktime_get_monotonic_offset(void)
+@@ -1342,9 +1360,9 @@ ktime_t ktime_get_monotonic_offset(void)
  	struct timespec wtom;
  
  	do {
@@ -508,7 +508,7 @@ index 7c50de8..8ce6912 100644
  
  	return timespec_to_ktime(wtom);
  }
-@@ -1334,7 +1352,9 @@ EXPORT_SYMBOL_GPL(ktime_get_monotonic_offset);
+@@ -1359,7 +1377,9 @@ EXPORT_SYMBOL_GPL(ktime_get_monotonic_offset);
   */
  void xtime_update(unsigned long ticks)
  {

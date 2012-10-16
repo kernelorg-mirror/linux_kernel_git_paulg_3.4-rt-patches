@@ -1,4 +1,4 @@
-From 110c40c9af14c65fc1e5fc45f67b21647e9078b8 Mon Sep 17 00:00:00 2001
+From fae6e277d2a7563be586df2e72a8451c2a0fcf85 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 13 Dec 2010 16:33:39 +0100
 Subject: [PATCH 201/262] x86: Convert mce timer to hrtimer

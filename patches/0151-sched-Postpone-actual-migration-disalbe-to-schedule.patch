@@ -1,4 +1,4 @@
-From e8cb3399955e8db368e4338d82f0d174b769df71 Mon Sep 17 00:00:00 2001
+From d7f105a72f5c0caa6126d7e0f9386a897a224adf Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 08:40:23 -0400
 Subject: [PATCH 151/262] sched: Postpone actual migration disalbe to schedule
@@ -23,7 +23,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 132 insertions(+), 119 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 52e60ca..c0271a2 100644
+index 09e04f4..7944b00 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3273,6 +3273,135 @@ static inline void schedule_debug(struct task_struct *prev)

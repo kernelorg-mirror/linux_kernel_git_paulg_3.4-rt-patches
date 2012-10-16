@@ -1,4 +1,4 @@
-From b2cd09fd9c954590bcbbbc92818fdbf9d575ffdf Mon Sep 17 00:00:00 2001
+From b40b014f3d66e63904ed62a6ff957f734dc6b504 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 22 Jul 2011 17:58:40 +0200
 Subject: [PATCH 058/262] printk-kill.patch

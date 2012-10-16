@@ -1,4 +1,4 @@
-From 9c48fbd50f131c624577a2934210b28cddd98aa8 Mon Sep 17 00:00:00 2001
+From 0382dbbed196e043ea79ce222f43a77b38b8cc32 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 29 Sep 2011 12:24:30 -0500
 Subject: [PATCH 014/262] tracing: Account for preempt off in
@@ -28,7 +28,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 9 insertions(+)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index a36a9f7..82ba3a9 100644
+index fbf591c..bb87178 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3449,7 +3449,16 @@ asmlinkage void __sched notrace preempt_schedule(void)

@@ -1,4 +1,4 @@
-From 6ea9c4575f7da23c70c94b6fced05982b1272412 Mon Sep 17 00:00:00 2001
+From 8489e355e34d75fe8a3ae58ca53be949b24c4539 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 7 Mar 2012 21:10:04 +0100
 Subject: [PATCH 242/262] net: Use cpu_chill() instead of cpu_relax()
@@ -15,7 +15,7 @@ Cc: stable-rt@vger.kernel.org
  2 files changed, 5 insertions(+), 3 deletions(-)
 
 diff --git a/net/packet/af_packet.c b/net/packet/af_packet.c
-index 4f2c0df..8194092 100644
+index 078fdff..57b974c 100644
 --- a/net/packet/af_packet.c
 +++ b/net/packet/af_packet.c
 @@ -88,6 +88,7 @@

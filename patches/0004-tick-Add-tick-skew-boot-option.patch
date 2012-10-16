@@ -1,4 +1,4 @@
-From 665f87326693f30527a3b5115093c34156edaea2 Mon Sep 17 00:00:00 2001
+From 9e8d4ae03de92527a7a69a37b9f94768ca7f0449 Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <mgalbraith@suse.de>
 Date: Tue, 8 May 2012 12:20:58 +0200
 Subject: [PATCH 004/262] tick: Add tick skew boot option
@@ -66,10 +66,10 @@ index c1601e5..1e0150e 100644
  			If this boot parameter is not specified, only the first
  			security module asking for security registration will be
 diff --git a/kernel/time/tick-sched.c b/kernel/time/tick-sched.c
-index fd4e160..5a3be35 100644
+index e603477..2a8766c 100644
 --- a/kernel/time/tick-sched.c
 +++ b/kernel/time/tick-sched.c
-@@ -816,6 +816,16 @@ static enum hrtimer_restart tick_sched_timer(struct hrtimer *timer)
+@@ -817,6 +817,16 @@ static enum hrtimer_restart tick_sched_timer(struct hrtimer *timer)
  	return HRTIMER_RESTART;
  }
  
@@ -86,7 +86,7 @@ index fd4e160..5a3be35 100644
  /**
   * tick_setup_sched_timer - setup the tick emulation timer
   */
-@@ -833,6 +843,14 @@ void tick_setup_sched_timer(void)
+@@ -834,6 +844,14 @@ void tick_setup_sched_timer(void)
  	/* Get the next period (per cpu) */
  	hrtimer_set_expires(&ts->sched_timer, tick_init_jiffy_update());
  

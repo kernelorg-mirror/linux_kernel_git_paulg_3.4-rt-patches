@@ -1,4 +1,4 @@
-From 326e5d670bdb0ed9420d780468fed39f0d8b13a8 Mon Sep 17 00:00:00 2001
+From e913ffca6d18f73ab95f2333359d0047895ae196 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 15:57:18 +0200
 Subject: [PATCH 161/262] softirq-local-lock.patch
@@ -88,10 +88,10 @@ index d3b1727..e53bd8b 100644
   * Autoprobing for irqs:
   *
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 5ec238a..bd923ec 100644
+index 5278106..afc920b 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1645,6 +1645,7 @@ struct task_struct {
+@@ -1648,6 +1648,7 @@ struct task_struct {
  #endif
  #ifdef CONFIG_PREEMPT_RT_BASE
  	struct rcu_head put_rcu;

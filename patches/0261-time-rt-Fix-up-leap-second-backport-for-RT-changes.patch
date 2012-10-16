@@ -1,4 +1,4 @@
-From 68044bb23ec20a9fd802279f1786e6cadd9c830e Mon Sep 17 00:00:00 2001
+From 1ac8483630106c1af5615b3d2825b0cc0efd6d1a Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 2 Aug 2012 18:56:52 -0400
 Subject: [PATCH 261/262] time/rt: Fix up leap-second backport for RT changes
@@ -31,10 +31,10 @@ index bca6928..8b3d423 100644
  }
  
 diff --git a/kernel/time/timekeeping.c b/kernel/time/timekeeping.c
-index 8ce6912..4e2432a 100644
+index f4e5eaf..cadbe23 100644
 --- a/kernel/time/timekeeping.c
 +++ b/kernel/time/timekeeping.c
-@@ -1308,7 +1308,7 @@ ktime_t ktime_get_update_offsets(ktime_t *offs_real, ktime_t *offs_boot)
+@@ -1333,7 +1333,7 @@ ktime_t ktime_get_update_offsets(ktime_t *offs_real, ktime_t *offs_boot)
  	u64 secs, nsecs;
  
  	do {
@@ -43,7 +43,7 @@ index 8ce6912..4e2432a 100644
  
  		secs = timekeeper.xtime.tv_sec;
  		nsecs = timekeeper.xtime.tv_nsec;
-@@ -1318,7 +1318,7 @@ ktime_t ktime_get_update_offsets(ktime_t *offs_real, ktime_t *offs_boot)
+@@ -1343,7 +1343,7 @@ ktime_t ktime_get_update_offsets(ktime_t *offs_real, ktime_t *offs_boot)
  
  		*offs_real = timekeeper.offs_real;
  		*offs_boot = timekeeper.offs_boot;

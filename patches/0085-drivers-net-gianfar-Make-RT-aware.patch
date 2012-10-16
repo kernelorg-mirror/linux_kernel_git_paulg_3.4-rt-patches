@@ -1,4 +1,4 @@
-From 7a38713bdfade39da3504c0ba54190d3dc038139 Mon Sep 17 00:00:00 2001
+From d08f0f551238fdb4527efa6b4ed093069d004ad2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Apr 2010 20:20:57 +0200
 Subject: [PATCH 085/262] drivers: net: gianfar: Make RT aware
@@ -16,7 +16,7 @@ Tested-by: Xianghua Xiao <xiaoxianghua@gmail.com>
  1 file changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/drivers/net/ethernet/freescale/gianfar.c b/drivers/net/ethernet/freescale/gianfar.c
-index 24381e1..e8c9a06 100644
+index 0819a74..c8d1517 100644
 --- a/drivers/net/ethernet/freescale/gianfar.c
 +++ b/drivers/net/ethernet/freescale/gianfar.c
 @@ -1643,7 +1643,7 @@ void stop_gfar(struct net_device *dev)

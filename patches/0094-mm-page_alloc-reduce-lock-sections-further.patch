@@ -1,4 +1,4 @@
-From c4e1c15203eabe5c483000b2e992b989d6bf9949 Mon Sep 17 00:00:00 2001
+From d8cb26d3dbeab80529c4ae325803932eca08e640 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 3 Jul 2009 08:44:37 -0500
 Subject: [PATCH 094/262] mm: page_alloc reduce lock sections further
@@ -13,7 +13,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 58 insertions(+), 19 deletions(-)
 
 diff --git a/mm/page_alloc.c b/mm/page_alloc.c
-index dbe4146..2edd044 100644
+index b0f5314..9f0c53e 100644
 --- a/mm/page_alloc.c
 +++ b/mm/page_alloc.c
 @@ -632,7 +632,7 @@ static inline int free_pages_check(struct page *page)

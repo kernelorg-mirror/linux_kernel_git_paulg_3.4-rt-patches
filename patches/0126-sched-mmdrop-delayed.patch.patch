@@ -1,4 +1,4 @@
-From e8541ae81552e15138de416377e2bcbb3c671fac Mon Sep 17 00:00:00 2001
+From 627e2c9d1708572608410785b73917877094a85f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:20:33 +0200
 Subject: [PATCH 126/262] sched-mmdrop-delayed.patch
@@ -37,10 +37,10 @@ index b01cd4b..55a7a10 100644
  
  static inline void mm_init_cpumask(struct mm_struct *mm)
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index a60a541..e39932d 100644
+index d326bab..cec9af1 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -2332,12 +2332,24 @@ extern struct mm_struct * mm_alloc(void);
+@@ -2335,12 +2335,24 @@ extern struct mm_struct * mm_alloc(void);
  
  /* mmdrop drops the mm and the page tables */
  extern void __mmdrop(struct mm_struct *);
@@ -99,7 +99,7 @@ index e13be8a..e6cf9db 100644
   * Decrement the use count and release all resources for an mm.
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 295bc92..8f8f94c 100644
+index 9872f83..dd3b76f 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1934,8 +1934,12 @@ static void finish_task_switch(struct rq *rq, struct task_struct *prev)

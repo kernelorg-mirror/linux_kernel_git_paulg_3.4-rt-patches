@@ -1,4 +1,4 @@
-From 291d83a3a80e17ca411dcae0efb22f2ab09d1a06 Mon Sep 17 00:00:00 2001
+From 929ecbff29a8c9967522fd0630e06421bcf53fa3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:31 -0500
 Subject: [PATCH 116/262] hrtimer: fixup hrtimer callback changes for
@@ -378,7 +378,7 @@ index 45b923b..392fa07 100644
  
  /**
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 82ba3a9..d75c7fa 100644
+index bb87178..eb096e0 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -480,6 +480,7 @@ static void init_rq_hrtick(struct rq *rq)
@@ -402,10 +402,10 @@ index 44af55e..8bb9f00 100644
  }
  
 diff --git a/kernel/time/tick-sched.c b/kernel/time/tick-sched.c
-index c7c5ada..620d108 100644
+index d81185f..ad58d13 100644
 --- a/kernel/time/tick-sched.c
 +++ b/kernel/time/tick-sched.c
-@@ -842,6 +842,7 @@ void tick_setup_sched_timer(void)
+@@ -843,6 +843,7 @@ void tick_setup_sched_timer(void)
  	 * Emulate tick processing via per-CPU hrtimers:
  	 */
  	hrtimer_init(&ts->sched_timer, CLOCK_MONOTONIC, HRTIMER_MODE_ABS);

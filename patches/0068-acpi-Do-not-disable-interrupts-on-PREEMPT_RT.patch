@@ -1,4 +1,4 @@
-From 80a35a0b07183e020c75da1dd76a7ee60cb686c6 Mon Sep 17 00:00:00 2001
+From 1210615e8a951d80d5a62d33e34a1b212a4780e4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Jul 2009 22:54:51 +0200
 Subject: [PATCH 068/262] acpi: Do not disable interrupts on PREEMPT_RT

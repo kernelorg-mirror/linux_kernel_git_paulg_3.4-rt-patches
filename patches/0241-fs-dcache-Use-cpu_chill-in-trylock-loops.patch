@@ -1,4 +1,4 @@
-From ceb6d2a3e1e0791ce6225bd51cef90e00019e87b Mon Sep 17 00:00:00 2001
+From 34aa5fa495d47097f70d78e149d8ba562ba6b4f2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 7 Mar 2012 21:00:34 +0100
 Subject: [PATCH 241/262] fs: dcache: Use cpu_chill() in trylock loops
@@ -42,7 +42,7 @@ index 1feb68e..859badd 100644
  			}
  			spin_unlock(&p->d_lock);
 diff --git a/fs/dcache.c b/fs/dcache.c
-index b80531c..0801198 100644
+index 10fab26..ac22e50 100644
 --- a/fs/dcache.c
 +++ b/fs/dcache.c
 @@ -37,6 +37,7 @@

@@ -1,4 +1,4 @@
-From 237638f2bf0d63d63d4449ddb03d01ee2b7221a6 Mon Sep 17 00:00:00 2001
+From b60965873eebebdab9136c219ad795bed8e2860d Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 22 Jun 2012 07:25:14 -0400
 Subject: [PATCH 250/262] spinlock/rt: Include bug.h in spinlock_rt.h to

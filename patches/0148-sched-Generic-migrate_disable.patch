@@ -1,4 +1,4 @@
-From 56bdadd07a4713e1d6c610d600dec06a9f249cf0 Mon Sep 17 00:00:00 2001
+From c441cf20ada602bb40eadb9c506a803ac8cc52e9 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:14:58 +0200
 Subject: [PATCH 148/262] sched: Generic migrate_disable
@@ -65,10 +65,10 @@ index 714a08c..5af46d0 100644
  
  #ifdef CONFIG_PREEMPT_NOTIFIERS
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index ed7df7b..0a4d55e 100644
+index 596e86e..e4dae23 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1302,7 +1302,9 @@ struct task_struct {
+@@ -1305,7 +1305,9 @@ struct task_struct {
  #endif
  
  	unsigned int policy;
@@ -78,7 +78,7 @@ index ed7df7b..0a4d55e 100644
  	cpumask_t cpus_allowed;
  
  #ifdef CONFIG_PREEMPT_RCU
-@@ -2779,11 +2781,22 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
+@@ -2782,11 +2784,22 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
  
  #endif /* CONFIG_SMP */
  
@@ -122,7 +122,7 @@ index 980c525..3001ba5 100644
  /*
   * Callback to arch code if there's nosmp or maxcpus=0 on the
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 153d37b..21896c5 100644
+index 4f489a4..3e6ae18 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -5113,7 +5113,7 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)

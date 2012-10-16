@@ -1,4 +1,4 @@
-From 64d481176d8dbd6773b02b2ed59f5ae697a53a6c Mon Sep 17 00:00:00 2001
+From 4011933997f0cd9e5d556f3407ffec666ce72189 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 6 Nov 2011 12:26:18 +0100
 Subject: [PATCH 225/262] x86-kvm-require-const-tsc-for-rt.patch

@@ -1,4 +1,4 @@
-From ed50b10c6126baae74d84b9023774d7568bcbd38 Mon Sep 17 00:00:00 2001
+From e85bc8ea44da1e50ebb833ca1fee1369aafcf7cb Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:37 -0500
 Subject: [PATCH 032/262] mm: Prepare decoupling the page fault disabling
@@ -17,10 +17,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  4 files changed, 34 insertions(+), 30 deletions(-)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 30a12ca..a1b9db2 100644
+index 55cbb63..f533fdb 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1478,6 +1478,7 @@ struct task_struct {
+@@ -1481,6 +1481,7 @@ struct task_struct {
  	/* mutex deadlock detection */
  	struct mutex_waiter *blocked_on;
  #endif

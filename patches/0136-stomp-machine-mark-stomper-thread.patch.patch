@@ -1,4 +1,4 @@
-From cc281bd8cdd59d157cac4aa8e62d8a6013cf23bc Mon Sep 17 00:00:00 2001
+From dce8862d54ae8001660eec2636ff7daba6c65b16 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 19:53:19 +0200
 Subject: [PATCH 136/262] stomp-machine-mark-stomper-thread.patch
@@ -10,10 +10,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 2 insertions(+)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 3b873f5..3c45e98 100644
+index 1caf523..01d0860 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1864,6 +1864,7 @@ extern void thread_group_times(struct task_struct *p, cputime_t *ut, cputime_t *
+@@ -1867,6 +1867,7 @@ extern void thread_group_times(struct task_struct *p, cputime_t *ut, cputime_t *
  #define PF_FROZEN	0x00010000	/* frozen for system suspend */
  #define PF_FSTRANS	0x00020000	/* inside a filesystem transaction */
  #define PF_KSWAPD	0x00040000	/* I am kswapd */

@@ -1,4 +1,4 @@
-From 1416f36842dba356f242e321a3a617abc9bc4e39 Mon Sep 17 00:00:00 2001
+From de43a29f1d22ed79b83cb85db70d6a90d115604d Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 14 Jul 2011 09:56:44 +0200
 Subject: [PATCH 130/262] cond-resched-softirq-fix.patch
@@ -10,10 +10,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 6 insertions(+)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index b1e4f2f..a90349e 100644
+index 3dc5b7c..ce14075 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -2708,12 +2708,16 @@ extern int __cond_resched_lock(spinlock_t *lock);
+@@ -2711,12 +2711,16 @@ extern int __cond_resched_lock(spinlock_t *lock);
  	__cond_resched_lock(lock);				\
  })
  
@@ -31,7 +31,7 @@ index b1e4f2f..a90349e 100644
  /*
   * Does a critical section need to be broken due to another
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 4294418..dc65cea 100644
+index ae50ab0..2419836 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -4742,6 +4742,7 @@ int __cond_resched_lock(spinlock_t *lock)

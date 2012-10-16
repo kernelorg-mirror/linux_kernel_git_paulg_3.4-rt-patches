@@ -1,4 +1,4 @@
-From 3d4a587f98efc23f1e86a63dbe1c372a62bd8185 Mon Sep 17 00:00:00 2001
+From 1951734831652039aeb38e175b11073ce845d9f7 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 14:58:57 +0200
 Subject: [PATCH 249/262] kconfig-preempt-rt-full.patch

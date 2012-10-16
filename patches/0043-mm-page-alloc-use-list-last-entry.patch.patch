@@ -1,4 +1,4 @@
-From 2507f1548fd91a5f3124ece345a703624ec4d55d Mon Sep 17 00:00:00 2001
+From f8abfc8bc91b238b1fa3ad9a950efffbef74dd77 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Tue, 21 Jun 2011 11:24:35 +0200
 Subject: [PATCH 043/262] mm-page-alloc-use-list-last-entry.patch
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/mm/page_alloc.c b/mm/page_alloc.c
-index 918330f..b27e8cb 100644
+index 88a6d87..bace229 100644
 --- a/mm/page_alloc.c
 +++ b/mm/page_alloc.c
 @@ -663,7 +663,7 @@ static void free_pcppages_bulk(struct zone *zone, int count,

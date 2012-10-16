@@ -1,4 +1,4 @@
-From 5203f1b698fcc050dc57f8bcdee84f33e441cca0 Mon Sep 17 00:00:00 2001
+From c85621b5dd5edae5a46e6f73988ba320ef2f7990 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Thu, 28 Jul 2011 10:43:51 +0200
 Subject: [PATCH 223/262] mm, rt: kmap_atomic scheduling
@@ -76,7 +76,7 @@ index ae68473..2b0882a 100644
  	 * Leave lazy mode, flushing any hypercalls made here.
  	 * This must be done before restoring TLS segments so
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index bd923ec..253ddd2 100644
+index afc920b..32f9534 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -63,6 +63,7 @@ struct sched_param {
@@ -87,7 +87,7 @@ index bd923ec..253ddd2 100644
  #include <asm/page.h>
  #include <asm/ptrace.h>
  #include <asm/cputime.h>
-@@ -1647,6 +1648,10 @@ struct task_struct {
+@@ -1650,6 +1651,10 @@ struct task_struct {
  	struct rcu_head put_rcu;
  	int softirq_nestcnt;
  #endif

@@ -1,4 +1,4 @@
-From 33f84b0392601fe90ae1cf27ac8c4658657fe748 Mon Sep 17 00:00:00 2001
+From 7de3d317c3c18eb48e98e137d5662eb2d6d5ffa5 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 31 May 2011 16:59:16 +0200
 Subject: [PATCH 124/262] sched-delay-put-task.patch
@@ -10,10 +10,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 24 insertions(+)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index b43cda1..a60a541 100644
+index 1a27681..d326bab 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1635,6 +1635,9 @@ struct task_struct {
+@@ -1638,6 +1638,9 @@ struct task_struct {
  #ifdef CONFIG_HAVE_HW_BREAKPOINT
  	atomic_t ptrace_bp_refcnt;
  #endif
@@ -23,7 +23,7 @@ index b43cda1..a60a541 100644
  };
  
  /* Future-safe accessor for struct task_struct's cpus_allowed. */
-@@ -1819,6 +1822,15 @@ extern struct pid *cad_pid;
+@@ -1822,6 +1825,15 @@ extern struct pid *cad_pid;
  extern void free_task(struct task_struct *tsk);
  #define get_task_struct(tsk) do { atomic_inc(&(tsk)->usage); } while(0)
  
@@ -39,7 +39,7 @@ index b43cda1..a60a541 100644
  extern void __put_task_struct(struct task_struct *t);
  
  static inline void put_task_struct(struct task_struct *t)
-@@ -1826,6 +1838,7 @@ static inline void put_task_struct(struct task_struct *t)
+@@ -1829,6 +1841,7 @@ static inline void put_task_struct(struct task_struct *t)
  	if (atomic_dec_and_test(&t->usage))
  		__put_task_struct(t);
  }

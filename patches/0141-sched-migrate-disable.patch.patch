@@ -1,4 +1,4 @@
-From c0df2058592cc3877e040d1271f317e3cbe0414b Mon Sep 17 00:00:00 2001
+From 074fe1bc736e90cb6177f1c3f3465ea9f5b110ff Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 16 Jun 2011 13:26:08 +0200
 Subject: [PATCH 141/262] sched-migrate-disable.patch
@@ -32,10 +32,10 @@ index 5b46536..c5d2a36 100644
  # define preempt_disable_rt()		preempt_disable()
  # define preempt_enable_rt()		preempt_enable()
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 3c45e98..ed7df7b 100644
+index 01d0860..596e86e 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1302,6 +1302,7 @@ struct task_struct {
+@@ -1305,6 +1305,7 @@ struct task_struct {
  #endif
  
  	unsigned int policy;
@@ -43,7 +43,7 @@ index 3c45e98..ed7df7b 100644
  	cpumask_t cpus_allowed;
  
  #ifdef CONFIG_PREEMPT_RCU
-@@ -1642,9 +1643,6 @@ struct task_struct {
+@@ -1645,9 +1646,6 @@ struct task_struct {
  #endif
  };
  
@@ -53,7 +53,7 @@ index 3c45e98..ed7df7b 100644
  #ifdef CONFIG_PREEMPT_RT_FULL
  static inline bool cur_pf_disabled(void) { return current->pagefault_disabled; }
  #else
-@@ -2781,6 +2779,15 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
+@@ -2784,6 +2782,15 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
  
  #endif /* CONFIG_SMP */
  
@@ -82,7 +82,7 @@ index 04e7ed9..980c525 100644
   * Generic and arch helpers
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 0500b63..ca9fd0d 100644
+index 7c31384..62a71f0 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -5113,11 +5113,12 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)

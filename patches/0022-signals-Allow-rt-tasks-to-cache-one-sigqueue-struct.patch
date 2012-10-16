@@ -1,4 +1,4 @@
-From 1211fa2ed2c7cfde47f5f13d1c902d5fd7bff1f6 Mon Sep 17 00:00:00 2001
+From 3f259ae29be9816e693a6d10fc1e1deb022e7120 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:56 -0500
 Subject: [PATCH 022/262] signals: Allow rt tasks to cache one sigqueue struct
@@ -16,10 +16,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  5 files changed, 83 insertions(+), 5 deletions(-)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 7b06169..3af0fc9 100644
+index 48241aa..b336b9e 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1435,6 +1435,7 @@ struct task_struct {
+@@ -1438,6 +1438,7 @@ struct task_struct {
  /* signal handlers */
  	struct signal_struct *signal;
  	struct sighand_struct *sighand;

@@ -1,4 +1,4 @@
-From eef6e7d01984fd97be61a9e1262bec575ee19738 Mon Sep 17 00:00:00 2001
+From 0da7993d9473f287eb611c36c45c820b85505d25 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 08:07:43 +0000
 Subject: [PATCH 259/262] cpu/rt: Rework cpu down for PREEMPT_RT
@@ -55,10 +55,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  3 files changed, 285 insertions(+), 40 deletions(-)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 8a8fe23..12a92fc 100644
+index 2990e72..6f342d8 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
-@@ -1973,6 +1973,10 @@ extern void do_set_cpus_allowed(struct task_struct *p,
+@@ -1976,6 +1976,10 @@ extern void do_set_cpus_allowed(struct task_struct *p,
  
  extern int set_cpus_allowed_ptr(struct task_struct *p,
  				const struct cpumask *new_mask);
@@ -69,7 +69,7 @@ index 8a8fe23..12a92fc 100644
  #else
  static inline void do_set_cpus_allowed(struct task_struct *p,
  				      const struct cpumask *new_mask)
-@@ -1985,6 +1989,9 @@ static inline int set_cpus_allowed_ptr(struct task_struct *p,
+@@ -1988,6 +1992,9 @@ static inline int set_cpus_allowed_ptr(struct task_struct *p,
  		return -EINVAL;
  	return 0;
  }
@@ -434,7 +434,7 @@ index d79d33a..c5b3273 100644
  	if (err) {
  		/* CPU didn't die: tell everyone.  Can't complain. */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index f2d6e50..c85f927 100644
+index 07eefa0..66d4dea 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3321,7 +3321,7 @@ void migrate_disable(void)

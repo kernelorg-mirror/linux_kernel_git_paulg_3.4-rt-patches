@@ -1,19 +1,19 @@
-From 9d293a9a3b3a76a52f7ce02363ae6c6c1f5748be Mon Sep 17 00:00:00 2001
+From a5948a6a99d8e3582a418f232881565bd40f45a2 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 14:33:55 -0400
-Subject: [PATCH 262/262] Linux 3.4.11-rt19 REBASE
+Subject: [PATCH 262/262] Linux 3.4.12-rt20 REBASE
 
 ---
  localversion-rt |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/localversion-rt b/localversion-rt
-index 700c857..483ad77 100644
+index 700c857..e095ab8 100644
 --- a/localversion-rt
 +++ b/localversion-rt
 @@ -1 +1 @@
 --rt8
-+-rt19
++-rt20
 -- 
 1.7.10.4
 
