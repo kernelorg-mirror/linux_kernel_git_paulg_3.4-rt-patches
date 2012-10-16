@@ -1,7 +1,7 @@
-From 0a78fc3e819a0fbd2eb4a5e9c9741c6ba9c43a4f Mon Sep 17 00:00:00 2001
+From ae69c8298608c16c14828c7af1abe7645b274ef4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 13:59:17 +0200
-Subject: [PATCH 165/267] softirq-disable-softirq-stacks-for-rt.patch
+Subject: [PATCH 165/268] softirq-disable-softirq-stacks-for-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -17,10 +17,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  9 files changed, 17 insertions(+), 3 deletions(-)
 
 diff --git a/arch/powerpc/kernel/irq.c b/arch/powerpc/kernel/irq.c
-index 641da9e..7841465 100644
+index d7ebc58..ed72f5c 100644
 --- a/arch/powerpc/kernel/irq.c
 +++ b/arch/powerpc/kernel/irq.c
-@@ -538,6 +538,7 @@ void irq_ctx_init(void)
+@@ -584,6 +584,7 @@ void irq_ctx_init(void)
  	}
  }
  
@@ -28,7 +28,7 @@ index 641da9e..7841465 100644
  static inline void do_softirq_onstack(void)
  {
  	struct thread_info *curtp, *irqtp;
-@@ -574,6 +575,7 @@ void do_softirq(void)
+@@ -620,6 +621,7 @@ void do_softirq(void)
  
  	local_irq_restore(flags);
  }

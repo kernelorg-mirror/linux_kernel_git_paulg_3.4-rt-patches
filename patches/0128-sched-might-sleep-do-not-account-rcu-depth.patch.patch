@@ -1,7 +1,7 @@
-From 15ae181ec2b59ad4bbd5f54bee6fbd68bd9358b3 Mon Sep 17 00:00:00 2001
+From ca8f4c59fe20dc0f9bcd39f0a74fdc862ec2fefb Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 7 Jun 2011 09:19:06 +0200
-Subject: [PATCH 128/267] sched-might-sleep-do-not-account-rcu-depth.patch
+Subject: [PATCH 128/268] sched-might-sleep-do-not-account-rcu-depth.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -35,10 +35,10 @@ index 20fb776..23a500f 100644
  
  /* Internal to kernel */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 720783a..7fd59a2 100644
+index 2f6bf4b..0198610 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -7091,7 +7091,8 @@ void __init sched_init(void)
+@@ -7222,7 +7222,8 @@ void __init sched_init(void)
  #ifdef CONFIG_DEBUG_ATOMIC_SLEEP
  static inline int preempt_count_equals(int preempt_offset)
  {

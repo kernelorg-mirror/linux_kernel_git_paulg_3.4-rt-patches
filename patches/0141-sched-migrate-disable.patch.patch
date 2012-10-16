@@ -1,7 +1,7 @@
-From 02cf9f02bdf247447eb54ded7fefa843d4ea4628 Mon Sep 17 00:00:00 2001
+From 5b975507126c1d28f21f34374bc6ec9e24d532e1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 16 Jun 2011 13:26:08 +0200
-Subject: [PATCH 141/267] sched-migrate-disable.patch
+Subject: [PATCH 141/268] sched-migrate-disable.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -32,7 +32,7 @@ index 5b46536..c5d2a36 100644
  # define preempt_disable_rt()		preempt_disable()
  # define preempt_enable_rt()		preempt_enable()
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index cdfc16e..c5f690a 100644
+index 3c45e98..ed7df7b 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -1302,6 +1302,7 @@ struct task_struct {
@@ -53,7 +53,7 @@ index cdfc16e..c5f690a 100644
  #ifdef CONFIG_PREEMPT_RT_FULL
  static inline bool cur_pf_disabled(void) { return current->pagefault_disabled; }
  #else
-@@ -2773,6 +2771,15 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
+@@ -2781,6 +2779,15 @@ static inline void set_task_cpu(struct task_struct *p, unsigned int cpu)
  
  #endif /* CONFIG_SMP */
  
@@ -82,10 +82,10 @@ index 04e7ed9..980c525 100644
   * Generic and arch helpers
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index d591b69..42efb3c 100644
+index 5c7e533..92ad3b2 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -4976,11 +4976,12 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)
+@@ -5107,11 +5107,12 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)
  #ifdef CONFIG_SMP
  void do_set_cpus_allowed(struct task_struct *p, const struct cpumask *new_mask)
  {
@@ -102,7 +102,7 @@ index d591b69..42efb3c 100644
  }
  
  /*
-@@ -5031,7 +5032,7 @@ int set_cpus_allowed_ptr(struct task_struct *p, const struct cpumask *new_mask)
+@@ -5162,7 +5163,7 @@ int set_cpus_allowed_ptr(struct task_struct *p, const struct cpumask *new_mask)
  	do_set_cpus_allowed(p, new_mask);
  
  	/* Can the task run on the task's current CPU? If so, we're done */
@@ -111,7 +111,7 @@ index d591b69..42efb3c 100644
  		goto out;
  
  	dest_cpu = cpumask_any_and(cpu_active_mask, new_mask);
-@@ -5050,6 +5051,83 @@ out:
+@@ -5181,6 +5182,83 @@ out:
  }
  EXPORT_SYMBOL_GPL(set_cpus_allowed_ptr);
  

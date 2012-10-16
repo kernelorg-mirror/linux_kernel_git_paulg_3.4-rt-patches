@@ -1,7 +1,7 @@
-From 1ce97be705d59baa210b67744f1145ee3d6259fb Mon Sep 17 00:00:00 2001
+From beb04e94e8d91b3de2ad7a610d952f932430b576 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 4 Nov 2011 20:48:36 +0100
-Subject: [PATCH 154/267] sched-clear-pf-thread-bound-on-fallback-rq.patch
+Subject: [PATCH 154/268] sched-clear-pf-thread-bound-on-fallback-rq.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 6 insertions(+)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 8afb5e9..599cc25 100644
+index ae82471..b3a15fe 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1325,6 +1325,12 @@ out:

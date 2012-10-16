@@ -1,7 +1,7 @@
-From 1d52d12fe114853b641a5c80c075acb0270bbdd4 Mon Sep 17 00:00:00 2001
+From a18db7044bd053e6e1ec7987b77d9cc7ba30c3f1 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 08:07:44 +0000
-Subject: [PATCH 265/267] workqueue: Revert workqueue: Fix PF_THREAD_BOUND
+Subject: [PATCH 265/268] workqueue: Revert workqueue: Fix PF_THREAD_BOUND
  abuse
 
 Revert commit

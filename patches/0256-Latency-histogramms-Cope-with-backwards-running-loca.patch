@@ -1,7 +1,7 @@
-From 27b1c89db1a65e6948006acee763a44c6e0fc29b Mon Sep 17 00:00:00 2001
+From 4080cee01b84e47da5552ff80339bbe23b69ad3f Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:17 +0000
-Subject: [PATCH 256/267] Latency histogramms: Cope with backwards running
+Subject: [PATCH 256/268] Latency histogramms: Cope with backwards running
  local trace clock
 
 Thanks to the wonders of modern technology, the local trace clock can
@@ -29,7 +29,7 @@ Signed-off-by: Steven Rostedt <rostedt@goodmis.org>
  2 files changed, 38 insertions(+), 35 deletions(-)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 7fc8321..8461abc 100644
+index 253ddd2..8a8fe23 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -1629,7 +1629,7 @@ struct task_struct {

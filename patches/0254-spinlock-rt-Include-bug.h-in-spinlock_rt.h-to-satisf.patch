@@ -1,7 +1,7 @@
-From c5cdefa21e0ebd1e86aace4e07ea1114b840ff00 Mon Sep 17 00:00:00 2001
+From 544cd71e53eec9d38466e442dc1c235a3dc87b8e Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 22 Jun 2012 07:25:14 -0400
-Subject: [PATCH 254/267] spinlock/rt: Include bug.h in spinlock_rt.h to
+Subject: [PATCH 254/268] spinlock/rt: Include bug.h in spinlock_rt.h to
  satisfy BUG() usage
 
 Some archs (powerpc) failed to compile because of the reference to

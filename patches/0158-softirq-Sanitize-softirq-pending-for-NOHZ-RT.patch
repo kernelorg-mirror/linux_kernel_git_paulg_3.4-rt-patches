@@ -1,7 +1,7 @@
-From 13b3cd058255b7a21cf6b1380ac872b6abea55ea Mon Sep 17 00:00:00 2001
+From 159caabb9b5b2ee133b40cb64e6d761b9f7aa592 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 13:16:38 -0500
-Subject: [PATCH 158/267] softirq: Sanitize softirq pending for NOHZ/RT
+Subject: [PATCH 158/268] softirq: Sanitize softirq pending for NOHZ/RT
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -96,7 +96,7 @@ index 6ec3a78..6f84f09 100644
   * we cannot loop indefinitely here to avoid userspace starvation,
   * but we also don't want to introduce a worst case 1/HZ latency
 diff --git a/kernel/time/tick-sched.c b/kernel/time/tick-sched.c
-index 5d409b0..9f958cb 100644
+index 620d108..c2e849e 100644
 --- a/kernel/time/tick-sched.c
 +++ b/kernel/time/tick-sched.c
 @@ -307,13 +307,7 @@ static void tick_nohz_stop_sched_tick(struct tick_sched *ts)

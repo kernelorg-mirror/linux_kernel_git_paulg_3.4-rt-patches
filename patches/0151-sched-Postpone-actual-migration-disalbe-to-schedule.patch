@@ -1,7 +1,7 @@
-From bcc549901e49108b06e373d3cdf26fecf43b2706 Mon Sep 17 00:00:00 2001
+From 7be9536dfa0af72e8bcfe54ce731c4996fa46fc5 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 08:40:23 -0400
-Subject: [PATCH 151/267] sched: Postpone actual migration disalbe to schedule
+Subject: [PATCH 151/268] sched: Postpone actual migration disalbe to schedule
 
 The migrate_disable() can cause a bit of a overhead to the RT kernel,
 as changing the affinity is expensive to do at every lock encountered.
@@ -23,10 +23,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 132 insertions(+), 119 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index d2cc5a0..388c4ab 100644
+index dbef25d..9470b80 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
-@@ -3136,6 +3136,135 @@ static inline void schedule_debug(struct task_struct *prev)
+@@ -3267,6 +3267,135 @@ static inline void schedule_debug(struct task_struct *prev)
  	schedstat_inc(this_rq(), sched_count);
  }
  
@@ -162,7 +162,7 @@ index d2cc5a0..388c4ab 100644
  static void put_prev_task(struct rq *rq, struct task_struct *prev)
  {
  	if (prev->on_rq || rq->skip_clock_update < 0)
-@@ -3195,6 +3324,8 @@ need_resched:
+@@ -3326,6 +3455,8 @@ need_resched:
  
  	raw_spin_lock_irq(&rq->lock);
  
@@ -171,7 +171,7 @@ index d2cc5a0..388c4ab 100644
  	switch_count = &prev->nivcsw;
  	if (prev->state && !(preempt_count() & PREEMPT_ACTIVE)) {
  		if (unlikely(signal_pending_state(prev->state, prev))) {
-@@ -4976,7 +5107,7 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)
+@@ -5107,7 +5238,7 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)
  #ifdef CONFIG_SMP
  void do_set_cpus_allowed(struct task_struct *p, const struct cpumask *new_mask)
  {
@@ -180,7 +180,7 @@ index d2cc5a0..388c4ab 100644
  		if (p->sched_class && p->sched_class->set_cpus_allowed)
  			p->sched_class->set_cpus_allowed(p, new_mask);
  		p->rt.nr_cpus_allowed = cpumask_weight(new_mask);
-@@ -5051,124 +5182,6 @@ out:
+@@ -5182,124 +5313,6 @@ out:
  }
  EXPORT_SYMBOL_GPL(set_cpus_allowed_ptr);
  

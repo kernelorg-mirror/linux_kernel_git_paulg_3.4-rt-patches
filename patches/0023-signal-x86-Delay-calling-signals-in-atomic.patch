@@ -1,7 +1,7 @@
-From 99d55f84be1b0a85165bfce70267e4e83780cca3 Mon Sep 17 00:00:00 2001
+From 396756b94368adebbeb25130f19331d525add695 Mon Sep 17 00:00:00 2001
 From: Oleg Nesterov <oleg@redhat.com>
 Date: Thu, 7 Jun 2012 07:46:44 -0400
-Subject: [PATCH 023/267] signal/x86: Delay calling signals in atomic
+Subject: [PATCH 023/268] signal/x86: Delay calling signals in atomic
 
 On x86_64 we must disable preemption before we enable interrupts
 for stack faults, int3 and debugging, because the current task is using
@@ -81,7 +81,7 @@ index 115eac4..c67d83f 100644
  	if (thread_info_flags & _TIF_SIGPENDING)
  		do_signal(regs);
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index b546194..bd5caa1 100644
+index 3af0fc9..30a12ca 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -1440,6 +1440,10 @@ struct task_struct {

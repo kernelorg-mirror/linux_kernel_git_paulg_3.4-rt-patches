@@ -1,7 +1,7 @@
-From 19ba6a96866ef2762878a0e3a4741570aab52aa2 Mon Sep 17 00:00:00 2001
+From 5d4450b9ac005fadcd2d7d1d88fb9b1fed62f244 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 9 Jun 2011 11:43:52 +0200
-Subject: [PATCH 171/267] rtmutex-lock-killable.patch
+Subject: [PATCH 171/268] rtmutex-lock-killable.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

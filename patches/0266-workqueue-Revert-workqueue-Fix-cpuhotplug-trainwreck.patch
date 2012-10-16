@@ -1,7 +1,7 @@
-From 5d65ac9b56b0f4cd942798c5462c05ba5317bae4 Mon Sep 17 00:00:00 2001
+From 636146385b3e133af9c121b3bca93f025827f622 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 08:07:44 +0000
-Subject: [PATCH 266/267] workqueue: Revert workqueue: Fix cpuhotplug
+Subject: [PATCH 266/268] workqueue: Revert workqueue: Fix cpuhotplug
  trainwreck
 
 Revert

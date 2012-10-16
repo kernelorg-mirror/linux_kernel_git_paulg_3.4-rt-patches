@@ -1,7 +1,7 @@
-From f3a1062abd043f2807247afdc84e04fef47dcc7c Mon Sep 17 00:00:00 2001
+From a0b4ed1e84dcd8cebd56eaccefc2fd6f91746648 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:18 +0000
-Subject: [PATCH 258/267] Disable RT_GROUP_SCHED in PREEMPT_RT_FULL
+Subject: [PATCH 258/268] Disable RT_GROUP_SCHED in PREEMPT_RT_FULL
 
 Strange CPU stalls have been observed in RT when RT_GROUP_SCHED
 was configured.

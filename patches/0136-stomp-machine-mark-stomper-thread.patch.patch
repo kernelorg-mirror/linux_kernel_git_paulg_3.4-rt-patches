@@ -1,7 +1,7 @@
-From 8b7e90abe179dec1e183273d7f6677943b0d2fcc Mon Sep 17 00:00:00 2001
+From 20aa887be5806ea7c7016b09fae43964d7020342 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 19:53:19 +0200
-Subject: [PATCH 136/267] stomp-machine-mark-stomper-thread.patch
+Subject: [PATCH 136/268] stomp-machine-mark-stomper-thread.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -10,7 +10,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 2 insertions(+)
 
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index a6b9a6d..cdfc16e 100644
+index 3b873f5..3c45e98 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -1864,6 +1864,7 @@ extern void thread_group_times(struct task_struct *p, cputime_t *ut, cputime_t *

@@ -1,7 +1,7 @@
-From 18f00091ed648f77ace207462cf93d1c86de0194 Mon Sep 17 00:00:00 2001
+From 96ab9109049512dbe03fafe03b34b42a27d70729 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:31:31 +0200
-Subject: [PATCH 034/267] mm: pagefault_disabled()
+Subject: [PATCH 034/268] mm: pagefault_disabled()
 
 Wrap the test for pagefault_disabled() into a helper, this allows us
 to remove the need for current->pagefault_disabled on !-rt kernels.
@@ -334,7 +334,7 @@ index cc58b7c..93d33ee 100644
  		return;
  	}
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index f0ee37f..f14b965 100644
+index a1b9db2..cc4c59f 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -90,6 +90,7 @@ struct sched_param {

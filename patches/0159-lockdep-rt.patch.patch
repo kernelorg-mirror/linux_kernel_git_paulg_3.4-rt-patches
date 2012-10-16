@@ -1,7 +1,7 @@
-From 029ada8a8245ee5fdb3124448b95f7114f8cb2b6 Mon Sep 17 00:00:00 2001
+From 0438ad78f7c03edd7302766bf5e4002d435aa61e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 18:51:23 +0200
-Subject: [PATCH 159/267] lockdep-rt.patch
+Subject: [PATCH 159/268] lockdep-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

@@ -264,4 +264,5 @@
 0264-cpu-rt-Fix-cpu_hotplug-variable-initialization.patch
 0265-workqueue-Revert-workqueue-Fix-PF_THREAD_BOUND-abuse.patch
 0266-workqueue-Revert-workqueue-Fix-cpuhotplug-trainwreck.patch
-0267-Linux-3.4.4-rt14-REBASE.patch
+0267-time-rt-Fix-up-leap-second-backport-for-RT-changes.patch
+0268-Linux-3.4.7-rt15-REBASE.patch

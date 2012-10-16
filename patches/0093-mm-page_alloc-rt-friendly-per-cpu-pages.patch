@@ -1,7 +1,7 @@
-From a422a5e6bef77e77648b2847565f4f62898664cb Mon Sep 17 00:00:00 2001
+From 2cf1860df3b5482d20f906133744d92c6f8fddc7 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:37 -0500
-Subject: [PATCH 093/267] mm: page_alloc: rt-friendly per-cpu pages
+Subject: [PATCH 093/268] mm: page_alloc: rt-friendly per-cpu pages
 
 rt-friendly per-cpu pages: convert the irqs-off per-cpu locking
 method into a preemptible, explicit-per-cpu-locks method.

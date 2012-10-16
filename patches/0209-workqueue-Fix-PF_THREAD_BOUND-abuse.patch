@@ -1,7 +1,7 @@
-From 6d2f6a81b2bd6fb3f5d53cf855661e6d718ddb88 Mon Sep 17 00:00:00 2001
+From e697b1ba9821b1900aa5a5756a957d3914bef55e Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Mon, 3 Oct 2011 12:43:25 +0200
-Subject: [PATCH 209/267] workqueue: Fix PF_THREAD_BOUND abuse
+Subject: [PATCH 209/268] workqueue: Fix PF_THREAD_BOUND abuse
 
 PF_THREAD_BOUND is set by kthread_bind() and means the thread is bound
 to a particular cpu for correctness. The workqueue code abuses this

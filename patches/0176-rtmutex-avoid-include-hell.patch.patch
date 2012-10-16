@@ -1,7 +1,7 @@
-From 6894c43fe47e28d2a8cc7167922f5b7fba6fb66d Mon Sep 17 00:00:00 2001
+From 20bb19dde2d199c210567fd6aa639d8a411772ac Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 20:06:39 +0200
-Subject: [PATCH 176/267] rtmutex-avoid-include-hell.patch
+Subject: [PATCH 176/268] rtmutex-avoid-include-hell.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

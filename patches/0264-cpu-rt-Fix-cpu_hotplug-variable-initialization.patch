@@ -1,7 +1,7 @@
-From e49b7321c0c685e70b356d590a2db7503e3bd769 Mon Sep 17 00:00:00 2001
+From a833ce479387c74d9f542618db53cb62e4b85ca6 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Tue, 17 Jul 2012 10:45:59 -0400
-Subject: [PATCH 264/267] cpu/rt: Fix cpu_hotplug variable initialization
+Subject: [PATCH 264/268] cpu/rt: Fix cpu_hotplug variable initialization
 
 The commit "cpu/rt: Rework cpu down for PREEMPT_RT" changed the double
 meaning of the cpu_hotplug.lock, where it was a spinlock for RT and a

@@ -1,7 +1,7 @@
-From 2bb51fa71528853384b1cf3873f06853fd454b51 Mon Sep 17 00:00:00 2001
+From 51280d7cf096398c83d8834dc5606b6392ff058a Mon Sep 17 00:00:00 2001
 From: John Stultz <johnstul@us.ibm.com>
 Date: Fri, 3 Jul 2009 08:29:58 -0500
-Subject: [PATCH 121/267] posix-timers: thread posix-cpu-timers on -rt
+Subject: [PATCH 121/268] posix-timers: thread posix-cpu-timers on -rt
 
 posix-cpu-timer code takes non -rt safe locks in hard irq
 context. Move it to a thread.
@@ -44,7 +44,7 @@ index e4baff5..29334a5 100644
  		[PIDTYPE_PID]  = INIT_PID_LINK(PIDTYPE_PID),		\
  		[PIDTYPE_PGID] = INIT_PID_LINK(PIDTYPE_PGID),		\
 diff --git a/include/linux/sched.h b/include/linux/sched.h
-index 5b63855..b997506 100644
+index 3e6fb2f..b43cda1 100644
 --- a/include/linux/sched.h
 +++ b/include/linux/sched.h
 @@ -1403,6 +1403,9 @@ struct task_struct {

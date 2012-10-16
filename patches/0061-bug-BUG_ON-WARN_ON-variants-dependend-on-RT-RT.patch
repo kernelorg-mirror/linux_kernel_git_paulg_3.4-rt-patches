@@ -1,7 +1,7 @@
-From e3f58ac8f56b9d85886a6feadf63b46e91200290 Mon Sep 17 00:00:00 2001
+From 788c7d15dc5d2cd6d27cca1952f878e00c286cf8 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:58 -0500
-Subject: [PATCH 061/267] bug: BUG_ON/WARN_ON variants dependend on RT/!RT
+Subject: [PATCH 061/268] bug: BUG_ON/WARN_ON variants dependend on RT/!RT
 
 Signed-off-by: Ingo Molnar <mingo@elte.hu>
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

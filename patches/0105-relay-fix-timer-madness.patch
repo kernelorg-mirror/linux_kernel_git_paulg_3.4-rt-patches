@@ -1,7 +1,7 @@
-From f1b9277c8523774819cd00dc1b0f2c401db94a88 Mon Sep 17 00:00:00 2001
+From 2460a47cbfabe4db95e03ee4d5eff682a937ab5b Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:44:07 -0500
-Subject: [PATCH 105/267] relay: fix timer madness
+Subject: [PATCH 105/268] relay: fix timer madness
 
 remove timer calls (!!!) from deep within the tracing infrastructure.
 This was totally bogus code that can cause lockups and worse.  Poll
@@ -14,7 +14,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 5 insertions(+), 9 deletions(-)
 
 diff --git a/kernel/relay.c b/kernel/relay.c
-index ab56a17..0fb9799 100644
+index e8cd202..56ba44f 100644
 --- a/kernel/relay.c
 +++ b/kernel/relay.c
 @@ -340,6 +340,10 @@ static void wakeup_readers(unsigned long data)

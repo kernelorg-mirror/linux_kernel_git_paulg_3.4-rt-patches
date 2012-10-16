@@ -1,7 +1,7 @@
-From 99c8fa17332db74bea0370fc82864d2b49fdcc31 Mon Sep 17 00:00:00 2001
+From 2eb6e0d1d942c91ec2dafde5d8f2ead09b848143 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 11 Jul 2012 22:05:19 +0000
-Subject: [PATCH 260/267] slab: Prevent local lock deadlock
+Subject: [PATCH 260/268] slab: Prevent local lock deadlock
 
 On RT we avoid the cross cpu function calls and take the per cpu local
 locks instead. Now the code missed that taking the local lock on the

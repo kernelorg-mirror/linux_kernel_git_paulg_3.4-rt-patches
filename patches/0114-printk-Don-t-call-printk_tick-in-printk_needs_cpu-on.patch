@@ -1,7 +1,7 @@
-From f246e95b5dd41a2ff8fc54d50a83e40cb5c9e9b5 Mon Sep 17 00:00:00 2001
+From 9d0a86e31a3f38b694a7d2e83abdc4541f7c0fda Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:45 +0800
-Subject: [PATCH 114/267] printk: Don't call printk_tick in printk_needs_cpu()
+Subject: [PATCH 114/268] printk: Don't call printk_tick in printk_needs_cpu()
  on RT
 
 printk_tick() can't be called in atomic context when RT is enabled,

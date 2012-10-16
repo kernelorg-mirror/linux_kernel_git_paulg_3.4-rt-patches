@@ -1,7 +1,7 @@
-From efceff18a2779d9e65f0bc83629e9f5ac3988a15 Mon Sep 17 00:00:00 2001
+From e01ec00b41e3efcbed85fb71fb82171484f21170 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 22 May 2012 21:15:10 +0200
-Subject: [PATCH 248/267] mips-remove-smp-reserve-lock.patch
+Subject: [PATCH 248/268] mips-remove-smp-reserve-lock.patch
 
 Instead of making the lock raw, remove it as it protects nothing.
 

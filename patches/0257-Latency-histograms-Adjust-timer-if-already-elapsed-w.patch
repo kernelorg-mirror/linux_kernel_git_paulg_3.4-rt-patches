@@ -1,7 +1,7 @@
-From 82256b375849e051eab76618f1e70b7eaa17aaa5 Mon Sep 17 00:00:00 2001
+From 90d3613d79109656759489f8092f61277c7dc3e1 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:18 +0000
-Subject: [PATCH 257/267] Latency histograms: Adjust timer, if already elapsed
+Subject: [PATCH 257/268] Latency histograms: Adjust timer, if already elapsed
  when programmed
 
 Nothing prevents a programmer from calling clock_nanosleep() with an
@@ -21,7 +21,7 @@ Signed-off-by: Steven Rostedt <rostedt@goodmis.org>
  2 files changed, 17 insertions(+), 2 deletions(-)
 
 diff --git a/include/linux/hrtimer.h b/include/linux/hrtimer.h
-index 0e37086..7408760 100644
+index 26b008b..7259cd3 100644
 --- a/include/linux/hrtimer.h
 +++ b/include/linux/hrtimer.h
 @@ -113,6 +113,9 @@ struct hrtimer {
@@ -35,10 +35,10 @@ index 0e37086..7408760 100644
  	int				start_pid;
  	void				*start_site;
 diff --git a/kernel/hrtimer.c b/kernel/hrtimer.c
-index 3991464..a080e62 100644
+index 3848761..bca6928 100644
 --- a/kernel/hrtimer.c
 +++ b/kernel/hrtimer.c
-@@ -1021,6 +1021,17 @@ int __hrtimer_start_range_ns(struct hrtimer *timer, ktime_t tim,
+@@ -1031,6 +1031,17 @@ int __hrtimer_start_range_ns(struct hrtimer *timer, ktime_t tim,
  #endif
  	}
  
@@ -56,7 +56,7 @@ index 3991464..a080e62 100644
  	hrtimer_set_expires_range_ns(timer, tim, delta_ns);
  
  	timer_stats_hrtimer_set_start_info(timer);
-@@ -1458,8 +1469,9 @@ retry:
+@@ -1467,8 +1478,9 @@ retry:
  			timer = container_of(node, struct hrtimer, node);
  
  			trace_hrtimer_interrupt(raw_smp_processor_id(),

@@ -1,7 +1,7 @@
-From 3cbc89cb4588fb756ae01316e2652119eb6dd5fc Mon Sep 17 00:00:00 2001
+From 3d9cd3be8d9f21dbf8919134cea850e47aaf5c68 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 28 Jul 2011 13:32:57 +0200
-Subject: [PATCH 194/267] drivers-tty-fix-omap-lock-crap.patch
+Subject: [PATCH 194/268] drivers-tty-fix-omap-lock-crap.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

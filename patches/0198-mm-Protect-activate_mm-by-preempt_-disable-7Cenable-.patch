@@ -1,7 +1,7 @@
-From 2c67da76777adecd1e2957e2e723f7c2981ea699 Mon Sep 17 00:00:00 2001
+From 4d8e560e20faf4de5d33b0695cbcd31a33b09946 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Tue, 15 May 2012 13:53:56 +0800
-Subject: [PATCH 198/267] mm: Protect activate_mm() by
+Subject: [PATCH 198/268] mm: Protect activate_mm() by
  preempt_[disable%7Cenable]_rt()
 
 Otherwise there will be warning on ARM like below:
@@ -38,7 +38,7 @@ Cc: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/fs/exec.c b/fs/exec.c
-index db02d76..9384953 100644
+index 7b96800..9f87abf 100644
 --- a/fs/exec.c
 +++ b/fs/exec.c
 @@ -840,12 +840,12 @@ static int exec_mmap(struct mm_struct *mm)
