@@ -1,7 +1,7 @@
 From 1d69cb2f49e57b61483843705efd9cfdc4471f53 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 31 May 2011 16:59:16 +0200
-Subject: [PATCH 124/256] sched-delay-put-task.patch
+Subject: [PATCH 124/267] sched-delay-put-task.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

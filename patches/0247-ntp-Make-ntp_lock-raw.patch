@@ -1,7 +1,7 @@
 From 4bfe9cdf14057a0abeabc1bf86ad5b51f61d4ae8 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 10 Apr 2012 11:14:55 +0200
-Subject: [PATCH 247/256] ntp: Make ntp_lock raw.
+Subject: [PATCH 247/267] ntp: Make ntp_lock raw.
 
 This needs to be revisited. Not sure whether we can avoid to make this
 lock raw, but it'd really like to.

@@ -1,7 +1,7 @@
 From 47d14a163f22cc98ed1066403b17b834766de351 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 30 Sep 2011 15:52:14 +0200
-Subject: [PATCH 164/256] softirq: Fix unplug deadlock
+Subject: [PATCH 164/267] softirq: Fix unplug deadlock
 
 If ksoftirqd gets woken during hot-unplug, __thread_do_softirq() will
 call pin_current_cpu() which will block on the held cpu_hotplug.lock.

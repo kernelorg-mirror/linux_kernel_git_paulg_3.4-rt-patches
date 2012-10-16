@@ -1,7 +1,7 @@
 From 1ad26e9ea3f939e309d3ef31161f6f6a4b023b09 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 25 Jun 2011 09:21:04 +0200
-Subject: [PATCH 127/256] sched-rt-mutex-wakeup.patch
+Subject: [PATCH 127/267] sched-rt-mutex-wakeup.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

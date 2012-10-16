@@ -253,4 +253,15 @@
 0253-kconfig-preempt-rt-full.patch.patch
 0254-spinlock-rt-Include-bug.h-in-spinlock_rt.h-to-satisf.patch
 0255-Subject-powerpc-Mark-low-level-irq-handlers-NO_THREA.patch
-0256-Linux-3.4.4-rt13-REBASE.patch
+0256-Latency-histogramms-Cope-with-backwards-running-loca.patch
+0257-Latency-histograms-Adjust-timer-if-already-elapsed-w.patch
+0258-Disable-RT_GROUP_SCHED-in-PREEMPT_RT_FULL.patch
+0259-Latency-histograms-Detect-another-yet-overlooked-sha.patch
+0260-slab-Prevent-local-lock-deadlock.patch
+0261-fs-jbd-pull-your-plug-when-waiting-for-space.patch
+0262-perf-Make-swevent-hrtimer-run-in-irq-instead-of-soft.patch
+0263-cpu-rt-Rework-cpu-down-for-PREEMPT_RT.patch
+0264-cpu-rt-Fix-cpu_hotplug-variable-initialization.patch
+0265-workqueue-Revert-workqueue-Fix-PF_THREAD_BOUND-abuse.patch
+0266-workqueue-Revert-workqueue-Fix-cpuhotplug-trainwreck.patch
+0267-Linux-3.4.4-rt14-REBASE.patch
