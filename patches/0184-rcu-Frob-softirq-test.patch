@@ -1,4 +1,4 @@
-From 61eda43cf774e3f612974f0958a6e58a89d5077d Mon Sep 17 00:00:00 2001
+From 91bf3babda6c8db71fdde4e011d3d0bc9d34f8d7 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Sat, 13 Aug 2011 00:23:17 +0200
 Subject: [PATCH 184/262] rcu: Frob softirq test

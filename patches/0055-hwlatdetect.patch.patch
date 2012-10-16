@@ -1,4 +1,4 @@
-From 6693bb2a8664903a32df278ebd7f7bb068bc09bd Mon Sep 17 00:00:00 2001
+From 253e95b513cf3fba03bda18cba5ebafc9f7f2ebb Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Tue, 19 Jul 2011 13:53:12 +0100
 Subject: [PATCH 055/262] hwlatdetect.patch
@@ -89,7 +89,7 @@ index 0000000..cb61516
 +then we write to a global sample ring buffer of 8K samples, which is
 +consumed by reading from the "sample" (pipe) debugfs file interface.
 diff --git a/MAINTAINERS b/MAINTAINERS
-index b362709..249426c 100644
+index a60009d..148dc98 100644
 --- a/MAINTAINERS
 +++ b/MAINTAINERS
 @@ -3081,6 +3081,15 @@ L:	linuxppc-dev@lists.ozlabs.org

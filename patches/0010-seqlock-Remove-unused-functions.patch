@@ -1,4 +1,4 @@
-From 34ff927231dc00ca68ad86e5295f1b60ca1aba0f Mon Sep 17 00:00:00 2001
+From 07cce76ae05d92f47354a37a18f0a513cf955896 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 18:38:22 +0200
 Subject: [PATCH 010/262] seqlock: Remove unused functions

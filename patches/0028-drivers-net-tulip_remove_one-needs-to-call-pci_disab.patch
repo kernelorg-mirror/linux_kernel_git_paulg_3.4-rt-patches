@@ -1,4 +1,4 @@
-From 03f36c70410d7c2c215879a32417e57fc61d9da9 Mon Sep 17 00:00:00 2001
+From 6797c0fea0d8a81717c34c8cd90c7f50eeca0c5e Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:18 -0500
 Subject: [PATCH 028/262] drivers/net: tulip_remove_one needs to call

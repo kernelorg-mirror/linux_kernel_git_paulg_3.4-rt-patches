@@ -1,4 +1,4 @@
-From 46b5d52af257f2e7fbd6bf9ac8b52dfb20ab7fc8 Mon Sep 17 00:00:00 2001
+From 02c2d557f63637608a236ac4f1a5c85cfb156e74 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Jul 2009 16:07:37 +0200
 Subject: [PATCH 080/262] genirq: Disable random call on preempt-rt
@@ -12,17 +12,16 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 3 insertions(+)
 
 diff --git a/kernel/irq/handle.c b/kernel/irq/handle.c
-index bdb1803..982793c 100644
+index 131ca17..311c4e6 100644
 --- a/kernel/irq/handle.c
 +++ b/kernel/irq/handle.c
-@@ -172,8 +172,11 @@ handle_irq_event_percpu(struct irq_desc *desc, struct irqaction *action)
+@@ -172,7 +172,10 @@ handle_irq_event_percpu(struct irq_desc *desc, struct irqaction *action)
  		action = action->next;
  	} while (action);
  
 +#ifndef CONFIG_PREEMPT_RT_FULL
 +	/* FIXME: Can we unbreak that ? */
- 	if (random & IRQF_SAMPLE_RANDOM)
- 		add_interrupt_randomness(irq);
+ 	add_interrupt_randomness(irq, flags);
 +#endif
  
  	if (!noirqdebug)

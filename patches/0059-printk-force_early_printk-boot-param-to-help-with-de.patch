@@ -1,4 +1,4 @@
-From 85acebcdb284c1e5e083b0d52f8aa5da4e5abbdb Mon Sep 17 00:00:00 2001
+From 336b88242e9a4eb706c07f4e23a2ed45e3d583d3 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:33 +0200
 Subject: [PATCH 059/262] printk: 'force_early_printk' boot param to help with

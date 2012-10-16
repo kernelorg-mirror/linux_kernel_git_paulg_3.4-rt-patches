@@ -1,4 +1,4 @@
-From 9ec3496a8bb90ae065a8f2bb962bdc6e537aad3b Mon Sep 17 00:00:00 2001
+From 26577305285932eab1da34a6003f8fe6e559d716 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 13:15:20 +0200
 Subject: [PATCH 017/262] arm: Allow forced irq threading

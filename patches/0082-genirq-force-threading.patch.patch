@@ -1,4 +1,4 @@
-From 28cb8a5b2c623a6a4d9c0d50a21ba13044a97786 Mon Sep 17 00:00:00 2001
+From a5183b1fc94d24c11df43af639d1a5b4ea48c7eb Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 3 Apr 2011 11:57:29 +0200
 Subject: [PATCH 082/262] genirq-force-threading.patch
@@ -30,7 +30,7 @@ index d2cc272..9027bde 100644
  
  #ifndef __ARCH_SET_SOFTIRQ_PENDING
 diff --git a/kernel/irq/manage.c b/kernel/irq/manage.c
-index 89a3ea8..975b3a1 100644
+index b9d1d83..ab8f58c 100644
 --- a/kernel/irq/manage.c
 +++ b/kernel/irq/manage.c
 @@ -18,6 +18,7 @@

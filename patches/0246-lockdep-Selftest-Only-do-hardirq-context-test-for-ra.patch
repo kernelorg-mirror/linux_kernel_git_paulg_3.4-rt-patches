@@ -1,4 +1,4 @@
-From 42957cdf32062f7b234292630305ff8d08cf8dd6 Mon Sep 17 00:00:00 2001
+From f3d2307176556b4bc043798f3d84bd83404004ba Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Mon, 16 Apr 2012 15:01:56 +0800
 Subject: [PATCH 246/262] lockdep: Selftest: Only do hardirq context test for
