@@ -1,7 +1,7 @@
 From b208b2e9eb983c4f31fc44952ad7d8c183c0f2a1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 15 Jul 2010 10:29:00 +0200
-Subject: [PATCH 039/262] suspend: Prevent might sleep splats
+Subject: [PATCH 039/269] suspend: Prevent might sleep splats
 
 timekeeping suspend/resume calls read_persistant_clock() which takes
 rtc_lock. That results in might sleep warnings because at that point

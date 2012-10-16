@@ -1,7 +1,7 @@
 From 481a9f484a6ddab88a3f03e6fa46b619c321b351 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 14 Nov 2011 10:57:54 +0100
-Subject: [PATCH 187/262] rcu-more-fallout.patch
+Subject: [PATCH 187/269] rcu-more-fallout.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

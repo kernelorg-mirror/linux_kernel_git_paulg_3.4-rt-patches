@@ -1,7 +1,7 @@
 From 44efae5161178d1571876ee5996f206dce5f6143 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 13 Jul 2011 14:05:05 +0200
-Subject: [PATCH 211/262] x86-no-perf-irq-work-rt.patch
+Subject: [PATCH 211/269] x86-no-perf-irq-work-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

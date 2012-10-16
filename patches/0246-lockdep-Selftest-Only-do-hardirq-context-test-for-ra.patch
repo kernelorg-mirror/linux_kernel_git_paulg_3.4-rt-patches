@@ -1,7 +1,7 @@
 From df764be6dafdaa6f4cfa7c146d7f104e6e7b43d1 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Mon, 16 Apr 2012 15:01:56 +0800
-Subject: [PATCH 246/262] lockdep: Selftest: Only do hardirq context test for
+Subject: [PATCH 246/269] lockdep: Selftest: Only do hardirq context test for
  raw spinlock
 
 On -rt there is no softirq context any more and rwlock is sleepable,

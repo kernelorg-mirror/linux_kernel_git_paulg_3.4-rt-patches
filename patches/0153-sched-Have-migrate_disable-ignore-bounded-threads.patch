@@ -1,7 +1,7 @@
 From c6daf7e0281e1f69c28fb90ad62911a816cd970b Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 27 Sep 2011 08:40:25 -0400
-Subject: [PATCH 153/262] sched: Have migrate_disable ignore bounded threads
+Subject: [PATCH 153/269] sched: Have migrate_disable ignore bounded threads
 
 Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Cc: Peter Zijlstra <peterz@infradead.org>

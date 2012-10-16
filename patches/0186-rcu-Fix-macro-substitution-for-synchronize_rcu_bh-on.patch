@@ -1,7 +1,7 @@
 From 5c8c2be7be78f6d56d5d575146837f271067f80c Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 14 Nov 2011 02:44:42 +0100
-Subject: [PATCH 186/262] rcu: Fix macro substitution for synchronize_rcu_bh()
+Subject: [PATCH 186/269] rcu: Fix macro substitution for synchronize_rcu_bh()
  on RT
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8

@@ -1,7 +1,7 @@
 From fc5bd994f959a20cb38efbf0ddc4e8537a06096a Mon Sep 17 00:00:00 2001
 From: Sven-Thorsten Dietrich <sdietrich@novell.com>
 Date: Fri, 3 Jul 2009 08:30:35 -0500
-Subject: [PATCH 066/262] infiniband: Mellanox IB driver patch use _nort()
+Subject: [PATCH 066/269] infiniband: Mellanox IB driver patch use _nort()
  primitives
 
 Fixes in_atomic stack-dump, when Mellanox module is loaded into the RT

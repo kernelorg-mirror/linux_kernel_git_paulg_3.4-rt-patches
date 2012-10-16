@@ -1,7 +1,7 @@
 From af46628aa38511c3b7bf8b2d503ad8d9d207ab48 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:56 -0500
-Subject: [PATCH 022/262] signals: Allow rt tasks to cache one sigqueue struct
+Subject: [PATCH 022/269] signals: Allow rt tasks to cache one sigqueue struct
 
 To avoid allocation allow rt tasks to cache one sigqueue struct in
 task struct.

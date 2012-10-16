@@ -1,7 +1,7 @@
 From cd06f05063e24c8e60dce2154057adf24fca06ce Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 13 Jul 2011 11:03:16 +0200
-Subject: [PATCH 209/262] jump-label-rt.patch
+Subject: [PATCH 209/269] jump-label-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

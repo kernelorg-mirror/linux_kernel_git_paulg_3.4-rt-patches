@@ -1,7 +1,7 @@
 From 3843c61ea1f27bbd2d43bedc3770e9ecd1a815a5 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Sat, 13 Aug 2011 00:23:17 +0200
-Subject: [PATCH 184/262] rcu: Frob softirq test
+Subject: [PATCH 184/269] rcu: Frob softirq test
 
 With RT_FULL we get the below wreckage:
 

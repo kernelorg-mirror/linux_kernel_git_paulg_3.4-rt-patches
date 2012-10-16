@@ -1,7 +1,7 @@
 From 9783019ef4f405e7629ca34b66f39669a06d64bf Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Dec 2011 00:07:16 +0100
-Subject: [PATCH 053/262] pci: Use __wake_up_all_locked
+Subject: [PATCH 053/269] pci: Use __wake_up_all_locked
  pci_unblock_user_cfg_access()
 
 The waitqueue is protected by the pci_lock, so we can just avoid to

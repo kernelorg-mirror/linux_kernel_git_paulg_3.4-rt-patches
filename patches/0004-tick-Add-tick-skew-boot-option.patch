@@ -1,7 +1,7 @@
 From 88204b8de669bd1b0177d6b715ee40e87e65dc8e Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <mgalbraith@suse.de>
 Date: Tue, 8 May 2012 12:20:58 +0200
-Subject: [PATCH 004/262] tick: Add tick skew boot option
+Subject: [PATCH 004/269] tick: Add tick skew boot option
 
 Let the user decide whether power consumption or jitter is the
 more important consideration for their machines.

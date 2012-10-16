@@ -1,7 +1,7 @@
 From 0e7cd77c3250e718b9884ecf715511b4e925317c Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Tue, 23 Aug 2011 16:12:43 +0200
-Subject: [PATCH 149/262] sched, rt: Fix migrate_enable() thinko
+Subject: [PATCH 149/269] sched, rt: Fix migrate_enable() thinko
 
 Assigning mask = tsk_cpus_allowed(p) after p->migrate_disable = 0 ensures
 that we won't see a mask change.. no push/pull, we stack tasks on one CPU.

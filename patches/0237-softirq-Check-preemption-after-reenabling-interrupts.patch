@@ -1,7 +1,7 @@
 From f504f6decfe04163722f2f863938cd996e23cdf2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 13 Nov 2011 17:17:09 +0100
-Subject: [PATCH 237/262] softirq: Check preemption after reenabling
+Subject: [PATCH 237/269] softirq: Check preemption after reenabling
  interrupts
 
 raise_softirq_irqoff() disables interrupts and wakes the softirq

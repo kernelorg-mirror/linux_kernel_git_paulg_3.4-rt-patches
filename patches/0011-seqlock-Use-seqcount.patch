@@ -1,7 +1,7 @@
 From 8ae3c36943a7c5d8b254c17b541da3d7ff25bf73 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 18:40:26 +0200
-Subject: [PATCH 011/262] seqlock: Use seqcount
+Subject: [PATCH 011/269] seqlock: Use seqcount
 
 No point in having different implementations for the same thing.
 

@@ -1,7 +1,7 @@
 From 9be17065e90579a04798c2c5882626d7d82e0231 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Wed, 16 Nov 2011 13:19:35 -0500
-Subject: [PATCH 145/262] tracing: Show padding as unsigned short
+Subject: [PATCH 145/269] tracing: Show padding as unsigned short
 
 RT added two bytes to trace migrate disable counting to the trace events
 and used two bytes of the padding to make the change. The structures and

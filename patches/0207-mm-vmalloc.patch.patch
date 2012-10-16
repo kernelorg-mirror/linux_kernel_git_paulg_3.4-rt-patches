@@ -1,7 +1,7 @@
 From 1875d6cbeba548a2fbb7fc9ad7b79343b5a6af17 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 12 Jul 2011 11:39:36 +0200
-Subject: [PATCH 207/262] mm-vmalloc.patch
+Subject: [PATCH 207/269] mm-vmalloc.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
