@@ -1,4 +1,4 @@
-From 55afb3a80293421413fd0c20e33200a5bad7b224 Mon Sep 17 00:00:00 2001
+From ed10eeda69cfac7525fd30348923e8bfe1cb5e97 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:20:33 +0200
 Subject: [PATCH 126/254] sched-mmdrop-delayed.patch
@@ -66,7 +66,7 @@ index 0fbffda..a198e77 100644
  extern void mmput(struct mm_struct *);
  /* Grab a reference to a task's mm, if it is not already going away */
 diff --git a/kernel/fork.c b/kernel/fork.c
-index a9ca927..f5d609a 100644
+index e13be8a..e6cf9db 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
 @@ -207,7 +207,7 @@ EXPORT_SYMBOL_GPL(__put_task_struct);
@@ -78,7 +78,7 @@ index a9ca927..f5d609a 100644
  
  	__put_task_struct(tsk);
  
-@@ -573,6 +573,19 @@ void __mmdrop(struct mm_struct *mm)
+@@ -574,6 +574,19 @@ void __mmdrop(struct mm_struct *mm)
  }
  EXPORT_SYMBOL_GPL(__mmdrop);
  

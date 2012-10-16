@@ -1,4 +1,4 @@
-From c9a4a2d6a1d8de5571aeeb27718cb492d5136747 Mon Sep 17 00:00:00 2001
+From 2f3b717084b127d5a3d1fa3a8e7d27f0ce994711 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 13:59:17 +0200
 Subject: [PATCH 165/254] softirq-disable-softirq-stacks-for-rt.patch

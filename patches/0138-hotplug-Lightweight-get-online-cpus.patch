@@ -1,4 +1,4 @@
-From 353333584f5ad2ba7fa8f08b2fb8142f90ba2721 Mon Sep 17 00:00:00 2001
+From f079fedbfbd2c15beeca29baaf2de7bd1f04ae0f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 15 Jun 2011 12:36:06 +0200
 Subject: [PATCH 138/254] hotplug: Lightweight get online cpus

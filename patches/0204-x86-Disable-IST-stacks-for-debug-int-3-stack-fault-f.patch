@@ -1,4 +1,4 @@
-From fd81d275b85dea3f1898b6f7c37b060433a9b873 Mon Sep 17 00:00:00 2001
+From cad0d4617dd9492fa8c1dda98e7e713c3251f796 Mon Sep 17 00:00:00 2001
 From: Andi Kleen <ak@suse.de>
 Date: Fri, 3 Jul 2009 08:44:10 -0500
 Subject: [PATCH 204/254] x86: Disable IST stacks for debug/int 3/stack fault

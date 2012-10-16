@@ -1,4 +1,4 @@
-From 1c7d9ebbc093201ce3bda8e37a54425f51526b43 Mon Sep 17 00:00:00 2001
+From 9a16b0271e87711fde615d98db38b97c1cda2c53 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:56:42 +0200
 Subject: [PATCH 144/254] ftrace-migrate-disable-tracing.patch

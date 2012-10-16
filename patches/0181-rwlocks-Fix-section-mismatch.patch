@@ -1,4 +1,4 @@
-From e756ad41f643e72d9cf513e41176d367942d362e Mon Sep 17 00:00:00 2001
+From fb4c2d3b9bf21ecc1bdcffd506f85fb572dad6c9 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 19 Sep 2011 11:09:27 +0200
 Subject: [PATCH 181/254] rwlocks: Fix section mismatch
@@ -51,7 +51,7 @@ index 5317cd9..d0da966 100644
  
  #endif /* __LINUX_RWLOCK_TYPES_H */
 diff --git a/kernel/fork.c b/kernel/fork.c
-index f5d609a..97041ae 100644
+index e6cf9db..ec2ff23 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
 @@ -91,7 +91,7 @@ int max_threads;		/* tunable limit on nr_threads */

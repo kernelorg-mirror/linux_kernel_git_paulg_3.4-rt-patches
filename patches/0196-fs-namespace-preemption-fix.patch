@@ -1,4 +1,4 @@
-From 62f993e8154c906f3e4b44e1fbf97b48f0a37238 Mon Sep 17 00:00:00 2001
+From d5a66108ec0e6335c4902cf4a05502185868cc87 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 19 Jul 2009 08:44:27 -0500
 Subject: [PATCH 196/254] fs: namespace preemption fix
@@ -14,7 +14,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+), 1 deletion(-)
 
 diff --git a/fs/namespace.c b/fs/namespace.c
-index e608199..7fd0981 100644
+index 4e46539..6dc617c 100644
 --- a/fs/namespace.c
 +++ b/fs/namespace.c
 @@ -313,8 +313,11 @@ int mnt_want_write(struct vfsmount *m)

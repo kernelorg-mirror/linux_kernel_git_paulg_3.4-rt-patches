@@ -1,4 +1,4 @@
-From 3dea1ce8c6e2f282a0cb713e0556cc223bc05c40 Mon Sep 17 00:00:00 2001
+From 3d3bf4ea98185b3fec5fe75e16e576a957375a80 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:31:31 +0200
 Subject: [PATCH 034/254] mm: pagefault_disabled()
@@ -374,10 +374,10 @@ index f0ee37f..f14b965 100644
   * Priority of a process goes from 0..MAX_PRIO-1, valid RT
   * priority is 0..MAX_RT_PRIO-1, and SCHED_NORMAL/SCHED_BATCH
 diff --git a/kernel/fork.c b/kernel/fork.c
-index 3cf88ca..abb8ee1 100644
+index fdf0795..4c9def3 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
-@@ -1264,7 +1264,9 @@ static struct task_struct *copy_process(unsigned long clone_flags,
+@@ -1265,7 +1265,9 @@ static struct task_struct *copy_process(unsigned long clone_flags,
  	p->hardirq_context = 0;
  	p->softirq_context = 0;
  #endif

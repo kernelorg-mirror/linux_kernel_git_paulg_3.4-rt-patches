@@ -1,4 +1,4 @@
-From 1624ae7fe05d4a93a56645f5942b9cbe4184bb0d Mon Sep 17 00:00:00 2001
+From 6efd9b62a58f643333e65d9f4c37dd98970ff37a Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:27 +0200
 Subject: [PATCH 150/254] sched: teach migrate_disable about atomic contexts

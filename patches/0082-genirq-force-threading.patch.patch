@@ -1,4 +1,4 @@
-From 72c869543eb7baec36ab1419c69947ced668e8b3 Mon Sep 17 00:00:00 2001
+From 90fbaa35b154a16a4eadababc178ae2306ca111a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 3 Apr 2011 11:57:29 +0200
 Subject: [PATCH 082/254] genirq-force-threading.patch

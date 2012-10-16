@@ -1,4 +1,4 @@
-From 9f2f611a9c7da035474f6e390d5e0045d5cd0196 Mon Sep 17 00:00:00 2001
+From 56861a746e98bf56ed78986f8b013a8c19b702cc Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:30 -0500
 Subject: [PATCH 239/254] lglock/rt: Use non-rt for_each_cpu() in -rt code

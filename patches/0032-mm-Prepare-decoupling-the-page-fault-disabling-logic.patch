@@ -1,4 +1,4 @@
-From 1e63cb4ffdeb975ee2cf4f7d7c35829e7786b163 Mon Sep 17 00:00:00 2001
+From 69181f2ef2ee3ef5f638c925216133e9d47abbfe Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:37 -0500
 Subject: [PATCH 032/254] mm: Prepare decoupling the page fault disabling
@@ -74,10 +74,10 @@ index 5ca0951..9414a1b 100644
  #ifndef ARCH_HAS_NOCACHE_UACCESS
  
 diff --git a/kernel/fork.c b/kernel/fork.c
-index 46a87d8..3cf88ca 100644
+index b767e68..fdf0795 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
-@@ -1264,6 +1264,7 @@ static struct task_struct *copy_process(unsigned long clone_flags,
+@@ -1265,6 +1265,7 @@ static struct task_struct *copy_process(unsigned long clone_flags,
  	p->hardirq_context = 0;
  	p->softirq_context = 0;
  #endif

@@ -1,4 +1,4 @@
-From 5fa924e4bfb7a4d2e7c044ab5f925295c0c831ba Mon Sep 17 00:00:00 2001
+From e2e370e3538853ac9c8d2e66e072515f059ceb9c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:56 -0500
 Subject: [PATCH 022/254] signals: Allow rt tasks to cache one sigqueue struct
@@ -53,10 +53,10 @@ index d8bd3b42..35ab292 100644
  	spin_unlock(&sighand->siglock);
  
 diff --git a/kernel/fork.c b/kernel/fork.c
-index 687a15d..46a87d8 100644
+index 8163333..b767e68 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
-@@ -1205,6 +1205,7 @@ static struct task_struct *copy_process(unsigned long clone_flags,
+@@ -1206,6 +1206,7 @@ static struct task_struct *copy_process(unsigned long clone_flags,
  	spin_lock_init(&p->alloc_lock);
  
  	init_sigpending(&p->pending);

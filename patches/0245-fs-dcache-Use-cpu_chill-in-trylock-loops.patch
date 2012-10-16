@@ -1,4 +1,4 @@
-From bccda5d209770dcfe9afecf21af911ba65d8c0ff Mon Sep 17 00:00:00 2001
+From b6277f4e9dafd929576df1bb6308e24ecbc5155b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 7 Mar 2012 21:00:34 +0100
 Subject: [PATCH 245/254] fs: dcache: Use cpu_chill() in trylock loops
@@ -81,7 +81,7 @@ index b80531c..0801198 100644
  		}
  		dentry->d_flags &= ~DCACHE_CANT_MOUNT;
 diff --git a/fs/namespace.c b/fs/namespace.c
-index 7fd0981..4d20e76 100644
+index 6dc617c..02f02ea 100644
 --- a/fs/namespace.c
 +++ b/fs/namespace.c
 @@ -20,6 +20,7 @@

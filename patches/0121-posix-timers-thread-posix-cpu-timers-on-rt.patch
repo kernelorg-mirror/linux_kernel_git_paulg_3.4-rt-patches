@@ -1,4 +1,4 @@
-From 5636d7164b0f6cf67a00dde938b3726b0a833ff3 Mon Sep 17 00:00:00 2001
+From 9b362ebbb72b066e28f46da946e0ee2d0013d619 Mon Sep 17 00:00:00 2001
 From: John Stultz <johnstul@us.ibm.com>
 Date: Fri, 3 Jul 2009 08:29:58 -0500
 Subject: [PATCH 121/254] posix-timers: thread posix-cpu-timers on -rt
@@ -70,10 +70,10 @@ index cb54cd3..894d2bd 100644
  #include <asm/io.h>
  #include <asm/bugs.h>
 diff --git a/kernel/fork.c b/kernel/fork.c
-index abb8ee1..03fc790 100644
+index 4c9def3..45a45b7 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
-@@ -1097,6 +1097,9 @@ void mm_init_owner(struct mm_struct *mm, struct task_struct *p)
+@@ -1098,6 +1098,9 @@ void mm_init_owner(struct mm_struct *mm, struct task_struct *p)
   */
  static void posix_cpu_timers_init(struct task_struct *tsk)
  {

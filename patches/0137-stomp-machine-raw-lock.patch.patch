@@ -1,4 +1,4 @@
-From 4c3d72d9e932819638bb4c5961528f26bbd20103 Mon Sep 17 00:00:00 2001
+From 3bd668359c428bc5daa0a7c428c1ea6c62e0a58b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 11:01:51 +0200
 Subject: [PATCH 137/254] stomp-machine-raw-lock.patch

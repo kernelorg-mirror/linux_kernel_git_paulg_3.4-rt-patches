@@ -1,4 +1,4 @@
-From 9b6b3aa178d68353a93391da03f0409e147523c8 Mon Sep 17 00:00:00 2001
+From 515eb49a89668a47e1cb68e0beca2236b83efe27 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 31 May 2011 16:59:16 +0200
 Subject: [PATCH 124/254] sched-delay-put-task.patch
@@ -48,7 +48,7 @@ index b997506..0fbffda 100644
  extern void task_times(struct task_struct *p, cputime_t *ut, cputime_t *st);
  extern void thread_group_times(struct task_struct *p, cputime_t *ut, cputime_t *st);
 diff --git a/kernel/fork.c b/kernel/fork.c
-index 03fc790..a9ca927 100644
+index 45a45b7..e13be8a 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
 @@ -202,7 +202,18 @@ void __put_task_struct(struct task_struct *tsk)

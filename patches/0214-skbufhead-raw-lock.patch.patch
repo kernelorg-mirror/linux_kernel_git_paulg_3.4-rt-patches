@@ -1,4 +1,4 @@
-From 94c95413115480f4e886da598bbf94d3167c2e50 Mon Sep 17 00:00:00 2001
+From 1579165812b92bb135ced5d20cb93ffc0e691aac Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 12 Jul 2011 15:38:34 +0200
 Subject: [PATCH 214/254] skbufhead-raw-lock.patch
@@ -23,7 +23,7 @@ index 33900a5..1fcc9ba 100644
  
  static inline void input_queue_head_incr(struct softnet_data *sd)
 diff --git a/include/linux/skbuff.h b/include/linux/skbuff.h
-index 111f26b..fc97282 100644
+index c168907..1a9b025 100644
 --- a/include/linux/skbuff.h
 +++ b/include/linux/skbuff.h
 @@ -132,6 +132,7 @@ struct sk_buff_head {

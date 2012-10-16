@@ -1,4 +1,4 @@
-From c3c858c0644cc3dc1d26ca8d356f767130413da6 Mon Sep 17 00:00:00 2001
+From 1aa198e21260f443ea1de77568b4f124ddadb188 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 16 Jun 2011 13:26:08 +0200
 Subject: [PATCH 141/254] sched-migrate-disable.patch

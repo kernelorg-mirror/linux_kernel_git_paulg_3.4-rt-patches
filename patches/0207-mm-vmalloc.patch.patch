@@ -1,4 +1,4 @@
-From acbe781b028928b5c94a975d2541009ec7fd7b4d Mon Sep 17 00:00:00 2001
+From cd78855a700bfd9500cae3837e74597924c023de Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 12 Jul 2011 11:39:36 +0200
 Subject: [PATCH 207/254] mm-vmalloc.patch
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 8 insertions(+), 6 deletions(-)
 
 diff --git a/mm/vmalloc.c b/mm/vmalloc.c
-index 94dff88..b852968 100644
+index 1196c77..d049fbd 100644
 --- a/mm/vmalloc.c
 +++ b/mm/vmalloc.c
 @@ -782,7 +782,7 @@ static struct vmap_block *new_vmap_block(gfp_t gfp_mask)

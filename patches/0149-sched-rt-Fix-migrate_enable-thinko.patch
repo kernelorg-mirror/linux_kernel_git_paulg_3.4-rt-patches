@@ -1,4 +1,4 @@
-From 04fc8a5ba12789b04829d727620195e8a7731ad8 Mon Sep 17 00:00:00 2001
+From 2fd77c2a588604fce82075f101a1996ea3075e72 Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Tue, 23 Aug 2011 16:12:43 +0200
 Subject: [PATCH 149/254] sched, rt: Fix migrate_enable() thinko
