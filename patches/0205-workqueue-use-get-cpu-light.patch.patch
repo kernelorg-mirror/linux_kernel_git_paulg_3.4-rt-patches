@@ -1,4 +1,4 @@
-From 6ca25928c9d9212e91e6ca30340e059bef274ef5 Mon Sep 17 00:00:00 2001
+From 2a17ebf0dcf5521be822de667d9bfbe53564e2ab Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:42:26 +0200
 Subject: [PATCH 205/262] workqueue-use-get-cpu-light.patch

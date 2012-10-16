@@ -1,4 +1,4 @@
-From c441cf20ada602bb40eadb9c506a803ac8cc52e9 Mon Sep 17 00:00:00 2001
+From 9117578a0ed05a57ad196cb90dce5668d0b8a5db Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:14:58 +0200
 Subject: [PATCH 148/262] sched: Generic migrate_disable

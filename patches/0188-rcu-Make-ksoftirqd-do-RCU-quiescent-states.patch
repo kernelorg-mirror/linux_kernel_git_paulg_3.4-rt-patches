@@ -1,4 +1,4 @@
-From 46890ee397140dd6506576d658963494ed0eff8b Mon Sep 17 00:00:00 2001
+From 0c85c8566acf10dca95809b715151fe2f01ea22b Mon Sep 17 00:00:00 2001
 From: "Paul E. McKenney" <paulmck@linux.vnet.ibm.com>
 Date: Wed, 5 Oct 2011 11:45:18 -0700
 Subject: [PATCH 188/262] rcu: Make ksoftirqd do RCU quiescent states

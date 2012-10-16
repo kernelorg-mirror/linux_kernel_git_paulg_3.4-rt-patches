@@ -1,4 +1,4 @@
-From e144d8cdec43c3f83fe7f6f3e6f21c7cca26eaf3 Mon Sep 17 00:00:00 2001
+From 50f2ddabeea3c5ed657403454eea710bed8f6cb0 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Tue, 19 Jul 2011 13:51:17 +0100
 Subject: [PATCH 220/262] ping-sysrq.patch

@@ -1,4 +1,4 @@
-From dce8862d54ae8001660eec2636ff7daba6c65b16 Mon Sep 17 00:00:00 2001
+From 9ab2d99beba754cd169d668037312ee181b9c773 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 19:53:19 +0200
 Subject: [PATCH 136/262] stomp-machine-mark-stomper-thread.patch

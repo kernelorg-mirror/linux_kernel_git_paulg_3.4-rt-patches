@@ -1,4 +1,4 @@
-From c28e4da1318b8b565e708c5bf2f35a131d380ee0 Mon Sep 17 00:00:00 2001
+From 989a4bc597c9197c83241ee31a05d398af6b5155 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 27 Sep 2011 08:40:24 -0400
 Subject: [PATCH 152/262] sched: Do not compare cpu masks in scheduler

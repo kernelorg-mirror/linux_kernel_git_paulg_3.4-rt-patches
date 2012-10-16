@@ -1,4 +1,4 @@
-From f0c8f0328b1c09654ea09f91fffd37e0b919cb56 Mon Sep 17 00:00:00 2001
+From 2602596b722e5c4655e56d7549ea6ed752b45a30 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 3 Jul 2009 08:44:43 -0500
 Subject: [PATCH 092/262] mm: More lock breaks in slab.c

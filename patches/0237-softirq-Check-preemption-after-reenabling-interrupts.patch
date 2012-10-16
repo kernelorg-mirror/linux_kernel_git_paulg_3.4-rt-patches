@@ -1,4 +1,4 @@
-From 8705f4cc4f9fd6bd54df91e9937a49329a6a4348 Mon Sep 17 00:00:00 2001
+From f504f6decfe04163722f2f863938cd996e23cdf2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 13 Nov 2011 17:17:09 +0100
 Subject: [PATCH 237/262] softirq: Check preemption after reenabling

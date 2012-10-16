@@ -1,4 +1,4 @@
-From c3b90a7e6fe028de1bd46a8a4e3caff97cbf85e4 Mon Sep 17 00:00:00 2001
+From d7a8d8527890c91d1f90d8eaa63485d28f0e59af Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 28 Jul 2011 13:32:57 +0200
 Subject: [PATCH 194/262] drivers-tty-fix-omap-lock-crap.patch
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+), 8 deletions(-)
 
 diff --git a/drivers/tty/serial/omap-serial.c b/drivers/tty/serial/omap-serial.c
-index d00b38e..f697492 100644
+index 6189923..5a0b21d 100644
 --- a/drivers/tty/serial/omap-serial.c
 +++ b/drivers/tty/serial/omap-serial.c
 @@ -1064,13 +1064,10 @@ serial_omap_console_write(struct console *co, const char *s,

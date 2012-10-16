@@ -1,4 +1,4 @@
-From 89c2cc728242a77c98ec75c7c6926dd2015dbaa0 Mon Sep 17 00:00:00 2001
+From b84b2a7583141222c54694957b016d7858ec113c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 14 Nov 2011 23:06:09 +0100
 Subject: [PATCH 228/262] dm: Make rt aware
@@ -15,10 +15,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/drivers/md/dm.c b/drivers/md/dm.c
-index e24143c..ad7d7e3 100644
+index 9ff3019..001c743 100644
 --- a/drivers/md/dm.c
 +++ b/drivers/md/dm.c
-@@ -1648,14 +1648,14 @@ static void dm_request_fn(struct request_queue *q)
+@@ -1670,14 +1670,14 @@ static void dm_request_fn(struct request_queue *q)
  		if (map_request(ti, clone, md))
  			goto requeued;
  

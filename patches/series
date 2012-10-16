@@ -259,4 +259,4 @@
 0259-cpu-rt-Rework-cpu-down-for-PREEMPT_RT.patch
 0260-cpu-rt-Fix-cpu_hotplug-variable-initialization.patch
 0261-time-rt-Fix-up-leap-second-backport-for-RT-changes.patch
-0262-Linux-3.4.12-rt20-REBASE.patch
+0262-Linux-3.4.13-rt21-REBASE.patch
