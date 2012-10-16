@@ -253,4 +253,4 @@
 0253-kconfig-preempt-rt-full.patch.patch
 0254-spinlock-rt-Include-bug.h-in-spinlock_rt.h-to-satisf.patch
 0255-Subject-powerpc-Mark-low-level-irq-handlers-NO_THREA.patch
-0256-Linux-3.4.3-rt12-REBASE.patch
+0256-Linux-3.4.4-rt13-REBASE.patch

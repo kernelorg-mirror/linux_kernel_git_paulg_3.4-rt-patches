@@ -1,4 +1,4 @@
-From 98e936c9a2973cfff1dcec034fd1ac56aba64f0b Mon Sep 17 00:00:00 2001
+From 5e6a742920db44d54cbd1826318a2af372c36bf4 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 30 Sep 2011 11:57:58 +0200
 Subject: [PATCH 208/256] workqueue: Fix cpuhotplug trainwreck

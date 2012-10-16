@@ -1,4 +1,4 @@
-From 00514619b9ea0ebad030e041ba7cebc60d17527b Mon Sep 17 00:00:00 2001
+From efceff18a2779d9e65f0bc83629e9f5ac3988a15 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 22 May 2012 21:15:10 +0200
 Subject: [PATCH 248/256] mips-remove-smp-reserve-lock.patch

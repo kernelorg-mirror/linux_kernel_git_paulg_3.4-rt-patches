@@ -1,4 +1,4 @@
-From 4980974e7354e2ea38719b11d66349c2347f76bf Mon Sep 17 00:00:00 2001
+From c5d1b28f48fea29be4499539a40a3259398bc4d1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jun 2012 19:53:17 +0200
 Subject: [PATCH 255/256] Subject: powerpc: Mark low level irq handlers

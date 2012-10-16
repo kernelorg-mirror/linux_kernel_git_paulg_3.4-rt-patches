@@ -1,4 +1,4 @@
-From 73092dbd86e6da3ac377cd7d3429c2a0e32d7271 Mon Sep 17 00:00:00 2001
+From 98d149e1f5d94d6314e5bbc07dd4bd0b1c2f8684 Mon Sep 17 00:00:00 2001
 From: Frank Rowand <frank.rowand@am.sony.com>
 Date: Mon, 19 Sep 2011 14:51:14 -0700
 Subject: [PATCH 018/256] preempt-rt: Convert arm boot_lock to raw
