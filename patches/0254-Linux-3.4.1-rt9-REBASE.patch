@@ -1,0 +1,19 @@
+From ae6dddd875e34e5ac7ee93e8e27cd71b1fe09d48 Mon Sep 17 00:00:00 2001
+From: Steven Rostedt <rostedt@goodmis.org>
+Date: Thu, 7 Jun 2012 09:56:33 -0400
+Subject: [PATCH 254/254] Linux 3.4.1-rt9 REBASE
+
+---
+ localversion-rt |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/localversion-rt b/localversion-rt
+index 700c857..22746d6 100644
+--- a/localversion-rt
++++ b/localversion-rt
+@@ -1 +1 @@
+--rt8
++-rt9
+-- 
+1.7.10.4
+
