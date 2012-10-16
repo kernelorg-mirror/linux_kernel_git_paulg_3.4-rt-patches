@@ -1,4 +1,4 @@
-From 50e4e5dc3854ede2b1f4ccae14530831c982aa3f Mon Sep 17 00:00:00 2001
+From 3a98e0e8905d24487daa5e1266a73b9efdaf53c4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 13 Aug 2009 09:04:10 +0200
 Subject: [PATCH 040/262] OF: Fixup resursive locking code paths

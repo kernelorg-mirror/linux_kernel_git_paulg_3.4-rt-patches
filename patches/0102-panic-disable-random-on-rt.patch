@@ -1,4 +1,4 @@
-From 024f8e43dc8709db4a2f61320e0074d47701a998 Mon Sep 17 00:00:00 2001
+From 68511bac0a7335c8f4392be79920619a0b39f0d7 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 7 Jun 2012 07:46:55 -0400
 Subject: [PATCH 102/262] panic-disable-random-on-rt

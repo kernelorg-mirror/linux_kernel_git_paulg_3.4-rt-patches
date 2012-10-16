@@ -1,4 +1,4 @@
-From 1786c4cbeb1641960bea07672800a875cdc4fd63 Mon Sep 17 00:00:00 2001
+From 84298d4d74b5357351e0057ad2f46a43a3231c68 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 14 Nov 2011 10:57:54 +0100
 Subject: [PATCH 187/262] rcu-more-fallout.patch

@@ -1,4 +1,4 @@
-From f16f37bb8b551a05fac7c96851369e9b541a61f1 Mon Sep 17 00:00:00 2001
+From 23d4f76d0df42e56119450af01abfb7d2af8451f Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Wed, 14 Dec 2011 12:51:28 +0100
 Subject: [PATCH 190/262] rt/rcutree: Move misplaced prototype

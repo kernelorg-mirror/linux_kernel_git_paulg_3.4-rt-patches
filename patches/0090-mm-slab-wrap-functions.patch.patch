@@ -1,4 +1,4 @@
-From ebc8edf2bef826c32bff5981edf60f9a26ee242b Mon Sep 17 00:00:00 2001
+From 4c66ffee19df97c7b297c3d4460a75f7e3672f9f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 18 Jun 2011 19:44:43 +0200
 Subject: [PATCH 090/262] mm-slab-wrap-functions.patch

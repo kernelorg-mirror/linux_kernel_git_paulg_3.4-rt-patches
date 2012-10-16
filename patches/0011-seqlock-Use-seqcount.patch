@@ -1,4 +1,4 @@
-From ae8e43eb2548e91ee65c5cc0e445adaf74eac54d Mon Sep 17 00:00:00 2001
+From 3138705f055bd50c2fe972e217276565d9a71c12 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 18:40:26 +0200
 Subject: [PATCH 011/262] seqlock: Use seqcount

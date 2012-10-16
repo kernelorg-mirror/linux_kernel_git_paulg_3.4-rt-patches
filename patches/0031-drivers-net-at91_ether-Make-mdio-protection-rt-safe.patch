@@ -1,4 +1,4 @@
-From 0df7cc2f4722b7c24c93403e2c8642187cc865e6 Mon Sep 17 00:00:00 2001
+From 4397fb712acb028cd19eb05c0f32c9d4efac42af Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 17 Nov 2009 12:02:43 +0100
 Subject: [PATCH 031/262] drivers: net: at91_ether: Make mdio protection -rt

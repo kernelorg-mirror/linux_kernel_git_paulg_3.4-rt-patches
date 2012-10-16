@@ -1,4 +1,4 @@
-From f1cac8989e79ce1ff8bc22878fa5157917eaf30b Mon Sep 17 00:00:00 2001
+From 7e98af4cd5aff2f2ade060e70eeaf6108adfb206 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:41:35 +0200
 Subject: [PATCH 208/262] debugobjects-rt.patch

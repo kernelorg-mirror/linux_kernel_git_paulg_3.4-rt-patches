@@ -1,4 +1,4 @@
-From 29e2b8975d3abf438aea1a8a4af4b486f318e587 Mon Sep 17 00:00:00 2001
+From 11d0f11e633e17ff879648013c6df7001b99bab6 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 15 Jul 2010 10:29:00 +0200
 Subject: [PATCH 039/262] suspend: Prevent might sleep splats

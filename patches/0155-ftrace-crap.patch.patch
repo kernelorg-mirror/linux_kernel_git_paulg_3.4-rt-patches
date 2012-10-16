@@ -1,4 +1,4 @@
-From 42b6fdcffe541ec534bf3cefd34ff4a1ef8b0841 Mon Sep 17 00:00:00 2001
+From a8c282d71a4bc61d439f1aa99ca4a60f4282b2ca Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 9 Sep 2011 16:55:53 +0200
 Subject: [PATCH 155/262] ftrace-crap.patch

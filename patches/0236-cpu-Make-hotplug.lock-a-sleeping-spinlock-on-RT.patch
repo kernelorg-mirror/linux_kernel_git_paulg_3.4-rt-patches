@@ -1,4 +1,4 @@
-From 8ed4ef188439ab9ee431f866f25f3baf7512e615 Mon Sep 17 00:00:00 2001
+From 11b8bde0008f83198bdf34bd13954f9912e72db5 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Fri, 2 Mar 2012 10:36:57 -0500
 Subject: [PATCH 236/262] cpu: Make hotplug.lock a "sleeping" spinlock on RT
