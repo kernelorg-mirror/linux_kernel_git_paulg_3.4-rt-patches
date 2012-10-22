@@ -1,7 +1,7 @@
-From 0dbd51ee0122c199bc799b17d91d73628e2b9003 Mon Sep 17 00:00:00 2001
+From 79b5ad703b89c8c5f5df5d20315fddc4419ab7a9 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:17 +0000
-Subject: [PATCH 252/269] Latency histogramms: Cope with backwards running
+Subject: [PATCH 252/270] Latency histogramms: Cope with backwards running
  local trace clock
 
 Thanks to the wonders of modern technology, the local trace clock can

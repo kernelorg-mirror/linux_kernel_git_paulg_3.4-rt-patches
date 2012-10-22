@@ -1,7 +1,7 @@
-From ea44fc8aa110a391f8c0d0ed9b51613d84cff701 Mon Sep 17 00:00:00 2001
+From 01498036ca7ab2cf03b2657af8f9592e56a33bf8 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:27 -0500
-Subject: [PATCH 050/269] x86: Do not unmask io_apic when interrupt is in
+Subject: [PATCH 050/270] x86: Do not unmask io_apic when interrupt is in
  progress
 
 With threaded interrupts we might see an interrupt in progress on

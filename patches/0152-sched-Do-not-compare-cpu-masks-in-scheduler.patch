@@ -1,7 +1,7 @@
-From 989a4bc597c9197c83241ee31a05d398af6b5155 Mon Sep 17 00:00:00 2001
+From 61875f45fc4c980993ab356176582c7fcf0dd46b Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 27 Sep 2011 08:40:24 -0400
-Subject: [PATCH 152/269] sched: Do not compare cpu masks in scheduler
+Subject: [PATCH 152/270] sched: Do not compare cpu masks in scheduler
 
 Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Cc: Peter Zijlstra <peterz@infradead.org>
@@ -13,7 +13,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 5 insertions(+), 9 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 7944b00..e7d5554 100644
+index cab6e5c..82239bc 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3301,16 +3301,12 @@ static inline void update_migrate_disable(struct task_struct *p)

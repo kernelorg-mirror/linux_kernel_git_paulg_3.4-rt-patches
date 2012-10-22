@@ -1,7 +1,7 @@
-From fc95123afb016c459263f4ced21027d28533130d Mon Sep 17 00:00:00 2001
+From ed6edee86909bf4316ac63b535b610382e438e66 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Mar 2012 15:14:06 +0100
-Subject: [PATCH 012/269] timekeeping: Split xtime_lock
+Subject: [PATCH 012/270] timekeeping: Split xtime_lock
 
 xtime_lock is going to be split apart in mainline, so we can shorten
 the seqcount protected regions and avoid updating seqcount in some

@@ -1,7 +1,7 @@
-From 613b524c833c3141d70f3b4ad808424e5b60546b Mon Sep 17 00:00:00 2001
+From 718780ebe3b3e6c1c5cc2664b7e44227acd9fd52 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:12:51 +0200
-Subject: [PATCH 125/269] sched-limit-nr-migrate.patch
+Subject: [PATCH 125/270] sched-limit-nr-migrate.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index eb096e0..9872f83 100644
+index a0ff578..3537d9f 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -263,7 +263,11 @@ late_initcall(sched_init_debug);

@@ -1,7 +1,7 @@
-From e0be2c3ccd1ba601e3c3863f00a823084ddea2a8 Mon Sep 17 00:00:00 2001
+From 41e4eee6dabe7ea6788dd4487502429dfc71d43b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 10:59:58 +0200
-Subject: [PATCH 047/269] net-flip-lock-dep-thingy.patch
+Subject: [PATCH 047/270] net-flip-lock-dep-thingy.patch
 
 =======================================================
 [ INFO: possible circular locking dependency detected ]
@@ -93,10 +93,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 1 insertion(+), 2 deletions(-)
 
 diff --git a/net/core/sock.c b/net/core/sock.c
-index d3e0a52..08ac2d6 100644
+index 4b469e3..fec434d 100644
 --- a/net/core/sock.c
 +++ b/net/core/sock.c
-@@ -2143,12 +2143,11 @@ void lock_sock_nested(struct sock *sk, int subclass)
+@@ -2144,12 +2144,11 @@ void lock_sock_nested(struct sock *sk, int subclass)
  	if (sk->sk_lock.owned)
  		__lock_sock(sk);
  	sk->sk_lock.owned = 1;

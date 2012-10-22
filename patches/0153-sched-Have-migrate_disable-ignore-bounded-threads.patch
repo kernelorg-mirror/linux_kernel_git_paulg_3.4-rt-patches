@@ -1,7 +1,7 @@
-From c6daf7e0281e1f69c28fb90ad62911a816cd970b Mon Sep 17 00:00:00 2001
+From 8fa26ec9943653e95ad9e3f39ac3820c509ebf86 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 27 Sep 2011 08:40:25 -0400
-Subject: [PATCH 153/269] sched: Have migrate_disable ignore bounded threads
+Subject: [PATCH 153/270] sched: Have migrate_disable ignore bounded threads
 
 Signed-off-by: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Cc: Peter Zijlstra <peterz@infradead.org>
@@ -13,7 +13,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 9 insertions(+), 14 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index e7d5554..0fb3001 100644
+index 82239bc..c4f6bd2 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3313,7 +3313,7 @@ void migrate_disable(void)

@@ -1,7 +1,7 @@
-From 7d21e50297f0719db016b442580998b87438a267 Mon Sep 17 00:00:00 2001
+From dfc8587b0a7032fbe2436430e7f2d0b91b7df612 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:20:33 +0200
-Subject: [PATCH 126/269] sched-mmdrop-delayed.patch
+Subject: [PATCH 126/270] sched-mmdrop-delayed.patch
 
 Needs thread context (pgd_lock) -> ifdeffed. workqueues wont work with
 RT
@@ -99,7 +99,7 @@ index e13be8a..e6cf9db 100644
   * Decrement the use count and release all resources for an mm.
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 9872f83..dd3b76f 100644
+index 3537d9f..29310b3e 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1934,8 +1934,12 @@ static void finish_task_switch(struct rq *rq, struct task_struct *prev)

@@ -1,7 +1,7 @@
-From ca0e14cabccd57d4714fb90cca94599c383697f1 Mon Sep 17 00:00:00 2001
+From 4d2007494fa14d23ae32d12ed74fdedc64893c90 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 08:40:23 -0400
-Subject: [PATCH 151/269] sched: Postpone actual migration disalbe to schedule
+Subject: [PATCH 151/270] sched: Postpone actual migration disalbe to schedule
 
 The migrate_disable() can cause a bit of a overhead to the RT kernel,
 as changing the affinity is expensive to do at every lock encountered.
@@ -23,7 +23,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 132 insertions(+), 119 deletions(-)
 
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 09e04f4..7944b00 100644
+index 8e84e38..cab6e5c 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3273,6 +3273,135 @@ static inline void schedule_debug(struct task_struct *prev)

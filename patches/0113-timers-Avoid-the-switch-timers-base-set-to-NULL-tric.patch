@@ -1,7 +1,7 @@
-From 75192da5e22fbfc47a390b0d24710753190ab92a Mon Sep 17 00:00:00 2001
+From 1b7da35893d626e47ed303c9f4519c18b6fea4a2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 21 Jul 2011 15:23:39 +0200
-Subject: [PATCH 113/269] timers: Avoid the switch timers base set to NULL
+Subject: [PATCH 113/270] timers: Avoid the switch timers base set to NULL
  trick on RT
 
 On RT that code is preemptible, so we cannot assign NULL to timers

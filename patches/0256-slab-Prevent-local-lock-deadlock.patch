@@ -1,7 +1,7 @@
-From ded229f72e65971256e01bc8858a03dab389ad49 Mon Sep 17 00:00:00 2001
+From 0e7a49fba8f70d2cdf6f27a874e827328a7d21a1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 11 Jul 2012 22:05:19 +0000
-Subject: [PATCH 256/269] slab: Prevent local lock deadlock
+Subject: [PATCH 256/270] slab: Prevent local lock deadlock
 
 On RT we avoid the cross cpu function calls and take the per cpu local
 locks instead. Now the code missed that taking the local lock on the
@@ -17,7 +17,7 @@ Signed-off-by: Steven Rostedt <rostedt@goodmis.org>
  1 file changed, 22 insertions(+), 4 deletions(-)
 
 diff --git a/mm/slab.c b/mm/slab.c
-index 15bce6b..64eb636 100644
+index cdc4dc3..d9e7acf 100644
 --- a/mm/slab.c
 +++ b/mm/slab.c
 @@ -743,8 +743,26 @@ slab_on_each_cpu(void (*func)(void *arg, int this_cpu), void *arg)
@@ -47,7 +47,7 @@ index 15bce6b..64eb636 100644
  }
  #endif
  
-@@ -2692,10 +2710,10 @@ static void do_drain(void *arg, int cpu)
+@@ -2695,10 +2713,10 @@ static void do_drain(void *arg, int cpu)
  {
  	LIST_HEAD(tmp);
  
@@ -60,7 +60,7 @@ index 15bce6b..64eb636 100644
  	free_delayed(&tmp);
  }
  #endif
-@@ -4163,9 +4181,9 @@ static void do_ccupdate_local(void *info)
+@@ -4166,9 +4184,9 @@ static void do_ccupdate_local(void *info)
  #else
  static void do_ccupdate_local(void *info, int cpu)
  {

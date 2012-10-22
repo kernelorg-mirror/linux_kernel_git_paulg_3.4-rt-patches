@@ -1,7 +1,7 @@
-From 4d7942fb1415966f07d617d68c7da66b4b28f760 Mon Sep 17 00:00:00 2001
+From b457428a6bcea6306cfb95ed2a0502a4129dc87e Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Wed, 7 Dec 2011 12:48:42 +0100
-Subject: [PATCH 013/269] intel_idle: Convert i7300_idle_lock to raw spinlock
+Subject: [PATCH 013/270] intel_idle: Convert i7300_idle_lock to raw spinlock
 
 24 core Intel box's first exposure to 3.0.12-rt30-rc3 didn't go well.
 

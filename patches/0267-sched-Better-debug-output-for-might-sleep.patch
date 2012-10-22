@@ -1,7 +1,7 @@
-From 7abc918c766874f5bbb91f13e93b6db18ad90996 Mon Sep 17 00:00:00 2001
+From 00d1ff1b73364c930b03b1a477080e27b51a5eaa Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 5 Oct 2012 08:56:15 +0100
-Subject: [PATCH 267/269] sched: Better debug output for might sleep
+Subject: [PATCH 267/270] sched: Better debug output for might sleep
 
 might sleep can tell us where interrupts have been disabled, but we
 have no idea what disabled preemption. Add some debug infrastructure.
@@ -30,7 +30,7 @@ index 6f342d8..f291347 100644
  
  #ifdef CONFIG_PREEMPT_RT_FULL
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 66d4dea..263fd96 100644
+index 49ba251..1f9d6f5 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3215,8 +3215,13 @@ void __kprobes add_preempt_count(int val)
@@ -63,7 +63,7 @@ index 66d4dea..263fd96 100644
  	dump_stack();
  }
  
-@@ -7479,6 +7491,13 @@ void __might_sleep(const char *file, int line, int preempt_offset)
+@@ -7511,6 +7523,13 @@ void __might_sleep(const char *file, int line, int preempt_offset)
  	debug_show_held_locks(current);
  	if (irqs_disabled())
  		print_irqtrace_events(current);

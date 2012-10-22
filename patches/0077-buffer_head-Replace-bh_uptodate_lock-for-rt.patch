@@ -1,7 +1,7 @@
-From 66d4c6672afdfdb99daa30fea4f36c28127035d7 Mon Sep 17 00:00:00 2001
+From 8cf583bad52c84f97d4b2d693e5fa96588424e86 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 18 Mar 2011 09:18:52 +0100
-Subject: [PATCH 077/269] buffer_head: Replace bh_uptodate_lock for -rt
+Subject: [PATCH 077/270] buffer_head: Replace bh_uptodate_lock for -rt
 
 Wrap the bit_spin_lock calls into a separate inline and add the RT
 replacements with a real spinlock.

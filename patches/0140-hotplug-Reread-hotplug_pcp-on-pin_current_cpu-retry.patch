@@ -1,7 +1,7 @@
-From 3dba7f15852832a9581b5618d6ba535fa5e39f49 Mon Sep 17 00:00:00 2001
+From 9efaea14f87c06646d4691d0ae8241a684eac0d1 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Thu, 28 Jul 2011 11:16:00 +0800
-Subject: [PATCH 140/269] hotplug: Reread hotplug_pcp on pin_current_cpu()
+Subject: [PATCH 140/270] hotplug: Reread hotplug_pcp on pin_current_cpu()
  retry
 
 When retry happens, it's likely that the task has been migrated to

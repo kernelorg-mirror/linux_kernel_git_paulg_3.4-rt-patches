@@ -1,7 +1,7 @@
-From 35a493fe5787728a006da8f369f92f41fcc095d4 Mon Sep 17 00:00:00 2001
+From 68cd964c29673f75afa368a09e1069b664589c9c Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 08:07:43 +0000
-Subject: [PATCH 259/269] cpu/rt: Rework cpu down for PREEMPT_RT
+Subject: [PATCH 259/270] cpu/rt: Rework cpu down for PREEMPT_RT
 
 Bringing a CPU down is a pain with the PREEMPT_RT kernel because
 tasks can be preempted in many more places than in non-RT. In
@@ -434,7 +434,7 @@ index d79d33a..c5b3273 100644
  	if (err) {
  		/* CPU didn't die: tell everyone.  Can't complain. */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 07eefa0..66d4dea 100644
+index 33b4878..49ba251 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -3321,7 +3321,7 @@ void migrate_disable(void)

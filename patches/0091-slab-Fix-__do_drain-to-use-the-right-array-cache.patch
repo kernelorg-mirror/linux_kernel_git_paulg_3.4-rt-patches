@@ -1,7 +1,7 @@
-From 37437287d44ea18622563f9ad9cf9b6b8a2fca27 Mon Sep 17 00:00:00 2001
+From f510eae2f1782b844dd5a05a7da712a87457c0b4 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 11 Oct 2011 23:56:23 -0400
-Subject: [PATCH 091/269] slab: Fix __do_drain to use the right array cache
+Subject: [PATCH 091/270] slab: Fix __do_drain to use the right array cache
 
 The array cache in __do_drain() was using the cpu_cache_get() function
 which uses smp_processor_id() to get the proper array. On mainline, this
@@ -39,10 +39,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/mm/slab.c b/mm/slab.c
-index dc84364..341748b 100644
+index 41352b9..7266165 100644
 --- a/mm/slab.c
 +++ b/mm/slab.c
-@@ -2638,7 +2638,7 @@ static void __do_drain(void *arg, unsigned int cpu)
+@@ -2641,7 +2641,7 @@ static void __do_drain(void *arg, unsigned int cpu)
  	struct array_cache *ac;
  	int node = cpu_to_mem(cpu);
  

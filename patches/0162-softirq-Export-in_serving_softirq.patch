@@ -1,7 +1,7 @@
-From 5fadad02a030942590e4374942aa085771eb28fa Mon Sep 17 00:00:00 2001
+From f076034ffc55f52ea651d82b3221ea4a69985510 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 14 Nov 2011 02:44:43 +0100
-Subject: [PATCH 162/269] softirq: Export in_serving_softirq()
+Subject: [PATCH 162/270] softirq: Export in_serving_softirq()
 
 ERROR: "in_serving_softirq" [net/sched/cls_cgroup.ko] undefined!
 

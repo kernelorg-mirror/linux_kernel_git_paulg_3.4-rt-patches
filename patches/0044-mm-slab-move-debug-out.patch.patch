@@ -1,7 +1,7 @@
-From 757655689508deb7dfc1d24e53b2c626af9813aa Mon Sep 17 00:00:00 2001
+From 1782547130f138d38b96e8f67772f8481fdd6130 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 20 Jun 2011 10:42:04 +0200
-Subject: [PATCH 044/269] mm-slab-move-debug-out.patch
+Subject: [PATCH 044/270] mm-slab-move-debug-out.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/mm/slab.c b/mm/slab.c
-index 1fd4b4d..80c57f9 100644
+index 63923fb..0ab5784 100644
 --- a/mm/slab.c
 +++ b/mm/slab.c
-@@ -3919,10 +3919,10 @@ void kmem_cache_free(struct kmem_cache *cachep, void *objp)
+@@ -3922,10 +3922,10 @@ void kmem_cache_free(struct kmem_cache *cachep, void *objp)
  {
  	unsigned long flags;
  
@@ -24,7 +24,7 @@ index 1fd4b4d..80c57f9 100644
  	__cache_free(cachep, objp, __builtin_return_address(0));
  	local_irq_restore(flags);
  
-@@ -3948,11 +3948,11 @@ void kfree(const void *objp)
+@@ -3951,11 +3951,11 @@ void kfree(const void *objp)
  
  	if (unlikely(ZERO_OR_NULL_PTR(objp)))
  		return;

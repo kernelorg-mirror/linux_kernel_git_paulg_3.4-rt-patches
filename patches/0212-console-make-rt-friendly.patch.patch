@@ -1,7 +1,7 @@
-From 202bdd266506ecf0e77679685f14318ca500e671 Mon Sep 17 00:00:00 2001
+From 02bef118d24e47eb62a4393b8f214f38df7086bd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 22:43:07 +0200
-Subject: [PATCH 212/269] console-make-rt-friendly.patch
+Subject: [PATCH 212/270] console-make-rt-friendly.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

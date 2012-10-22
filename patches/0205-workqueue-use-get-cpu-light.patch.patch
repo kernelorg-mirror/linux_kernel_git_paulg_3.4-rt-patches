@@ -1,7 +1,7 @@
-From 2a17ebf0dcf5521be822de667d9bfbe53564e2ab Mon Sep 17 00:00:00 2001
+From 4dadadd06239c7cab98957e3a4b5f1aba7e17b88 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:42:26 +0200
-Subject: [PATCH 205/269] workqueue-use-get-cpu-light.patch
+Subject: [PATCH 205/270] workqueue-use-get-cpu-light.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -9,7 +9,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/kernel/workqueue.c b/kernel/workqueue.c
-index ca3ce71..d404669 100644
+index ed0e407..207ad48 100644
 --- a/kernel/workqueue.c
 +++ b/kernel/workqueue.c
 @@ -1058,8 +1058,8 @@ int queue_work(struct workqueue_struct *wq, struct work_struct *work)

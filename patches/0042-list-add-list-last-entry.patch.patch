@@ -1,7 +1,7 @@
-From 4c6d95a10533be2ae2929bcefb0494b26eb0a6b7 Mon Sep 17 00:00:00 2001
+From 55a2b367f0cb3ba958a1c0c96367d5df2468c7e7 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Tue, 21 Jun 2011 11:22:36 +0200
-Subject: [PATCH 042/269] list-add-list-last-entry.patch
+Subject: [PATCH 042/270] list-add-list-last-entry.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

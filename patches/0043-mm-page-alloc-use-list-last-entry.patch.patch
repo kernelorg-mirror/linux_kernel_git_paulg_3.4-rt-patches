@@ -1,7 +1,7 @@
-From dd710672fb2e8b3d7ef8a9c5b1e0fb2912a1de23 Mon Sep 17 00:00:00 2001
+From 92862390211dacaabf81f2644e1ba4b189fa6c47 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Tue, 21 Jun 2011 11:24:35 +0200
-Subject: [PATCH 043/269] mm-page-alloc-use-list-last-entry.patch
+Subject: [PATCH 043/270] mm-page-alloc-use-list-last-entry.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

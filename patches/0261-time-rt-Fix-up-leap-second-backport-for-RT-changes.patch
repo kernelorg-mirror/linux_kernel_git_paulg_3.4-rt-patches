@@ -1,7 +1,7 @@
-From d83b9fffa676cac1701a653e67b804f19243f72e Mon Sep 17 00:00:00 2001
+From 462a2d3a0651091141ebb96100047c94d8dc507f Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 2 Aug 2012 18:56:52 -0400
-Subject: [PATCH 261/269] time/rt: Fix up leap-second backport for RT changes
+Subject: [PATCH 261/270] time/rt: Fix up leap-second backport for RT changes
 
 The leap-second backport broke RT, and a few changes had to be done.
 

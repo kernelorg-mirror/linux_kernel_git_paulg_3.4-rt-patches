@@ -1,7 +1,7 @@
-From db379327d6ed190626c947f7049ed8b845d8babc Mon Sep 17 00:00:00 2001
+From 1e5e42d9bee1579d6971f3a593fb322afc280d93 Mon Sep 17 00:00:00 2001
 From: Arnaldo Carvalho de Melo <acme@redhat.com>
 Date: Fri, 3 Jul 2009 08:30:00 -0500
-Subject: [PATCH 122/269] posix-timers: Shorten posix_cpu_timers/<CPU> kernel
+Subject: [PATCH 122/270] posix-timers: Shorten posix_cpu_timers/<CPU> kernel
  thread names
 
 Shorten the softirq kernel thread names because they always overflow the

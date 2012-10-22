@@ -1,7 +1,7 @@
-From 9409740dd2a77a3aedddec10fe11d398db19ad6d Mon Sep 17 00:00:00 2001
+From c14321934b8652a1e05aa8aa0812301ff0fe4853 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Thu, 13 Oct 2011 17:19:09 +0800
-Subject: [PATCH 163/269] hardirq.h: Define softirq_count() as OUL to kill
+Subject: [PATCH 163/270] hardirq.h: Define softirq_count() as OUL to kill
  build warning
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8

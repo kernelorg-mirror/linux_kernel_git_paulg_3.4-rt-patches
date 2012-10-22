@@ -1,7 +1,7 @@
-From e590afe2c2a85100506fdda6d25ef9f52028bacd Mon Sep 17 00:00:00 2001
+From 73241e0fbf4bc8fd377a8e4eb28f7669d63edb87 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 28 Sep 2012 10:49:42 +0100
-Subject: [PATCH 266/269] rt: rwsem/rwlock: lockdep annotations
+Subject: [PATCH 266/270] rt: rwsem/rwlock: lockdep annotations
 
 rwlocks and rwsems on RT do not allow multiple readers. Annotate the
 lockdep acquire functions accordingly.

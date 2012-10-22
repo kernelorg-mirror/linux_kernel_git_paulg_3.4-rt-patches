@@ -1,7 +1,7 @@
-From 50f2ddabeea3c5ed657403454eea710bed8f6cb0 Mon Sep 17 00:00:00 2001
+From 5b0546888490a608737c94a0f8635406fbe13dbd Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Tue, 19 Jul 2011 13:51:17 +0100
-Subject: [PATCH 220/269] ping-sysrq.patch
+Subject: [PATCH 220/270] ping-sysrq.patch
 
 There are (probably rare) situations when a system crashed and the system
 console becomes unresponsive but the network icmp layer still is alive.

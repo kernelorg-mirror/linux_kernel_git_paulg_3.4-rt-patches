@@ -1,7 +1,7 @@
-From cab2d3eb450f835e4dbae2ada702e2d712eb0c5b Mon Sep 17 00:00:00 2001
+From 4276ee46138a38d9ccef5362bc2c9446bef64da3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 22:08:38 +0200
-Subject: [PATCH 182/269] timer-handle-idle-trylock-in-get-next-timer-irq.patch
+Subject: [PATCH 182/270] timer-handle-idle-trylock-in-get-next-timer-irq.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

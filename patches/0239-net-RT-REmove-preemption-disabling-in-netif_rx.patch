@@ -1,7 +1,7 @@
-From 5bd55bd4e5766853e63f216e845237839c0faf96 Mon Sep 17 00:00:00 2001
+From 914b3871c6c029317714eae041a8d432dc16c655 Mon Sep 17 00:00:00 2001
 From: Priyanka Jain <Priyanka.Jain@freescale.com>
 Date: Thu, 17 May 2012 09:35:11 +0530
-Subject: [PATCH 239/269] net,RT:REmove preemption disabling in netif_rx()
+Subject: [PATCH 239/270] net,RT:REmove preemption disabling in netif_rx()
 
 1)enqueue_to_backlog() (called from netif_rx) should be
   bind to a particluar CPU. This can be achieved by
@@ -35,10 +35,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 7bdcd29..ef81bc8 100644
+index b63fa26..bf68d03 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
-@@ -2935,7 +2935,7 @@ int netif_rx(struct sk_buff *skb)
+@@ -2937,7 +2937,7 @@ int netif_rx(struct sk_buff *skb)
  		struct rps_dev_flow voidflow, *rflow = &voidflow;
  		int cpu;
  
@@ -47,7 +47,7 @@ index 7bdcd29..ef81bc8 100644
  		rcu_read_lock();
  
  		cpu = get_rps_cpu(skb->dev, skb, &rflow);
-@@ -2945,13 +2945,13 @@ int netif_rx(struct sk_buff *skb)
+@@ -2947,13 +2947,13 @@ int netif_rx(struct sk_buff *skb)
  		ret = enqueue_to_backlog(skb, cpu, &rflow->last_qtail);
  
  		rcu_read_unlock();

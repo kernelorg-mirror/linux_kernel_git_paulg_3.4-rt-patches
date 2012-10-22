@@ -1,7 +1,7 @@
-From 5644b62df3e58e466bc4d07f5a3a8babfa7ad7a4 Mon Sep 17 00:00:00 2001
+From bd71cc3c77cbc83577ba3b8e9d4e47489f1dc8f3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 25 Jun 2011 09:21:04 +0200
-Subject: [PATCH 127/269] sched-rt-mutex-wakeup.patch
+Subject: [PATCH 127/270] sched-rt-mutex-wakeup.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -38,7 +38,7 @@ index cec9af1..3dc5b7c 100644
  #ifdef CONFIG_SMP
   extern void kick_process(struct task_struct *tsk);
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index dd3b76f..eea1bcd 100644
+index 29310b3e..ac81375 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -1586,8 +1586,25 @@ try_to_wake_up(struct task_struct *p, unsigned int state, int wake_flags)

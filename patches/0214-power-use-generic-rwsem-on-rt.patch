@@ -1,7 +1,7 @@
-From 90e7c76b61c30e092cc13b2c87bd64bd690804bf Mon Sep 17 00:00:00 2001
+From c78c672a299f1231893496d9d7f111577390e7c0 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 7 Jun 2012 07:47:08 -0400
-Subject: [PATCH 214/269] power-use-generic-rwsem-on-rt
+Subject: [PATCH 214/270] power-use-generic-rwsem-on-rt
 
 ---
  arch/powerpc/Kconfig |    3 ++-

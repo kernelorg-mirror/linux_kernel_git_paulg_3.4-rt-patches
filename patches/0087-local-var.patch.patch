@@ -1,7 +1,7 @@
-From db222d697a40a0b24503e7a63fece884edec0c2b Mon Sep 17 00:00:00 2001
+From b6dedda1c275ecbe3a1fde9a423a395af7b68664 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 24 Jun 2011 18:40:37 +0200
-Subject: [PATCH 087/269] local-var.patch
+Subject: [PATCH 087/270] local-var.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

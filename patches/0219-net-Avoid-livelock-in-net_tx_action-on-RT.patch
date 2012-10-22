@@ -1,7 +1,7 @@
-From 6492fa399e42bf08f196a32342ff0bc4b5b033bc Mon Sep 17 00:00:00 2001
+From 5d8dfd3e5028eb88feb43847bc7a94b7372e6657 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Thu, 6 Oct 2011 10:48:39 -0400
-Subject: [PATCH 219/269] net: Avoid livelock in net_tx_action() on RT
+Subject: [PATCH 219/270] net: Avoid livelock in net_tx_action() on RT
 
 qdisc_lock is taken w/o disabling interrupts or bottom halfs. So code
 holding a qdisc_lock() can be interrupted and softirqs can run on the
@@ -43,10 +43,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 31 insertions(+), 1 deletion(-)
 
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 497dc28..c28fea6 100644
+index dffe503..dc30a21 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
-@@ -2968,6 +2968,36 @@ int netif_rx_ni(struct sk_buff *skb)
+@@ -2970,6 +2970,36 @@ int netif_rx_ni(struct sk_buff *skb)
  }
  EXPORT_SYMBOL(netif_rx_ni);
  
@@ -83,7 +83,7 @@ index 497dc28..c28fea6 100644
  static void net_tx_action(struct softirq_action *h)
  {
  	struct softnet_data *sd = &__get_cpu_var(softnet_data);
-@@ -3006,7 +3036,7 @@ static void net_tx_action(struct softirq_action *h)
+@@ -3008,7 +3038,7 @@ static void net_tx_action(struct softirq_action *h)
  			head = head->next_sched;
  
  			root_lock = qdisc_lock(q);

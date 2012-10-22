@@ -1,7 +1,7 @@
-From 487a5de217322fe3a9d6968db551ef8d87bf622a Mon Sep 17 00:00:00 2001
+From 2d808d47ebdee6b66a5ba19bae3f4177c5e1ecaa Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Wed, 14 Dec 2011 12:51:28 +0100
-Subject: [PATCH 190/269] rt/rcutree: Move misplaced prototype
+Subject: [PATCH 190/270] rt/rcutree: Move misplaced prototype
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
@@ -21,7 +21,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 2 insertions(+), 1 deletion(-)
 
 diff --git a/kernel/rcutree.c b/kernel/rcutree.c
-index a9ca0e0..0c3f4a9 100644
+index c1988ed..75ba2fb 100644
 --- a/kernel/rcutree.c
 +++ b/kernel/rcutree.c
 @@ -173,6 +173,8 @@ void rcu_sched_qs(int cpu)

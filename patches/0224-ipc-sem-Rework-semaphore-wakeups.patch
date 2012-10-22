@@ -1,7 +1,7 @@
-From acd60314248f91a5fe5a2d66490f7c2213e6cf43 Mon Sep 17 00:00:00 2001
+From d4fd87e485b6b563981f30ec68e9b35ad9e16dfc Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Tue, 13 Sep 2011 15:09:40 +0200
-Subject: [PATCH 224/269] ipc/sem: Rework semaphore wakeups
+Subject: [PATCH 224/270] ipc/sem: Rework semaphore wakeups
 
 Current sysv sems have a weird ass wakeup scheme that involves keeping
 preemption disabled over a potential O(n^2) loop and busy waiting on

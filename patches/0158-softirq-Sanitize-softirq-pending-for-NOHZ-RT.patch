@@ -1,7 +1,7 @@
-From ea352dcea893c3ea21b7890f15c4d4909c453c37 Mon Sep 17 00:00:00 2001
+From 235ed21ef2594b51630ce0d0e6125087cadc13a6 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 13:16:38 -0500
-Subject: [PATCH 158/269] softirq: Sanitize softirq pending for NOHZ/RT
+Subject: [PATCH 158/270] softirq: Sanitize softirq pending for NOHZ/RT
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

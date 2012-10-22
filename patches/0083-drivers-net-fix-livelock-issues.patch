@@ -1,7 +1,7 @@
-From 107c57863f45fcd94f5e91f244832001bbeb136a Mon Sep 17 00:00:00 2001
+From 26a233b6a2c6e3c05b41af4cbd08df83dbadf8a2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 20 Jun 2009 11:36:54 +0200
-Subject: [PATCH 083/269] drivers/net: fix livelock issues
+Subject: [PATCH 083/270] drivers/net: fix livelock issues
 
 Preempt-RT runs into a live lock issue with the NETDEV_TX_LOCKED micro
 optimization. The reason is that the softirq thread is rescheduling
@@ -123,12 +123,12 @@ index ad973ff..1afa33c 100644
  	/* build tx descriptor */
  	BDX_ASSERT(f->m.wptr >= f->m.memsz);	/* started with valid wptr */
 diff --git a/drivers/net/rionet.c b/drivers/net/rionet.c
-index 91d2588..d4c418e 100644
+index 1470d3e..8873a3b 100644
 --- a/drivers/net/rionet.c
 +++ b/drivers/net/rionet.c
-@@ -176,11 +176,7 @@ static int rionet_start_xmit(struct sk_buff *skb, struct net_device *ndev)
- 	u16 destid;
+@@ -178,11 +178,7 @@ static int rionet_start_xmit(struct sk_buff *skb, struct net_device *ndev)
  	unsigned long flags;
+ 	int add_num = 1;
  
 -	local_irq_save(flags);
 -	if (!spin_trylock(&rnet->tx_lock)) {
@@ -137,8 +137,8 @@ index 91d2588..d4c418e 100644
 -	}
 +	spin_lock_irqsave(&rnet->tx_lock, flags);
  
- 	if ((rnet->tx_cnt + 1) > RIONET_TX_RING_SIZE) {
- 		netif_stop_queue(ndev);
+ 	if (is_multicast_ether_addr(eth->h_dest))
+ 		add_num = nact;
 -- 
 1.7.10.4
 

@@ -1,7 +1,7 @@
-From 18d1e072abe09b203038d18af2fc3883f21901ea Mon Sep 17 00:00:00 2001
+From 0438bb1f3a805779c3ab98c17711c44c269ef8d8 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 5 Oct 2011 11:59:38 -0700
-Subject: [PATCH 185/269] rcu: Merge RCU-bh into RCU-preempt
+Subject: [PATCH 185/270] rcu: Merge RCU-bh into RCU-preempt
 
 The Linux kernel has long RCU-bh read-side critical sections that
 intolerably increase scheduling latency under mainline's RCU-bh rules,
@@ -180,7 +180,7 @@ index a86f174..63fc4b3 100644
  #endif /* #ifdef CONFIG_DEBUG_LOCK_ALLOC */
  
 diff --git a/kernel/rcutree.c b/kernel/rcutree.c
-index d0c5baf..69e959e 100644
+index 4eec66e..402ac46 100644
 --- a/kernel/rcutree.c
 +++ b/kernel/rcutree.c
 @@ -172,6 +172,7 @@ void rcu_sched_qs(int cpu)
@@ -215,7 +215,7 @@ index d0c5baf..69e959e 100644
  
  /*
   * Record the number of times rcutorture tests have been initiated and
-@@ -1884,6 +1888,7 @@ void call_rcu_sched(struct rcu_head *head, void (*func)(struct rcu_head *rcu))
+@@ -1886,6 +1890,7 @@ void call_rcu_sched(struct rcu_head *head, void (*func)(struct rcu_head *rcu))
  }
  EXPORT_SYMBOL_GPL(call_rcu_sched);
  
@@ -223,7 +223,7 @@ index d0c5baf..69e959e 100644
  /*
   * Queue an RCU callback for invocation after a quicker grace period.
   */
-@@ -1892,6 +1897,7 @@ void call_rcu_bh(struct rcu_head *head, void (*func)(struct rcu_head *rcu))
+@@ -1894,6 +1899,7 @@ void call_rcu_bh(struct rcu_head *head, void (*func)(struct rcu_head *rcu))
  	__call_rcu(head, func, &rcu_bh_state, 0);
  }
  EXPORT_SYMBOL_GPL(call_rcu_bh);
@@ -231,7 +231,7 @@ index d0c5baf..69e959e 100644
  
  /**
   * synchronize_sched - wait until an rcu-sched grace period has elapsed.
-@@ -1928,6 +1934,7 @@ void synchronize_sched(void)
+@@ -1930,6 +1936,7 @@ void synchronize_sched(void)
  }
  EXPORT_SYMBOL_GPL(synchronize_sched);
  
@@ -239,7 +239,7 @@ index d0c5baf..69e959e 100644
  /**
   * synchronize_rcu_bh - wait until an rcu_bh grace period has elapsed.
   *
-@@ -1948,6 +1955,7 @@ void synchronize_rcu_bh(void)
+@@ -1950,6 +1957,7 @@ void synchronize_rcu_bh(void)
  	wait_rcu_gp(call_rcu_bh);
  }
  EXPORT_SYMBOL_GPL(synchronize_rcu_bh);
@@ -247,7 +247,7 @@ index d0c5baf..69e959e 100644
  
  static atomic_t sync_sched_expedited_started = ATOMIC_INIT(0);
  static atomic_t sync_sched_expedited_done = ATOMIC_INIT(0);
-@@ -2223,6 +2231,7 @@ static void _rcu_barrier(struct rcu_state *rsp,
+@@ -2225,6 +2233,7 @@ static void _rcu_barrier(struct rcu_state *rsp,
  	mutex_unlock(&rcu_barrier_mutex);
  }
  
@@ -255,7 +255,7 @@ index d0c5baf..69e959e 100644
  /**
   * rcu_barrier_bh - Wait until all in-flight call_rcu_bh() callbacks complete.
   */
-@@ -2231,6 +2240,7 @@ void rcu_barrier_bh(void)
+@@ -2233,6 +2242,7 @@ void rcu_barrier_bh(void)
  	_rcu_barrier(&rcu_bh_state, call_rcu_bh);
  }
  EXPORT_SYMBOL_GPL(rcu_barrier_bh);

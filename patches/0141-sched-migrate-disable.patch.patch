@@ -1,7 +1,7 @@
-From e7c3d7a8031f54ef9eac9a5b7c572c7012ab9c26 Mon Sep 17 00:00:00 2001
+From 414304de4cfe67a47478d0a0ee5f37ef2514a3a1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 16 Jun 2011 13:26:08 +0200
-Subject: [PATCH 141/269] sched-migrate-disable.patch
+Subject: [PATCH 141/270] sched-migrate-disable.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---
@@ -82,7 +82,7 @@ index 04e7ed9..980c525 100644
   * Generic and arch helpers
   */
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 7c31384..62a71f0 100644
+index fc38afc..e75dae8 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -5113,11 +5113,12 @@ void __cpuinit init_idle(struct task_struct *idle, int cpu)

@@ -1,7 +1,7 @@
-From 36ca024fb3c6adf5406625b5a435531f3e277a9f Mon Sep 17 00:00:00 2001
+From d4aa0b2b3557119554309dcc3dd31f9eae4f57fe Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 16 Mar 2011 14:45:31 +0100
-Subject: [PATCH 016/269] arm: Mark pmu interupt IRQF_NO_THREAD
+Subject: [PATCH 016/270] arm: Mark pmu interupt IRQF_NO_THREAD
 
 PMU interrupt must not be threaded. Remove IRQF_DISABLED while at it
 as we run all handlers with interrupts disabled anyway.

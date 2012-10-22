@@ -1,7 +1,7 @@
-From c931cb33dd1a8d2773a00fcc5e03a70efa9b6967 Mon Sep 17 00:00:00 2001
+From e207e326768d99ec27d1ee57338b4b6bc5e98584 Mon Sep 17 00:00:00 2001
 From: KOBAYASHI Yoshitake <yoshitake.kobayashi@toshiba.co.jp>
 Date: Sat, 23 Jul 2011 11:57:36 +0900
-Subject: [PATCH 104/269] ipc/mqueue: Add a critical section to avoid a
+Subject: [PATCH 104/270] ipc/mqueue: Add a critical section to avoid a
  deadlock
 
 (Repost for v3.0-rt1 and changed the distination addreses)

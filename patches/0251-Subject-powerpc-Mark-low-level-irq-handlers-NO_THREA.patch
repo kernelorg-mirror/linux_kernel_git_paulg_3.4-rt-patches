@@ -1,7 +1,7 @@
-From 7bd4f6125114ebb078e97462486571791a0c9d6e Mon Sep 17 00:00:00 2001
+From db1a68d92e52c0c9b1e05ae5b8967370812a9891 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jun 2012 19:53:17 +0200
-Subject: [PATCH 251/269] Subject: powerpc: Mark low level irq handlers
+Subject: [PATCH 251/270] Subject: powerpc: Mark low level irq handlers
  NO_THREAD
 
 These low level handlers cannot be threaded. Mark them NO_THREAD

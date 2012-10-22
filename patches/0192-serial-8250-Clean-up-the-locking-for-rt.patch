@@ -1,7 +1,7 @@
-From f089ad4166c0243fc3444c176d997a2a727d10ea Mon Sep 17 00:00:00 2001
+From da241b98597c24b3f26d70b5c93837b9c31c1891 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:01 -0500
-Subject: [PATCH 192/269] serial: 8250: Clean up the locking for -rt
+Subject: [PATCH 192/270] serial: 8250: Clean up the locking for -rt
 
 Signed-off-by: Ingo Molnar <mingo@elte.hu>
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>

@@ -1,7 +1,7 @@
-From fddeeca601a4c4151874362b61d1742b69750071 Mon Sep 17 00:00:00 2001
+From 684605d4134211e17c30f50d71d060f6d60309bb Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:30 -0500
-Subject: [PATCH 025/269] drivers: random: Reduce preempt disabled region
+Subject: [PATCH 025/270] drivers: random: Reduce preempt disabled region
 
 No need to keep preemption disabled across the whole function.
 

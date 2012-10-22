@@ -1,7 +1,7 @@
-From 43f9ee6ae747fb857e8d312bba5c5d7091f847ed Mon Sep 17 00:00:00 2001
+From 88cd57fc6353559dba6a0304c2ef6d149e7c534a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 15:57:18 +0200
-Subject: [PATCH 161/269] softirq-local-lock.patch
+Subject: [PATCH 161/270] softirq-local-lock.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

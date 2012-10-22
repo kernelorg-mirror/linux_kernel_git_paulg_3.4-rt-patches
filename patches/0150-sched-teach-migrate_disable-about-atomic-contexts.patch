@@ -1,7 +1,7 @@
-From ff2d0b707cccb56673f1cab2abf09a25936bf6cf Mon Sep 17 00:00:00 2001
+From b40681489fef5d7c2fe84acd08435864f716cb4b Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 2 Sep 2011 14:29:27 +0200
-Subject: [PATCH 150/269] sched: teach migrate_disable about atomic contexts
+Subject: [PATCH 150/270] sched: teach migrate_disable about atomic contexts
 
  <NMI>  [<ffffffff812dafd8>] spin_bug+0x94/0xa8
  [<ffffffff812db07f>] do_raw_spin_lock+0x43/0xea
@@ -49,7 +49,7 @@ index e4dae23..5278106 100644
  	cpumask_t cpus_allowed;
  
 diff --git a/kernel/sched/core.c b/kernel/sched/core.c
-index 3b60cf9..09e04f4 100644
+index 02b022b..8e84e38 100644
 --- a/kernel/sched/core.c
 +++ b/kernel/sched/core.c
 @@ -5196,6 +5196,17 @@ void migrate_disable(void)
