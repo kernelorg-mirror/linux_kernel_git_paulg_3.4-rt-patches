@@ -1,4 +1,4 @@
-From b18f1edaf459b12e1b39fc59522ebf2ebfbc252e Mon Sep 17 00:00:00 2001
+From cf65b36a33eeb58b323c34e48dca7fcff143b70d Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Fri, 3 Jul 2009 08:44:12 -0500
 Subject: [PATCH 200/270] fs: ntfs: disable interrupt only on !RT

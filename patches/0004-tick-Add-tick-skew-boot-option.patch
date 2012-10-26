@@ -1,4 +1,4 @@
-From b0c77979d4eb65221da1550909530b61b062c4e7 Mon Sep 17 00:00:00 2001
+From 8a9a6fcaa04cc61866e4f011b9cf42e465a50ad5 Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <mgalbraith@suse.de>
 Date: Tue, 8 May 2012 12:20:58 +0200
 Subject: [PATCH 004/270] tick: Add tick skew boot option

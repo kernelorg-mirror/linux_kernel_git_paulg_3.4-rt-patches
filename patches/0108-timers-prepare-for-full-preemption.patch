@@ -1,4 +1,4 @@
-From d8c6d6fb9fcc58523935b2b1ae0af9fc17a6743a Mon Sep 17 00:00:00 2001
+From c0538e43ecaf580ab05f574f84ab9f7180d2db38 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:34 -0500
 Subject: [PATCH 108/270] timers: prepare for full preemption
@@ -28,10 +28,10 @@ index 6abd913..b703477 100644
  #else
  # define del_timer_sync(t)		del_timer(t)
 diff --git a/kernel/timer.c b/kernel/timer.c
-index a297ffc..d7ad9d0 100644
+index 6dfdb72..6857f20 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -75,6 +75,7 @@ struct tvec_root {
+@@ -76,6 +76,7 @@ struct tvec_root {
  struct tvec_base {
  	spinlock_t lock;
  	struct timer_list *running_timer;
@@ -39,7 +39,7 @@ index a297ffc..d7ad9d0 100644
  	unsigned long timer_jiffies;
  	unsigned long next_timer;
  	struct tvec_root tv1;
-@@ -725,12 +726,15 @@ __mod_timer(struct timer_list *timer, unsigned long expires,
+@@ -727,12 +728,15 @@ __mod_timer(struct timer_list *timer, unsigned long expires,
  
  	debug_activate(timer, expires);
  
@@ -55,7 +55,7 @@ index a297ffc..d7ad9d0 100644
  	new_base = per_cpu(tvec_bases, cpu);
  
  	if (base != new_base) {
-@@ -931,6 +935,29 @@ void add_timer_on(struct timer_list *timer, int cpu)
+@@ -933,6 +937,29 @@ void add_timer_on(struct timer_list *timer, int cpu)
  }
  EXPORT_SYMBOL_GPL(add_timer_on);
  
@@ -85,7 +85,7 @@ index a297ffc..d7ad9d0 100644
  /**
   * del_timer - deactive a timer.
   * @timer: the timer to be deactivated
-@@ -1003,7 +1030,7 @@ out:
+@@ -1005,7 +1032,7 @@ out:
  }
  EXPORT_SYMBOL(try_to_del_timer_sync);
  
@@ -94,7 +94,7 @@ index a297ffc..d7ad9d0 100644
  /**
   * del_timer_sync - deactivate a timer and wait for the handler to finish.
   * @timer: the timer to be deactivated
-@@ -1063,7 +1090,7 @@ int del_timer_sync(struct timer_list *timer)
+@@ -1065,7 +1092,7 @@ int del_timer_sync(struct timer_list *timer)
  		int ret = try_to_del_timer_sync(timer);
  		if (ret >= 0)
  			return ret;
@@ -103,7 +103,7 @@ index a297ffc..d7ad9d0 100644
  	}
  }
  EXPORT_SYMBOL(del_timer_sync);
-@@ -1174,10 +1201,11 @@ static inline void __run_timers(struct tvec_base *base)
+@@ -1176,10 +1203,11 @@ static inline void __run_timers(struct tvec_base *base)
  
  			spin_unlock_irq(&base->lock);
  			call_timer_fn(timer, fn, data);
@@ -116,7 +116,7 @@ index a297ffc..d7ad9d0 100644
  	spin_unlock_irq(&base->lock);
  }
  
-@@ -1684,6 +1712,7 @@ static int __cpuinit init_timers_cpu(int cpu)
+@@ -1686,6 +1714,7 @@ static int __cpuinit init_timers_cpu(int cpu)
  	}
  
  	spin_lock_init(&base->lock);

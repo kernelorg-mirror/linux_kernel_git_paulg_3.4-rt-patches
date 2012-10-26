@@ -1,4 +1,4 @@
-From 8cb5276bc8ea41190108b79ccf59fc3cf95cb969 Mon Sep 17 00:00:00 2001
+From 07df23f375f32e312dc1724b93b9d243d61aa78a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 17:09:28 +0200
 Subject: [PATCH 216/270] arm-disable-highmem-on-rt.patch
@@ -9,10 +9,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/arch/arm/Kconfig b/arch/arm/Kconfig
-index 2320061..48549bc 100644
+index 83b19d8..8d72c6d 100644
 --- a/arch/arm/Kconfig
 +++ b/arch/arm/Kconfig
-@@ -1725,7 +1725,7 @@ config HAVE_ARCH_PFN_VALID
+@@ -1735,7 +1735,7 @@ config HAVE_ARCH_PFN_VALID
  
  config HIGHMEM
  	bool "High Memory Support"

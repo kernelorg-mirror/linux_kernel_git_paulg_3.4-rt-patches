@@ -1,4 +1,4 @@
-From 3fa61dd5177ecf9b86b5b0c0bef738b119be828d Mon Sep 17 00:00:00 2001
+From a4e7fb4043068c0bc3dc5563b4bf5182e244cc4b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 19:34:01 +0200
 Subject: [PATCH 175/270] spinlock-types-separate-raw.patch

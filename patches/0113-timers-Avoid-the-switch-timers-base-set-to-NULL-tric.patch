@@ -1,4 +1,4 @@
-From 1b7da35893d626e47ed303c9f4519c18b6fea4a2 Mon Sep 17 00:00:00 2001
+From a9ef2eb097851d45c5290c8f1f5868f16896af11 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 21 Jul 2011 15:23:39 +0200
 Subject: [PATCH 113/270] timers: Avoid the switch timers base set to NULL
@@ -13,10 +13,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 32 insertions(+), 8 deletions(-)
 
 diff --git a/kernel/timer.c b/kernel/timer.c
-index 8e410fc..cc2588b 100644
+index 4dbfeb6..2342d25 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -700,6 +700,36 @@ static struct tvec_base *lock_timer_base(struct timer_list *timer,
+@@ -702,6 +702,36 @@ static struct tvec_base *lock_timer_base(struct timer_list *timer,
  	}
  }
  
@@ -53,7 +53,7 @@ index 8e410fc..cc2588b 100644
  static inline int
  __mod_timer(struct timer_list *timer, unsigned long expires,
  						bool pending_only, int pinned)
-@@ -745,14 +775,8 @@ __mod_timer(struct timer_list *timer, unsigned long expires,
+@@ -747,14 +777,8 @@ __mod_timer(struct timer_list *timer, unsigned long expires,
  		 * handler yet has not finished. This also guarantees that
  		 * the timer is serialized wrt itself.
  		 */

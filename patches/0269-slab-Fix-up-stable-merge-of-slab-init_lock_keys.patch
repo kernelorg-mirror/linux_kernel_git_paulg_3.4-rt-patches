@@ -1,4 +1,4 @@
-From 68e945c82914ca7381f5b890f07268eec010b592 Mon Sep 17 00:00:00 2001
+From 3639aeb774dae55fbfaf30898eaf166e5df18cca Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Tue, 16 Oct 2012 17:00:19 -0400
 Subject: [PATCH 269/270] slab: Fix up stable merge of slab init_lock_keys()

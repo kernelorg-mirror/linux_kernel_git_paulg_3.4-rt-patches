@@ -1,19 +1,19 @@
-From e57a68af7b2fe84ff4b0b0b276a1a7572e145dc4 Mon Sep 17 00:00:00 2001
+From 9dd294171116de1a33df43c9ebea72f113f52123 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Tue, 16 Oct 2012 10:43:07 -0400
-Subject: [PATCH 270/270] Linux 3.4.14-rt23 REBASE
+Subject: [PATCH 270/270] Linux 3.4.15-rt24 REBASE
 
 ---
  localversion-rt |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/localversion-rt b/localversion-rt
-index 700c857..9a218ca 100644
+index 700c857..b2111a2 100644
 --- a/localversion-rt
 +++ b/localversion-rt
 @@ -1 +1 @@
 --rt8
-+-rt23
++-rt24
 -- 
 1.7.10.4
 

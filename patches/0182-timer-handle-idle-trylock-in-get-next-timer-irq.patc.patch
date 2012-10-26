@@ -1,4 +1,4 @@
-From 4276ee46138a38d9ccef5362bc2c9446bef64da3 Mon Sep 17 00:00:00 2001
+From a199143f29100992fd1476b1d1b3f96df3e5c52b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 22:08:38 +0200
 Subject: [PATCH 182/270] timer-handle-idle-trylock-in-get-next-timer-irq.patch
@@ -55,10 +55,10 @@ index f9baaae..921c90b 100644
  }
  EXPORT_SYMBOL(rt_spin_trylock);
 diff --git a/kernel/timer.c b/kernel/timer.c
-index cc2588b..f6f2958 100644
+index 2342d25..e15edbe 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -1373,13 +1373,14 @@ unsigned long get_next_timer_interrupt(unsigned long now)
+@@ -1375,13 +1375,14 @@ unsigned long get_next_timer_interrupt(unsigned long now)
  	/*
  	 * On PREEMPT_RT we cannot sleep here. If the trylock does not
  	 * succeed then we return the worst-case 'expires in 1 tick'

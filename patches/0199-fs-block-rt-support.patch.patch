@@ -1,4 +1,4 @@
-From d6caad774d3a724fb3cbe06c40e3a019aaae528e Mon Sep 17 00:00:00 2001
+From ddaac0ed8a794a56bd998e2531ad4904c1f2f622 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 14 Jun 2011 17:05:09 +0200
 Subject: [PATCH 199/270] fs-block-rt-support.patch
@@ -10,7 +10,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 3 insertions(+), 3 deletions(-)
 
 diff --git a/block/blk-core.c b/block/blk-core.c
-index 0d947d0..f068328 100644
+index 70e420b..18d72ab 100644
 --- a/block/blk-core.c
 +++ b/block/blk-core.c
 @@ -237,7 +237,7 @@ EXPORT_SYMBOL(blk_delay_queue);

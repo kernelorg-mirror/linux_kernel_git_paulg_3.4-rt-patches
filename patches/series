@@ -267,4 +267,4 @@
 0267-sched-Better-debug-output-for-might-sleep.patch
 0268-stomp_machine-Use-mutex_trylock-when-called-from-ina.patch
 0269-slab-Fix-up-stable-merge-of-slab-init_lock_keys.patch
-0270-Linux-3.4.14-rt23-REBASE.patch
+0270-Linux-3.4.15-rt24-REBASE.patch

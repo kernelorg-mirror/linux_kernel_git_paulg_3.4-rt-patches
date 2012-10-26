@@ -1,4 +1,4 @@
-From 21deb4a3b212fa623b2afce7a6d06707052453d6 Mon Sep 17 00:00:00 2001
+From c7ee623c366d709b2136883b092c9268e7a7e699 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:32 -0500
 Subject: [PATCH 110/270] timers: fix timer hotplug on -rt
@@ -13,10 +13,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 9 insertions(+), 3 deletions(-)
 
 diff --git a/kernel/timer.c b/kernel/timer.c
-index 05cee31..7ba0602 100644
+index bc165f46..6c15fc6 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -1764,6 +1764,7 @@ static void __cpuinit migrate_timers(int cpu)
+@@ -1766,6 +1766,7 @@ static void __cpuinit migrate_timers(int cpu)
  {
  	struct tvec_base *old_base;
  	struct tvec_base *new_base;
@@ -24,7 +24,7 @@ index 05cee31..7ba0602 100644
  	int i;
  
  	BUG_ON(cpu_online(cpu));
-@@ -1773,8 +1774,11 @@ static void __cpuinit migrate_timers(int cpu)
+@@ -1775,8 +1776,11 @@ static void __cpuinit migrate_timers(int cpu)
  	 * The caller is globally serialized and nobody else
  	 * takes two locks at once, deadlock is not possible.
  	 */
@@ -38,7 +38,7 @@ index 05cee31..7ba0602 100644
  
  	BUG_ON(old_base->running_timer);
  
-@@ -1788,7 +1792,9 @@ static void __cpuinit migrate_timers(int cpu)
+@@ -1790,7 +1794,9 @@ static void __cpuinit migrate_timers(int cpu)
  	}
  
  	spin_unlock(&old_base->lock);

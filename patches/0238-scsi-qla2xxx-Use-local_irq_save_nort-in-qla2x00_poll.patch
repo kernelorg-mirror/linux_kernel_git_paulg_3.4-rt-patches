@@ -1,4 +1,4 @@
-From c89aba2f556365fec11b19311ee25d4d7b519d30 Mon Sep 17 00:00:00 2001
+From 8028e6426024846ea098eb67ce6fe9c9aaef6469 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Fri, 27 Apr 2012 12:48:46 +0200
 Subject: [PATCH 238/270] scsi: qla2xxx: Use local_irq_save_nort() in

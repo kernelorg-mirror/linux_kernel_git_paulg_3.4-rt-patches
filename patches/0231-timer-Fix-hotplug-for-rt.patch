@@ -1,4 +1,4 @@
-From e6f87b6ef89edd2ed9276b458aefb4bfd4b7ea21 Mon Sep 17 00:00:00 2001
+From dc3ab0398b4edc8dd117f98046c8269986abc6fc Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:28 -0500
 Subject: [PATCH 231/270] timer: Fix hotplug for -rt
@@ -30,10 +30,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 5 insertions(+), 11 deletions(-)
 
 diff --git a/kernel/timer.c b/kernel/timer.c
-index 935f46d..5413ff6 100644
+index e5b51e0..62fc642 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -1793,21 +1793,17 @@ static void __cpuinit migrate_timers(int cpu)
+@@ -1795,21 +1795,17 @@ static void __cpuinit migrate_timers(int cpu)
  {
  	struct tvec_base *old_base;
  	struct tvec_base *new_base;
@@ -58,7 +58,7 @@ index 935f46d..5413ff6 100644
  
  	BUG_ON(old_base->running_timer);
  
-@@ -1821,10 +1817,8 @@ static void __cpuinit migrate_timers(int cpu)
+@@ -1823,10 +1819,8 @@ static void __cpuinit migrate_timers(int cpu)
  	}
  
  	spin_unlock(&old_base->lock);

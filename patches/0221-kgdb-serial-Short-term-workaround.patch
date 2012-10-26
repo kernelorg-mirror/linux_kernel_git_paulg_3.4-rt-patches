@@ -1,4 +1,4 @@
-From 83ae0efec033b9c2fe17501fe6efc47f8134298b Mon Sep 17 00:00:00 2001
+From 2d6fb0d08710ac191a7bf82da30ac3b9331a5000 Mon Sep 17 00:00:00 2001
 From: Jason Wessel <jason.wessel@windriver.com>
 Date: Thu, 28 Jul 2011 12:42:23 -0500
 Subject: [PATCH 221/270] kgdb/serial: Short term workaround
@@ -64,18 +64,18 @@ index 0647258..0d1ebfc 100644
  enum {
  	KDB_NOT_INITIALIZED,
 diff --git a/kernel/debug/kdb/kdb_io.c b/kernel/debug/kdb/kdb_io.c
-index bb9520f..eb68a9d 100644
+index 572e604..67b22fd 100644
 --- a/kernel/debug/kdb/kdb_io.c
 +++ b/kernel/debug/kdb/kdb_io.c
-@@ -553,7 +553,6 @@ int vkdb_printf(const char *fmt, va_list ap)
- 	int diag;
+@@ -554,7 +554,6 @@ int vkdb_printf(const char *fmt, va_list ap)
  	int linecount;
+ 	int colcount;
  	int logging, saved_loglevel = 0;
 -	int saved_trap_printk;
  	int got_printf_lock = 0;
  	int retlen = 0;
  	int fnd, len;
-@@ -564,8 +563,6 @@ int vkdb_printf(const char *fmt, va_list ap)
+@@ -565,8 +564,6 @@ int vkdb_printf(const char *fmt, va_list ap)
  	unsigned long uninitialized_var(flags);
  
  	preempt_disable();
@@ -84,7 +84,7 @@ index bb9520f..eb68a9d 100644
  
  	/* Serialize kdb_printf if multiple cpus try to write at once.
  	 * But if any cpu goes recursive in kdb, just print the output,
-@@ -821,7 +818,6 @@ kdb_print_out:
+@@ -844,7 +841,6 @@ kdb_print_out:
  	} else {
  		__release(kdb_printf_lock);
  	}
@@ -92,7 +92,7 @@ index bb9520f..eb68a9d 100644
  	preempt_enable();
  	return retlen;
  }
-@@ -831,9 +827,11 @@ int kdb_printf(const char *fmt, ...)
+@@ -854,9 +850,11 @@ int kdb_printf(const char *fmt, ...)
  	va_list ap;
  	int r;
  

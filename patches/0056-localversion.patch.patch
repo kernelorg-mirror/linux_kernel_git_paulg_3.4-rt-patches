@@ -1,4 +1,4 @@
-From e0b304cd77f062b5f1c6c665f0730bf10f53cf9b Mon Sep 17 00:00:00 2001
+From ea0f1ccf0f5dab00f7a69437c0760b0fe2989694 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 8 Jul 2011 20:25:16 +0200
 Subject: [PATCH 056/270] localversion.patch

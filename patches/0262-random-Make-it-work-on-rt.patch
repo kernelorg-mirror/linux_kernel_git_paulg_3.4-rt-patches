@@ -1,4 +1,4 @@
-From b7ad53c5d274d6d54a3ab77b27936eb2e255155a Mon Sep 17 00:00:00 2001
+From 6a0affa52fc9293987aaa4a61dcb678ce73b3a06 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Aug 2012 20:38:50 +0200
 Subject: [PATCH 262/270] random: Make it work on rt

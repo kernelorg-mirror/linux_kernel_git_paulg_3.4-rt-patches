@@ -1,4 +1,4 @@
-From ad134eeb75dc2cbee246e9e7a870f78e634e6ee2 Mon Sep 17 00:00:00 2001
+From aa8f5eb3f449ca893d011c0bb7923f820ad8ba92 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:20 -0500
 Subject: [PATCH 109/270] timers: preempt-rt support
@@ -10,10 +10,10 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 17 insertions(+), 1 deletion(-)
 
 diff --git a/kernel/timer.c b/kernel/timer.c
-index d7ad9d0..05cee31 100644
+index 6857f20..bc165f46 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -1344,6 +1344,22 @@ unsigned long get_next_timer_interrupt(unsigned long now)
+@@ -1346,6 +1346,22 @@ unsigned long get_next_timer_interrupt(unsigned long now)
  	 */
  	if (cpu_is_offline(smp_processor_id()))
  		return now + NEXT_TIMER_MAX_DELTA;
@@ -36,7 +36,7 @@ index d7ad9d0..05cee31 100644
  	spin_lock(&base->lock);
  	if (time_before_eq(base->next_timer, base->timer_jiffies))
  		base->next_timer = __next_timer_interrupt(base);
-@@ -1352,7 +1368,7 @@ unsigned long get_next_timer_interrupt(unsigned long now)
+@@ -1354,7 +1370,7 @@ unsigned long get_next_timer_interrupt(unsigned long now)
  
  	if (time_before_eq(expires, now))
  		return now;

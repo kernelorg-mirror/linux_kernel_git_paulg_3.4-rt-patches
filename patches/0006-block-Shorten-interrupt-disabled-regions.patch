@@ -1,4 +1,4 @@
-From d97d9d4b6c570bcb24cc6a683a5b7d3f49069703 Mon Sep 17 00:00:00 2001
+From 2e6473bcbb95bdc1d249a95645c316fa22c1e3a2 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 22 Jun 2011 19:47:02 +0200
 Subject: [PATCH 006/270] block: Shorten interrupt disabled regions
@@ -48,7 +48,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 8 insertions(+), 12 deletions(-)
 
 diff --git a/block/blk-core.c b/block/blk-core.c
-index 1f61b74..0d947d0 100644
+index 85fd410..70e420b 100644
 --- a/block/blk-core.c
 +++ b/block/blk-core.c
 @@ -302,7 +302,11 @@ void __blk_run_queue(struct request_queue *q)

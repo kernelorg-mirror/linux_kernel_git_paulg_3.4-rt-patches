@@ -1,4 +1,4 @@
-From f62e03cb9d5981efaa2a4cc5351dd487a0753b67 Mon Sep 17 00:00:00 2001
+From dccd940b37b3f0693c1e0b3cb8c85a16f12dcb2a Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:30 -0500
 Subject: [PATCH 024/270] generic: Use raw local irq variant for generic

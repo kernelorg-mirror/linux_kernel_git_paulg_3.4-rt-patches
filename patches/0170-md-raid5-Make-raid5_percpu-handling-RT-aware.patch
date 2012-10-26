@@ -1,4 +1,4 @@
-From b89f469db10e1805ba4f3c12e72f12ffbe6bd16e Mon Sep 17 00:00:00 2001
+From 8afd108cf083ced985c540baa8e8c0e5ac790c2c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 6 Apr 2010 16:51:31 +0200
 Subject: [PATCH 170/270] md: raid5: Make raid5_percpu handling RT aware

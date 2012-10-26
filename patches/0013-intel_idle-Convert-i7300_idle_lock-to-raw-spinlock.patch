@@ -1,4 +1,4 @@
-From b457428a6bcea6306cfb95ed2a0502a4129dc87e Mon Sep 17 00:00:00 2001
+From f191eb8d7621277448bde870f875519fbc28059b Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <efault@gmx.de>
 Date: Wed, 7 Dec 2011 12:48:42 +0100
 Subject: [PATCH 013/270] intel_idle: Convert i7300_idle_lock to raw spinlock

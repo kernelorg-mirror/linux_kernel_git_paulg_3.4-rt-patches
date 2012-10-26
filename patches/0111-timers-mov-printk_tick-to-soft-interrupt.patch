@@ -1,4 +1,4 @@
-From d9295888de64c41c9d4ab34f0bf421d75a13aa10 Mon Sep 17 00:00:00 2001
+From 7ee9e7a780b5d669e12395494d8c7048abdcbc52 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:30 -0500
 Subject: [PATCH 111/270] timers: mov printk_tick to soft interrupt
@@ -10,10 +10,10 @@ Signed-off-by: Ingo Molnar <mingo@elte.hu>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/kernel/timer.c b/kernel/timer.c
-index 7ba0602..e069d9f 100644
+index 6c15fc6..76381cc 100644
 --- a/kernel/timer.c
 +++ b/kernel/timer.c
-@@ -1386,7 +1386,6 @@ void update_process_times(int user_tick)
+@@ -1388,7 +1388,6 @@ void update_process_times(int user_tick)
  	account_process_tick(p, user_tick);
  	run_local_timers();
  	rcu_check_callbacks(cpu, user_tick);
@@ -21,7 +21,7 @@ index 7ba0602..e069d9f 100644
  #ifdef CONFIG_IRQ_WORK
  	if (in_irq())
  		irq_work_run();
-@@ -1402,6 +1401,7 @@ static void run_timer_softirq(struct softirq_action *h)
+@@ -1404,6 +1403,7 @@ static void run_timer_softirq(struct softirq_action *h)
  {
  	struct tvec_base *base = __this_cpu_read(tvec_bases);
  

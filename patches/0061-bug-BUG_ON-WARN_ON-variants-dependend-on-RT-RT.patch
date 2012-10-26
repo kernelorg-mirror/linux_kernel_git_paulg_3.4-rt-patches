@@ -1,4 +1,4 @@
-From 77c6e4c4dcf9555d4a92fa932f8fc9f9b592bde3 Mon Sep 17 00:00:00 2001
+From 542afe18e724b719379aeddc67bedb8b857b4cc7 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:58 -0500
 Subject: [PATCH 061/270] bug: BUG_ON/WARN_ON variants dependend on RT/!RT
