@@ -1,7 +1,7 @@
 From f825ae4316c8041dfa6275262ffe52fd450a510b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 19:48:20 +0200
-Subject: [PATCH 146/270] migrate-disable-rt-variant.patch
+Subject: [PATCH 146/271] migrate-disable-rt-variant.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

@@ -1,7 +1,7 @@
 From 886f0e1a74555320104ce69f50b625fbea8d74e6 Mon Sep 17 00:00:00 2001
 From: Darren Hart <dvhltc@us.ibm.com>
 Date: Tue, 18 May 2010 14:33:07 -0700
-Subject: [PATCH 030/270] drivers: net: ehea: Make rx irq handler non-threaded
+Subject: [PATCH 030/271] drivers: net: ehea: Make rx irq handler non-threaded
  (IRQF_NO_THREAD)
 
 The underlying hardware is edge triggered but presented by XICS as level

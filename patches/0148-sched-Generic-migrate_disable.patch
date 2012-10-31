@@ -1,7 +1,7 @@
 From a1460de57cc42eba37849f2d8c43561242c2c5ad Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:14:58 +0200
-Subject: [PATCH 148/270] sched: Generic migrate_disable
+Subject: [PATCH 148/271] sched: Generic migrate_disable
 
 Make migrate_disable() be a preempt_disable() for !rt kernels. This
 allows generic code to use it but still enforces that these code

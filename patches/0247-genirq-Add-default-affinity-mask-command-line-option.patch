@@ -1,7 +1,7 @@
 From 2872c6c4622262696536dcdabb261f4332fbf18b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 25 May 2012 16:59:47 +0200
-Subject: [PATCH 247/270] genirq: Add default affinity mask command line
+Subject: [PATCH 247/271] genirq: Add default affinity mask command line
  option
 
 If we isolate CPUs, then we don't want random device interrupts on

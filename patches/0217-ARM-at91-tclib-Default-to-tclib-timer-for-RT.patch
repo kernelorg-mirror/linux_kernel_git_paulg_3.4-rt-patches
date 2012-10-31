@@ -1,7 +1,7 @@
 From bb7cbdeedbdd4f5f7c5b8254ae52c3f2aa9e49da Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 1 May 2010 18:29:35 +0200
-Subject: [PATCH 217/270] ARM: at91: tclib: Default to tclib timer for RT
+Subject: [PATCH 217/271] ARM: at91: tclib: Default to tclib timer for RT
 
 RT is not too happy about the shared timer interrupt in AT91
 devices. Default to tclib timer for RT.

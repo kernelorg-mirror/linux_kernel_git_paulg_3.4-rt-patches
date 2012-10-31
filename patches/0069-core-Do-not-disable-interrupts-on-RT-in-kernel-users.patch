@@ -1,7 +1,7 @@
 From e144d7a0e55e404aadb6199b147e7b3626ad0ea7 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 21 Jul 2009 23:06:05 +0200
-Subject: [PATCH 069/270] core: Do not disable interrupts on RT in
+Subject: [PATCH 069/271] core: Do not disable interrupts on RT in
  kernel/users.c
 
 Use the local_irq_*_nort variants to reduce latencies in RT. The code

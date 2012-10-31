@@ -1,7 +1,7 @@
 From 91fe8cafe74857428ccd34ecf587a48b2c07f7e1 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:12 -0500
-Subject: [PATCH 103/270] ipc: Make the ipc code -rt aware
+Subject: [PATCH 103/271] ipc: Make the ipc code -rt aware
 
 RT serializes the code with the (rt)spinlock but keeps preemption
 enabled. Some parts of the code need to be atomic nevertheless.

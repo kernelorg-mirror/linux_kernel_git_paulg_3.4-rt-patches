@@ -1,7 +1,7 @@
 From 34db0fdabaafd5dd83086f4019e05daf2d1afcd3 Mon Sep 17 00:00:00 2001
 From: Wu Zhangjin <wuzj@lemote.com>
 Date: Mon, 4 Jan 2010 11:33:02 +0800
-Subject: [PATCH 086/270] USB: Fix the mouse problem when copying large
+Subject: [PATCH 086/271] USB: Fix the mouse problem when copying large
  amounts of data
 
 When copying large amounts of data between the USB storage devices and

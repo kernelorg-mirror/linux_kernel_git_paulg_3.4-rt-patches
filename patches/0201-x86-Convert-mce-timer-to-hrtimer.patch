@@ -1,7 +1,7 @@
 From e8160d74c2b696b67852fd2715feefe23d0bdcad Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 13 Dec 2010 16:33:39 +0100
-Subject: [PATCH 201/270] x86: Convert mce timer to hrtimer
+Subject: [PATCH 201/271] x86: Convert mce timer to hrtimer
 
 mce_timer is started in atomic contexts of cpu bringup. This results
 in might_sleep() warnings on RT. Convert mce_timer to a hrtimer to
