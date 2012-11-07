@@ -1,7 +1,7 @@
 From 66546502709a543855d7e75e874d1ebf73b8ceff Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 16 Oct 2012 18:36:51 +0200
-Subject: [PATCH 270/271] rcu: rcutiny: Prevent RCU stall
+Subject: [PATCH 270/274] rcu: rcutiny: Prevent RCU stall
 
 rcu_read_unlock_special() checks in_serving_softirq() and leaves early
 when true. On RT this is obviously wrong as softirq processing context

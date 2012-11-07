@@ -1,7 +1,7 @@
 From 02cbd6c30c3d141163290a322b4e5977cb42ffdd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 5 Oct 2012 08:56:15 +0100
-Subject: [PATCH 267/271] sched: Better debug output for might sleep
+Subject: [PATCH 267/274] sched: Better debug output for might sleep
 
 might sleep can tell us where interrupts have been disabled, but we
 have no idea what disabled preemption. Add some debug infrastructure.

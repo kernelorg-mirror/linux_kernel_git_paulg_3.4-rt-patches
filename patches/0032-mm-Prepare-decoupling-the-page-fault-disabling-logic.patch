@@ -1,7 +1,7 @@
 From 3327783ec8c65679b05298cf987baafc46b2fccb Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:37 -0500
-Subject: [PATCH 032/271] mm: Prepare decoupling the page fault disabling
+Subject: [PATCH 032/274] mm: Prepare decoupling the page fault disabling
  logic
 
 Add a pagefault_disabled variable to task_struct to allow decoupling

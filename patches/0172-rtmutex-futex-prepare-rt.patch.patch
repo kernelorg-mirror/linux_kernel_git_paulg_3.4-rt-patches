@@ -1,7 +1,7 @@
 From e6cca9f247fcf1c27e935bd82667293e60371308 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 10 Jun 2011 11:04:15 +0200
-Subject: [PATCH 172/271] rtmutex-futex-prepare-rt.patch
+Subject: [PATCH 172/274] rtmutex-futex-prepare-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

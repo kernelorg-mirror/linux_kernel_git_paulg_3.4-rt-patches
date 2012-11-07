@@ -1,7 +1,7 @@
 From d98c2b1450d6e00af393c522b00a6b69277643ff Mon Sep 17 00:00:00 2001
 From: Mike Galbraith <mgalbraith@suse.de>
 Date: Wed, 11 Jul 2012 22:05:20 +0000
-Subject: [PATCH 257/271] fs, jbd: pull your plug when waiting for space
+Subject: [PATCH 257/274] fs, jbd: pull your plug when waiting for space
 
 With an -rt kernel, and a heavy sync IO load, tasks can jam
 up on journal locks without unplugging, which can lead to

@@ -1,7 +1,7 @@
 From 9a80e2bb94c922224f0fd595d24ca1b91e4b31c1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 9 Sep 2011 16:55:53 +0200
-Subject: [PATCH 155/271] ftrace-crap.patch
+Subject: [PATCH 155/274] ftrace-crap.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

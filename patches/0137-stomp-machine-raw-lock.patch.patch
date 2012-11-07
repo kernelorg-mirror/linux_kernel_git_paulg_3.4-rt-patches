@@ -1,7 +1,7 @@
 From 7fce427922b6e1771401a4b00cae1bf435c005c3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 11:01:51 +0200
-Subject: [PATCH 137/271] stomp-machine-raw-lock.patch
+Subject: [PATCH 137/274] stomp-machine-raw-lock.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

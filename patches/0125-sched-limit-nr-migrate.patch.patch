@@ -1,7 +1,7 @@
 From 73816824eff0870c2a767dbb37f2954689d14c8d Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 6 Jun 2011 12:12:51 +0200
-Subject: [PATCH 125/271] sched-limit-nr-migrate.patch
+Subject: [PATCH 125/274] sched-limit-nr-migrate.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

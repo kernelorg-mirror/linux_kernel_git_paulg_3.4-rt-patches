@@ -1,7 +1,7 @@
 From e9114ec7b7d0635be27b37f57800907219440c62 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 13:56:50 -0400
-Subject: [PATCH 156/271] ring-buffer: Convert reader_lock from raw_spin_lock
+Subject: [PATCH 156/274] ring-buffer: Convert reader_lock from raw_spin_lock
  into spin_lock
 
 The reader_lock is mostly taken in normal context with interrupts enabled.

@@ -1,7 +1,7 @@
 From a4963409c2d38a71529926eb5fd05a2fb7ab9710 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Tue, 19 Jul 2011 14:03:41 +0100
-Subject: [PATCH 054/271] latency-hist.patch
+Subject: [PATCH 054/274] latency-hist.patch
 
 This patch provides a recording mechanism to store data of potential
 sources of system latencies. The recordings separately determine the

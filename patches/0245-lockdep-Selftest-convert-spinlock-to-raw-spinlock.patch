@@ -1,7 +1,7 @@
 From db328862c91d45e7a94de75f4e69fd476e682e71 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Mon, 16 Apr 2012 15:01:55 +0800
-Subject: [PATCH 245/271] lockdep: Selftest: convert spinlock to raw spinlock
+Subject: [PATCH 245/274] lockdep: Selftest: convert spinlock to raw spinlock
 
 spinlock is sleepable on -rt and can not be used in
 interrupt context.

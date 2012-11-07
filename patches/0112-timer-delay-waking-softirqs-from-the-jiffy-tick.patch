@@ -1,7 +1,7 @@
 From 8532806b28af215f8f6e83a81f30e4f22a3401a1 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Fri, 21 Aug 2009 11:56:45 +0200
-Subject: [PATCH 112/271] timer: delay waking softirqs from the jiffy tick
+Subject: [PATCH 112/274] timer: delay waking softirqs from the jiffy tick
 
 People were complaining about broken balancing with the recent -rt
 series.

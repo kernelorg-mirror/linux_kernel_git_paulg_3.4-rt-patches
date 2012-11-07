@@ -1,7 +1,7 @@
 From 5b33f0af4020fbea46b1e729df4848c2bf7c62f9 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 3 Jul 2009 08:44:26 -0500
-Subject: [PATCH 071/271] usb: Use local_irq_*_nort() variants
+Subject: [PATCH 071/274] usb: Use local_irq_*_nort() variants
 
 [ tglx: Now that irqf_disabled is dead we should kill that ]
 

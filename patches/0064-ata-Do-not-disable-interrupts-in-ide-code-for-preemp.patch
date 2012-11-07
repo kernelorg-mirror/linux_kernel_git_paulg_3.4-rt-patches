@@ -1,7 +1,7 @@
 From abb0990525616197741e959a530786df295d39c7 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 3 Jul 2009 08:44:29 -0500
-Subject: [PATCH 064/271] ata: Do not disable interrupts in ide code for
+Subject: [PATCH 064/274] ata: Do not disable interrupts in ide code for
  preempt-rt
 
 Use the local_irq_*_nort variants.

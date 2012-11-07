@@ -1,7 +1,7 @@
 From f0633269469cbc8ba04953f51772b6f6cfa10b8f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 26 Sep 2012 16:20:00 +0200
-Subject: [PATCH 264/271] mm: slab: Fix potential deadlock
+Subject: [PATCH 264/274] mm: slab: Fix potential deadlock
 
  =============================================
 [ INFO: possible recursive locking detected ]

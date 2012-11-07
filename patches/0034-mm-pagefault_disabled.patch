@@ -1,7 +1,7 @@
 From 7e843a84b92978d60e163382faef5b29b4cfa1bc Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Thu, 11 Aug 2011 15:31:31 +0200
-Subject: [PATCH 034/271] mm: pagefault_disabled()
+Subject: [PATCH 034/274] mm: pagefault_disabled()
 
 Wrap the test for pagefault_disabled() into a helper, this allows us
 to remove the need for current->pagefault_disabled on !-rt kernels.

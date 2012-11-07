@@ -1,7 +1,7 @@
 From a4ec42cedfd36b00d76d4328c959daafd6f95653 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 13 Jul 2011 11:03:16 +0200
-Subject: [PATCH 209/271] jump-label-rt.patch
+Subject: [PATCH 209/274] jump-label-rt.patch
 
 Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
 ---

@@ -1,7 +1,7 @@
 From 84c1930561c168edad712795b52e5bf3194004fa Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:19 +0000
-Subject: [PATCH 255/271] Latency histograms: Detect another yet overlooked
+Subject: [PATCH 255/274] Latency histograms: Detect another yet overlooked
  sharedprio condition
 
 While waiting for an RT process to be woken up, the previous process may

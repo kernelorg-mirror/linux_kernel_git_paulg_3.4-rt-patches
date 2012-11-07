@@ -1,7 +1,7 @@
 From 892d3a98ee3ee2fe4ab5525953911f026a3390fd Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Thu, 28 Jul 2011 10:43:51 +0200
-Subject: [PATCH 223/271] mm, rt: kmap_atomic scheduling
+Subject: [PATCH 223/274] mm, rt: kmap_atomic scheduling
 
 In fact, with migrate_disable() existing one could play games with
 kmap_atomic. You could save/restore the kmap_atomic slots on context

@@ -1,7 +1,7 @@
 From 010721e84d884e1e9760d9d1ae0e34843f411da3 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 13:15:20 +0200
-Subject: [PATCH 017/271] arm: Allow forced irq threading
+Subject: [PATCH 017/274] arm: Allow forced irq threading
 
 All timer interrupts and the perf interrupt are marked NO_THREAD, so
 its safe to allow forced interrupt threading.

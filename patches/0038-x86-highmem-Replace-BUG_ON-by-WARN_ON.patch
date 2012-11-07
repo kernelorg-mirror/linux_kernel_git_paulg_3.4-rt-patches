@@ -1,7 +1,7 @@
 From 9c3114ff391b480da23daad4117b916154c18d74 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:25 -0500
-Subject: [PATCH 038/271] x86: highmem: Replace BUG_ON by WARN_ON
+Subject: [PATCH 038/274] x86: highmem: Replace BUG_ON by WARN_ON
 
 The machine might survive that problem and be at least in a state
 which allows us to get more information about the problem.
