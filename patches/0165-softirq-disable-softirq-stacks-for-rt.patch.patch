@@ -1,4 +1,4 @@
-From e1c55bb44823297e26c7f283adc1b4745f05c171 Mon Sep 17 00:00:00 2001
+From a2416850128e439016008dffc94a60ca18590faf Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 13:59:17 +0200
 Subject: [PATCH 165/274] softirq-disable-softirq-stacks-for-rt.patch
@@ -117,7 +117,7 @@ index dff2c3d..618d4c2 100644
  #ifdef CONFIG_HOTPLUG_CPU
  void fixup_irqs(void)
 diff --git a/arch/x86/kernel/entry_64.S b/arch/x86/kernel/entry_64.S
-index cdc79b5..1bfb07b 100644
+index bd6f592..533a22b 100644
 --- a/arch/x86/kernel/entry_64.S
 +++ b/arch/x86/kernel/entry_64.S
 @@ -1240,6 +1240,7 @@ ENTRY(kernel_execve)

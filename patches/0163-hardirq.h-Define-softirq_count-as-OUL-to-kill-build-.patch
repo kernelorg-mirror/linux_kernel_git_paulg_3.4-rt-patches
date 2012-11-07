@@ -1,4 +1,4 @@
-From a8379c50f0fe88f5ed0a76c077e3e90e18d50b63 Mon Sep 17 00:00:00 2001
+From 1a8a45b71a364d737ffab0bcc8cdc65f1a0ea59f Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Thu, 13 Oct 2011 17:19:09 +0800
 Subject: [PATCH 163/274] hardirq.h: Define softirq_count() as OUL to kill

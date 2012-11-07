@@ -1,4 +1,4 @@
-From e3c5cbed1a70eb9fb6796a3754a1b214e7e56db9 Mon Sep 17 00:00:00 2001
+From 02e79baabfc62505d30303b654c926d699d97c00 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Thu, 13 Oct 2011 15:52:30 +0800
 Subject: [PATCH 118/274] hrtimer: Add missing debug_activate() aid [Was: Re:

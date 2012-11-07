@@ -1,4 +1,4 @@
-From 15143b3f372f433c1317a8abc397d39ec249c04c Mon Sep 17 00:00:00 2001
+From f729f1fce253d289a02b743ab8fc66b9be97bfa5 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Tue, 21 Jun 2011 11:22:36 +0200
 Subject: [PATCH 042/274] list-add-list-last-entry.patch

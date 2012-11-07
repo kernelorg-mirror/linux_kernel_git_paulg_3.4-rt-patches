@@ -1,4 +1,4 @@
-From decf07faad5b34a7ee4125ff2f59b300971669a3 Mon Sep 17 00:00:00 2001
+From 7bbdff2cd1f75cfb9283f1e77393b032ec2c6180 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:16 -0500
 Subject: [PATCH 067/274] input: gameport: Do not disable interrupts on

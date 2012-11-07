@@ -1,4 +1,4 @@
-From 436d23a6b5993082a49790bc1e7818c20c32ff39 Mon Sep 17 00:00:00 2001
+From 178b81574dd48edb1b4acff2ba3a7a69b2cf3487 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 16 Jul 2011 16:27:13 +0200
 Subject: [PATCH 009/274] arm-enable-interrupts-in-signal-code.patch

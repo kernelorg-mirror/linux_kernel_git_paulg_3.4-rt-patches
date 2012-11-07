@@ -1,4 +1,4 @@
-From ae8870cee6b497c9999e6f052be1c9e2a619f463 Mon Sep 17 00:00:00 2001
+From dacde3a59ba64dc344b74771c1580e8ed16b8785 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:27 -0500
 Subject: [PATCH 050/274] x86: Do not unmask io_apic when interrupt is in

@@ -1,4 +1,4 @@
-From 0df27cc5651d08ef506a69326b0e0e4a1b3d9038 Mon Sep 17 00:00:00 2001
+From 97c221fdcf10ff04a99ce67a1ee5f64b434e54b6 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Wed, 14 Dec 2011 13:05:54 +0100
 Subject: [PATCH 195/274] rt: Improve the serial console PASS_LIMIT

@@ -1,4 +1,4 @@
-From 87cec465d039bd5fb7172af96fbae31c2066e847 Mon Sep 17 00:00:00 2001
+From aaf0d61e03d852b38e84c0292ee3a14cce2f2eaa Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 31 May 2011 16:59:16 +0200
 Subject: [PATCH 124/274] sched-delay-put-task.patch

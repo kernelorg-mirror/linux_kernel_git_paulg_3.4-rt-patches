@@ -1,4 +1,4 @@
-From cf008badbad7a542d73c6b85011cecc3b2401df5 Mon Sep 17 00:00:00 2001
+From 65b46ac12cd7c95ea60e22ac56d3e0cabc0f585a Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Tue, 15 May 2012 13:53:56 +0800
 Subject: [PATCH 198/274] mm: Protect activate_mm() by
@@ -38,7 +38,7 @@ Cc: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/fs/exec.c b/fs/exec.c
-index 03d0f55..be896d9 100644
+index 3b9a7a3..32ad173 100644
 --- a/fs/exec.c
 +++ b/fs/exec.c
 @@ -840,12 +840,12 @@ static int exec_mmap(struct mm_struct *mm)

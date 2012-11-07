@@ -1,4 +1,4 @@
-From 4a144842354aa315cf71a450d91934accdea4d2a Mon Sep 17 00:00:00 2001
+From a14256b7d26564eb7c0f0aa362ab13854282f0d0 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 4 Jul 2011 09:48:40 +0200
 Subject: [PATCH 197/274] mm-protect-activate-switch-mm.patch
@@ -10,7 +10,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  2 files changed, 4 insertions(+)
 
 diff --git a/fs/exec.c b/fs/exec.c
-index 126e01c..03d0f55 100644
+index 6c4791d..3b9a7a3 100644
 --- a/fs/exec.c
 +++ b/fs/exec.c
 @@ -840,10 +840,12 @@ static int exec_mmap(struct mm_struct *mm)

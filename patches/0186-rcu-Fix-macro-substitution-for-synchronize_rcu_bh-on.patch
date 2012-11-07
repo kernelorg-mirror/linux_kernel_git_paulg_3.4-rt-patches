@@ -1,4 +1,4 @@
-From 42df659f8ed33c6be1e7aba33605f495956955cf Mon Sep 17 00:00:00 2001
+From 437e734959cb63b49813fd88718851b38e6163b1 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 14 Nov 2011 02:44:42 +0100
 Subject: [PATCH 186/274] rcu: Fix macro substitution for synchronize_rcu_bh()

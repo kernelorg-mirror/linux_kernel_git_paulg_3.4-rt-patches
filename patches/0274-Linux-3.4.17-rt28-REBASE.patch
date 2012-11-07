@@ -1,19 +1,19 @@
-From bac193cf452c787d519bdeb08c986662e75049dd Mon Sep 17 00:00:00 2001
+From f8ad4deef6011ab4df27e8f6a45199766a85b4a6 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Fri, 2 Nov 2012 21:29:47 -0400
-Subject: [PATCH 274/274] Linux 3.4.15-rt26 REBASE
+Subject: [PATCH 274/274] Linux 3.4.17-rt28 REBASE
 
 ---
  localversion-rt |    2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/localversion-rt b/localversion-rt
-index 700c857..2e9afd4 100644
+index 700c857..5a64c9c 100644
 --- a/localversion-rt
 +++ b/localversion-rt
 @@ -1 +1 @@
 --rt8
-+-rt26
++-rt28
 -- 
 1.7.10.4
 

@@ -1,4 +1,4 @@
-From 3d12ba46098f83b4e4f9268e85b2f6ec18ed8f41 Mon Sep 17 00:00:00 2001
+From 6c1b59ccda5e56dea1fe53885fc61fe9adb8aa8e Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 4 Oct 2012 11:02:04 -0400
 Subject: [PATCH 263/274] softirq: Init softirq local lock after per cpu
@@ -115,7 +115,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/init/main.c b/init/main.c
-index f07f2b0..cee1a91 100644
+index 2da55e5..6f45942 100644
 --- a/init/main.c
 +++ b/init/main.c
 @@ -490,7 +490,6 @@ asmlinkage void __init start_kernel(void)

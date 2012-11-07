@@ -1,4 +1,4 @@
-From 69b840284cd5c41a2e46747709a57a7f24128942 Mon Sep 17 00:00:00 2001
+From ec1556adc6f68c624a310daebf0b5f230a62deed Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 15:57:18 +0200
 Subject: [PATCH 161/274] softirq-local-lock.patch
@@ -100,7 +100,7 @@ index 5278106..afc920b 100644
  };
  
 diff --git a/init/main.c b/init/main.c
-index 7896ec9..f07f2b0 100644
+index f8519b2..2da55e5 100644
 --- a/init/main.c
 +++ b/init/main.c
 @@ -490,6 +490,7 @@ asmlinkage void __init start_kernel(void)

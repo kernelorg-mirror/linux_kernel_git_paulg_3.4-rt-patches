@@ -1,4 +1,4 @@
-From a0fbf8e12077359bad0ca4d8683cb55205566eaa Mon Sep 17 00:00:00 2001
+From 99e92a0853e3ec26db992c55faf5899dc3df0788 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 10 Jun 2011 11:21:25 +0200
 Subject: [PATCH 174/274] rt-mutex-add-sleeping-spinlocks-support.patch

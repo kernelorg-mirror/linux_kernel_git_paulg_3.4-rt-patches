@@ -1,4 +1,4 @@
-From 4d81e34a91db2dad1649f04b8a31833d1cd9ad4d Mon Sep 17 00:00:00 2001
+From d0688dd582a2593137e5cd78210bc508c770b450 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 13 Nov 2011 17:17:09 +0100
 Subject: [PATCH 237/274] softirq: Check preemption after reenabling
@@ -102,7 +102,7 @@ index 5af46d0..5e71285 100644
  #endif /* CONFIG_PREEMPT_COUNT */
  
 diff --git a/net/core/dev.c b/net/core/dev.c
-index dc30a21..b63fa26 100644
+index 9808893..7a150ab 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -1823,6 +1823,7 @@ static inline void __netif_reschedule(struct Qdisc *q)
@@ -129,7 +129,7 @@ index dc30a21..b63fa26 100644
  
  	atomic_long_inc(&skb->dev->rx_dropped);
  	kfree_skb(skb);
-@@ -3710,6 +3713,7 @@ static void net_rps_action_and_irq_enable(struct softnet_data *sd)
+@@ -3713,6 +3716,7 @@ static void net_rps_action_and_irq_enable(struct softnet_data *sd)
  	} else
  #endif
  		local_irq_enable();
@@ -137,7 +137,7 @@ index dc30a21..b63fa26 100644
  }
  
  static int process_backlog(struct napi_struct *napi, int quota)
-@@ -3782,6 +3786,7 @@ void __napi_schedule(struct napi_struct *n)
+@@ -3785,6 +3789,7 @@ void __napi_schedule(struct napi_struct *n)
  	local_irq_save(flags);
  	____napi_schedule(&__get_cpu_var(softnet_data), n);
  	local_irq_restore(flags);
@@ -145,7 +145,7 @@ index dc30a21..b63fa26 100644
  }
  EXPORT_SYMBOL(__napi_schedule);
  
-@@ -6286,6 +6291,7 @@ static int dev_cpu_callback(struct notifier_block *nfb,
+@@ -6289,6 +6294,7 @@ static int dev_cpu_callback(struct notifier_block *nfb,
  
  	raise_softirq_irqoff(NET_TX_SOFTIRQ);
  	local_irq_enable();

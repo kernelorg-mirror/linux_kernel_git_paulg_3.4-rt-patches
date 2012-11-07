@@ -1,4 +1,4 @@
-From 610ed249a85ce024042516a011baa6df058129a3 Mon Sep 17 00:00:00 2001
+From 7ec6a603004e9a0caa3f5efe8831e9c4f5023f61 Mon Sep 17 00:00:00 2001
 From: John Stultz <johnstul@us.ibm.com>
 Date: Fri, 3 Jul 2009 08:29:58 -0500
 Subject: [PATCH 121/274] posix-timers: thread posix-cpu-timers on -rt
@@ -58,7 +58,7 @@ index ad5215c..1a27681 100644
  /* process credentials */
  	const struct cred __rcu *real_cred; /* objective and real subjective task
 diff --git a/init/main.c b/init/main.c
-index b08c5f7..7896ec9 100644
+index c2178d2..f8519b2 100644
 --- a/init/main.c
 +++ b/init/main.c
 @@ -68,6 +68,7 @@
