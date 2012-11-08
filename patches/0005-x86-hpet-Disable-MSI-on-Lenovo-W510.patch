@@ -1,4 +1,4 @@
-From 075543aa8656c0141f03bfc80b2a68fe4ca4cdac Mon Sep 17 00:00:00 2001
+From 50a5f58b7c035deb566625a51d7f788a1bffa949 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 30 Sep 2011 20:03:37 +0200
 Subject: [PATCH 005/274] x86: hpet: Disable MSI on Lenovo W510

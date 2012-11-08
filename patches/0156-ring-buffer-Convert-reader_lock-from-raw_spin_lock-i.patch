@@ -1,4 +1,4 @@
-From 4f227b1a788a2f82647184d89147c820536bc36d Mon Sep 17 00:00:00 2001
+From 49faa78d76aac9ae7cee16e09f7e2f6e0bbaa455 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Tue, 27 Sep 2011 13:56:50 -0400
 Subject: [PATCH 156/274] ring-buffer: Convert reader_lock from raw_spin_lock

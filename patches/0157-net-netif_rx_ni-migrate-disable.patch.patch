@@ -1,4 +1,4 @@
-From 2e70af56ff471c2d29d9184f266bde671cd14cdd Mon Sep 17 00:00:00 2001
+From f590e517280bb2167688ab0af025f93e3eb0d476 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 16:29:27 +0200
 Subject: [PATCH 157/274] net-netif_rx_ni-migrate-disable.patch

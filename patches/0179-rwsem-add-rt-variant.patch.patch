@@ -1,4 +1,4 @@
-From 2e199a153743efe2501f7c00b53b13fdc8a3dbc4 Mon Sep 17 00:00:00 2001
+From 0348bdef6c2fea2c5d5e52ba46eee6d8172a8291 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 29 Jun 2011 21:02:53 +0200
 Subject: [PATCH 179/274] rwsem-add-rt-variant.patch

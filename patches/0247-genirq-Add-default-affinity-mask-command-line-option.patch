@@ -1,4 +1,4 @@
-From ed4e1c35da7806f22d15b5a1d76eab9909969ff2 Mon Sep 17 00:00:00 2001
+From a1a865bbe5a14c6700e419babda35842e69b7322 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 25 May 2012 16:59:47 +0200
 Subject: [PATCH 247/274] genirq: Add default affinity mask command line

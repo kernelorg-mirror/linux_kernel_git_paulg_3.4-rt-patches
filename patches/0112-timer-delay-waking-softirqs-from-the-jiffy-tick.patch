@@ -1,4 +1,4 @@
-From 0a591298bea9c3e0ee7db316a61d782b9117f994 Mon Sep 17 00:00:00 2001
+From 42f0867dc7531f2f18287a15e9697587981ac810 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <peterz@infradead.org>
 Date: Fri, 21 Aug 2009 11:56:45 +0200
 Subject: [PATCH 112/274] timer: delay waking softirqs from the jiffy tick

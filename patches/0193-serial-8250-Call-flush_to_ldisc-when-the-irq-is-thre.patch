@@ -1,4 +1,4 @@
-From c8784c14ffbe6c2e1d7e65df17b9f9641498393e Mon Sep 17 00:00:00 2001
+From 80648b4e0fb103c74c95a34342f1d38b74e2b699 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:01 -0500
 Subject: [PATCH 193/274] serial: 8250: Call flush_to_ldisc when the irq is

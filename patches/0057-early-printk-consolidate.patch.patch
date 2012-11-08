@@ -1,4 +1,4 @@
-From 791b41bcd09d81e637fb2e47eae1ffafd44609d3 Mon Sep 17 00:00:00 2001
+From a7e1802fbaf9636df770f6d01d5a9b9329118bf7 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sat, 23 Jul 2011 11:04:08 +0200
 Subject: [PATCH 057/274] early-printk-consolidate.patch

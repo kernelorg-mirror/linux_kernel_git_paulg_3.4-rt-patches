@@ -1,4 +1,4 @@
-From 44e203053ebd316256109a0f6bdec6f779ec3285 Mon Sep 17 00:00:00 2001
+From 386ebfc01e41d8ba18ca3cf8b6da1ba5ab89f416 Mon Sep 17 00:00:00 2001
 From: Wu Zhangjin <wuzj@lemote.com>
 Date: Mon, 4 Jan 2010 11:33:02 +0800
 Subject: [PATCH 086/274] USB: Fix the mouse problem when copying large

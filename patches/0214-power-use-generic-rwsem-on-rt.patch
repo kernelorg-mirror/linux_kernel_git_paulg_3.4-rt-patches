@@ -1,4 +1,4 @@
-From 1c9a1cac28a8c411d7f63849a0953aa07e5bfe2f Mon Sep 17 00:00:00 2001
+From 4afc5173d0f30ecf7a26d6de79d112905864639c Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 7 Jun 2012 07:47:08 -0400
 Subject: [PATCH 214/274] power-use-generic-rwsem-on-rt

@@ -1,4 +1,4 @@
-From 2c7cb0a38daff2d0492a879a25c9351c7865cde6 Mon Sep 17 00:00:00 2001
+From 0bbce1b07e9814146048b7a0391cc850c6281379 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:45 +0800
 Subject: [PATCH 114/274] printk: Don't call printk_tick in printk_needs_cpu()

@@ -1,4 +1,4 @@
-From 644a32f8dddfa56501d92a5791f2c25b191287f1 Mon Sep 17 00:00:00 2001
+From 1ba70eca7955333b70cd0bca2937eddb39c18797 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 18 Jul 2011 17:08:34 +0200
 Subject: [PATCH 215/274] power-disable-highmem-on-rt.patch

@@ -1,4 +1,4 @@
-From cfa5a045759e3ed9a1380901563ec5a6cc9efcb4 Mon Sep 17 00:00:00 2001
+From 968c4005e5dad7306d807bd9a2998edd88324e99 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 26 Sep 2012 16:20:00 +0200
 Subject: [PATCH 264/274] mm: slab: Fix potential deadlock
