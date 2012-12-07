@@ -1,4 +1,4 @@
-From 23f09f3ff96600b87ea8e9df6aa63fbafaa6c80d Mon Sep 17 00:00:00 2001
+From c7a21ab42c624da52d0757bcdb45bc7e41027e09 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 24 Jun 2011 20:39:24 +0200
 Subject: [PATCH 107/274] workqueue-avoid-the-lock-in-cpu-dying.patch

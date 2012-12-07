@@ -1,4 +1,4 @@
-From 57efdf681fd4c5513975f5016f05d267c44f1cbf Mon Sep 17 00:00:00 2001
+From 8a9a4fb8085415c9537d6fb4eef5c7a84d7f0f47 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:27 -0500
 Subject: [PATCH 135/274] stop_machine: convert stop_machine_run() to

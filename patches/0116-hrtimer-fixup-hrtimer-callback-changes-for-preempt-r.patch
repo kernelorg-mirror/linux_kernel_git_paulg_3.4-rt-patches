@@ -1,4 +1,4 @@
-From 08f139084f0fbc8c53752220a7503a8205a87044 Mon Sep 17 00:00:00 2001
+From 3ae06c39de1b7d9647b386a1a147b03812da9dd8 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:31 -0500
 Subject: [PATCH 116/274] hrtimer: fixup hrtimer callback changes for
@@ -414,7 +414,7 @@ index d81185f..ad58d13 100644
  
  	/* Get the next period (per cpu) */
 diff --git a/kernel/watchdog.c b/kernel/watchdog.c
-index de08263..87192eb 100644
+index 79e95b4..3b2084f 100644
 --- a/kernel/watchdog.c
 +++ b/kernel/watchdog.c
 @@ -441,6 +441,7 @@ static void watchdog_prepare_cpu(int cpu)

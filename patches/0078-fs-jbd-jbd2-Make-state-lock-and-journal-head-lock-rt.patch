@@ -1,4 +1,4 @@
-From 8affb1a0a9cc005b75726c8cd1a53d1a3494c452 Mon Sep 17 00:00:00 2001
+From 0343f75e2f00ca1228bf46cffccab335a96843dd Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 18 Mar 2011 10:11:25 +0100
 Subject: [PATCH 078/274] fs: jbd/jbd2: Make state lock and journal head lock

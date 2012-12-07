@@ -1,4 +1,4 @@
-From 8fd618e0307ed69bc3f41731a39ec40e16220ff7 Mon Sep 17 00:00:00 2001
+From 47298e766a802bca93c2fffedf577ca1207b2ea7 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 14 Jul 2011 09:56:44 +0200
 Subject: [PATCH 130/274] cond-resched-softirq-fix.patch

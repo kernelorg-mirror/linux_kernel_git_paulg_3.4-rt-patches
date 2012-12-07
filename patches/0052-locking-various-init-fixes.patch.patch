@@ -1,4 +1,4 @@
-From bba0a0f1b10708f2d4a10ae2be7575eab6267dcc Mon Sep 17 00:00:00 2001
+From b2384368d103be0d063eda63731538e0837ef43e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 21:25:03 +0200
 Subject: [PATCH 052/274] locking-various-init-fixes.patch

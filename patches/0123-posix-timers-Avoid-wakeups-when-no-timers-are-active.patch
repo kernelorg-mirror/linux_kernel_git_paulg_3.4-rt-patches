@@ -1,4 +1,4 @@
-From bab16658cbd61566526676c677114e2aca78d891 Mon Sep 17 00:00:00 2001
+From 3cd0ade9d2975ee1257597bda2ba58c833785e96 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:44 -0500
 Subject: [PATCH 123/274] posix-timers: Avoid wakeups when no timers are

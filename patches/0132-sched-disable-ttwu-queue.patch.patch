@@ -1,4 +1,4 @@
-From 935a95b52a48ce77089a8273643a6c319b00efd2 Mon Sep 17 00:00:00 2001
+From f8eee3ab28f3b9c0764f9f478e0326a825ee81d5 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 13 Sep 2011 16:42:35 +0200
 Subject: [PATCH 132/274] sched-disable-ttwu-queue.patch

@@ -1,4 +1,4 @@
-From f5d935a4d70974c19d4b0ca9435d86d350d603d2 Mon Sep 17 00:00:00 2001
+From c44ba7524b9f283aba1f59aebd171fada7d7a1d3 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 14 Nov 2011 02:44:43 +0100
 Subject: [PATCH 162/274] softirq: Export in_serving_softirq()

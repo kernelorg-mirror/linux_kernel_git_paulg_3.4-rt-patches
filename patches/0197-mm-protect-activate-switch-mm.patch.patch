@@ -1,4 +1,4 @@
-From f47f5be77af6e4bb1639363f417279bbf5c4ed61 Mon Sep 17 00:00:00 2001
+From cc0ebdcaaa687a1045e1171e628d5c5ad0a8c34e Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 4 Jul 2011 09:48:40 +0200
 Subject: [PATCH 197/274] mm-protect-activate-switch-mm.patch

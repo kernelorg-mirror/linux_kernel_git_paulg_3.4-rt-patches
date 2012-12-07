@@ -1,4 +1,4 @@
-From f6d18860570423a69c4d7bd22afeae72c4910f90 Mon Sep 17 00:00:00 2001
+From 2fced8eb7fe0c6886b33e8bbc2c686ebdf37ec21 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 16 Mar 2011 14:45:31 +0100
 Subject: [PATCH 016/274] arm: Mark pmu interupt IRQF_NO_THREAD

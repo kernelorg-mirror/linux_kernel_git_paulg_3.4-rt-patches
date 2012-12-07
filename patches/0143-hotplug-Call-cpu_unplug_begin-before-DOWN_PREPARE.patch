@@ -1,4 +1,4 @@
-From d5a242fa57eedbb3cde21da26143e7f56859c475 Mon Sep 17 00:00:00 2001
+From c77d8e078354f2ff546097ca2966e1028f0598fa Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Sun, 16 Oct 2011 18:56:44 +0800
 Subject: [PATCH 143/274] hotplug: Call cpu_unplug_begin() before DOWN_PREPARE

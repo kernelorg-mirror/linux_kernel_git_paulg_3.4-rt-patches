@@ -1,4 +1,4 @@
-From e71ec2093a1d71183f0502f5b4ec3e5752bcaa00 Mon Sep 17 00:00:00 2001
+From 891e0defed697a6fa5457f30389fd856e223cce0 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:29:24 -0500
 Subject: [PATCH 029/274] drivers/net: Use disable_irq_nosync() in 8139too

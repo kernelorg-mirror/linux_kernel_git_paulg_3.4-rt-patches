@@ -1,4 +1,4 @@
-From 98fa68b4ade538a03d707efd3f235d092fd7cc2a Mon Sep 17 00:00:00 2001
+From 3406cf9d93c3449ca176186bf25a1af8cf6a3484 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Mar 2012 15:14:06 +0100
 Subject: [PATCH 012/274] timekeeping: Split xtime_lock
@@ -134,7 +134,7 @@ index 2a8766c..d81185f 100644
  	if (rcu_needs_cpu(cpu) || printk_needs_cpu(cpu) ||
  	    arch_needs_cpu(cpu)) {
 diff --git a/kernel/time/timekeeping.c b/kernel/time/timekeeping.c
-index 12843e9..f4e5eaf 100644
+index eff0b1e..1d263f5 100644
 --- a/kernel/time/timekeeping.c
 +++ b/kernel/time/timekeeping.c
 @@ -76,8 +76,9 @@ struct timekeeper {

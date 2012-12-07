@@ -1,4 +1,4 @@
-From 84342ca4cebf4b6119e8a5dfd4d4158d5706d942 Mon Sep 17 00:00:00 2001
+From 6d3cc9bd7e749db337e1e6bf8dbf2ae5985d7854 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 3 Oct 2012 17:21:53 +0100
 Subject: [PATCH 268/274] stomp_machine: Use mutex_trylock when called from

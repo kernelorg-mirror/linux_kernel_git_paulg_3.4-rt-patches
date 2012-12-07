@@ -1,4 +1,4 @@
-From 55eef0fef354e1836197af8bbc860ab4dffe6d5c Mon Sep 17 00:00:00 2001
+From 7bba0e02b4339453cc8d42bc64911976c31403d1 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 21 Sep 2011 19:57:12 +0200
 Subject: [PATCH 015/274] signal-revert-ptrace-preempt-magic.patch

@@ -1,4 +1,4 @@
-From 0c76cc9abf97eb9da3ac74ff5dc54e7a0a46fed8 Mon Sep 17 00:00:00 2001
+From 1d937348e827066239787bef7bec92ccf972a9e9 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 2 Aug 2012 18:56:52 -0400
 Subject: [PATCH 261/274] time/rt: Fix up leap-second backport for RT changes
@@ -31,7 +31,7 @@ index bca6928..8b3d423 100644
  }
  
 diff --git a/kernel/time/timekeeping.c b/kernel/time/timekeeping.c
-index f4e5eaf..cadbe23 100644
+index 1d263f5..da2fe62 100644
 --- a/kernel/time/timekeeping.c
 +++ b/kernel/time/timekeeping.c
 @@ -1333,7 +1333,7 @@ ktime_t ktime_get_update_offsets(ktime_t *offs_real, ktime_t *offs_boot)

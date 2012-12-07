@@ -1,4 +1,4 @@
-From 6685a0d9968b120325f22440063a978d638a543c Mon Sep 17 00:00:00 2001
+From e68459c6f9149b30a2772fb64a1e70123b0a3e7d Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 3 Jul 2009 08:44:30 -0500
 Subject: [PATCH 111/274] timers: mov printk_tick to soft interrupt

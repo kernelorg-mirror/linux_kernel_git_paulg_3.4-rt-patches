@@ -1,4 +1,4 @@
-From 371e39b7e0a7464255a8a6be3ce1c230d8ca2c78 Mon Sep 17 00:00:00 2001
+From a4f2a8d40f02e7c5c1f6bb801619b086ba4b8290 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:19 +0000
 Subject: [PATCH 255/274] Latency histograms: Detect another yet overlooked

@@ -1,4 +1,4 @@
-From c2887e714f60c83715db81d97ea4ddecc85d2964 Mon Sep 17 00:00:00 2001
+From 02b230d365ebc187132910c8bce9d624e1e4a4c7 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:18 +0000
 Subject: [PATCH 254/274] Disable RT_GROUP_SCHED in PREEMPT_RT_FULL

@@ -1,4 +1,4 @@
-From 55a7d4efbf4c6115be63061720067b7e1fe8b41e Mon Sep 17 00:00:00 2001
+From 3ff983e6aaf1e802b678f0aeb7133fce172ed0df Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Wed, 13 Jul 2011 14:05:05 +0200
 Subject: [PATCH 211/274] x86-no-perf-irq-work-rt.patch

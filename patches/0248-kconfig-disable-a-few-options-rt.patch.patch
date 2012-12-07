@@ -1,4 +1,4 @@
-From 88d14af54052235e6db6418b89acff1fef720c66 Mon Sep 17 00:00:00 2001
+From 325d1a6c6f9f55dac17501dc0c192d7b7afbadb0 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 24 Jul 2011 12:11:43 +0200
 Subject: [PATCH 248/274] kconfig-disable-a-few-options-rt.patch

@@ -1,4 +1,4 @@
-From 2aa97d6b82e775385dd208d42f16d6220a29914a Mon Sep 17 00:00:00 2001
+From b9ce24b4856188fea82a7805b824f9d79bf4e2d9 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 21 Jul 2011 21:06:43 +0200
 Subject: [PATCH 166/274] softirq-make-fifo.patch

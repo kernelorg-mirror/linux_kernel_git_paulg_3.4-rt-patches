@@ -1,4 +1,4 @@
-From e6b3eb1da4798c55d5cd2e9f8afa899a4a1b586b Mon Sep 17 00:00:00 2001
+From 0e3fb5089fca7f0f68e9ffef823b5248edd93782 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 13 Dec 2011 21:42:19 +0100
 Subject: [PATCH 134/274] sched: ttwu: Return success when only changing the
