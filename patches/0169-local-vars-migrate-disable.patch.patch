@@ -1,4 +1,4 @@
-From 966eb5d4dfc93271ead582b419732f7d2a51f7c3 Mon Sep 17 00:00:00 2001
+From b95eedeb7526f7e89c06a5756942961ae892df81 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 20:42:16 +0200
 Subject: [PATCH 169/274] local-vars-migrate-disable.patch

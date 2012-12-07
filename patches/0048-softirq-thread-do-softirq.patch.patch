@@ -1,4 +1,4 @@
-From d6610e1f02285400634cc38444c251f192a4bb8e Mon Sep 17 00:00:00 2001
+From 019ac0c4a63b798d3744836b4dc948ea8bc9ec2b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 28 Jun 2011 15:44:15 +0200
 Subject: [PATCH 048/274] softirq-thread-do-softirq.patch
@@ -22,10 +22,10 @@ index 2aea5d2..02c3c4f 100644
  extern void softirq_init(void);
  extern void __raise_softirq_irqoff(unsigned int nr);
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 24a21f3..f66f29c 100644
+index eb858dc..aba24b6 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
-@@ -2963,7 +2963,7 @@ int netif_rx_ni(struct sk_buff *skb)
+@@ -2965,7 +2965,7 @@ int netif_rx_ni(struct sk_buff *skb)
  	preempt_disable();
  	err = netif_rx(skb);
  	if (local_softirq_pending())

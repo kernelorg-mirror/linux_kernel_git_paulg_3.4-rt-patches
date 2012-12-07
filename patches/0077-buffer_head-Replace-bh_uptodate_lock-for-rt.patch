@@ -1,4 +1,4 @@
-From a84439d170cdd96eaa8808b1d6f961ff6acc4e3d Mon Sep 17 00:00:00 2001
+From 5ae8a6649fd9d6d43cf1bd8d777094e8cbf756a4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 18 Mar 2011 09:18:52 +0100
 Subject: [PATCH 077/274] buffer_head: Replace bh_uptodate_lock for -rt

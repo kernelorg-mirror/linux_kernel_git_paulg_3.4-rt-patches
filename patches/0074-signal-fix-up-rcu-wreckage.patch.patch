@@ -1,4 +1,4 @@
-From 19f26e530991ac5cbe094fd7a8c6167817d977e9 Mon Sep 17 00:00:00 2001
+From 7d721361ef9f14e282ec2b27a9b6f6b0cc079bc4 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 22 Jul 2011 08:07:08 +0200
 Subject: [PATCH 074/274] signal-fix-up-rcu-wreckage.patch

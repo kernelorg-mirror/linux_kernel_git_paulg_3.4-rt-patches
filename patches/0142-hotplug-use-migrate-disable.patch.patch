@@ -1,4 +1,4 @@
-From 3b9d65024d8f424f81c0b5e36bb38a03924106c9 Mon Sep 17 00:00:00 2001
+From 01983f9f5b7d6b3c0430b392b672f17d802516af Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 19:35:29 +0200
 Subject: [PATCH 142/274] hotplug-use-migrate-disable.patch

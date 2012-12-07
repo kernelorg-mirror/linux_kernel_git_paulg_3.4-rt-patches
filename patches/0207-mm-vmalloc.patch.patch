@@ -1,4 +1,4 @@
-From a463e52966970c5fbf427c381f4f352e123e5e6e Mon Sep 17 00:00:00 2001
+From 3b15b85396ce8f027ac6b9a6a3789593db55f44a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 12 Jul 2011 11:39:36 +0200
 Subject: [PATCH 207/274] mm-vmalloc.patch

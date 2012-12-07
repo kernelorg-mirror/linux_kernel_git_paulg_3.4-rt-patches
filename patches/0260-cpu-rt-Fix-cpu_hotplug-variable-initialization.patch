@@ -1,4 +1,4 @@
-From 4fb0fa996e4619cca8f6e986ca80fcd677f76c2e Mon Sep 17 00:00:00 2001
+From 306de8456a536332c0c35020d882d656ae9e8eb1 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Tue, 17 Jul 2012 10:45:59 -0400
 Subject: [PATCH 260/274] cpu/rt: Fix cpu_hotplug variable initialization

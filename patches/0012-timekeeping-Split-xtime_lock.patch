@@ -1,4 +1,4 @@
-From c4b2cbc21d73cd2ac3cc240e4a92ae06248885ae Mon Sep 17 00:00:00 2001
+From 98fa68b4ade538a03d707efd3f235d092fd7cc2a Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Thu, 1 Mar 2012 15:14:06 +0100
 Subject: [PATCH 012/274] timekeeping: Split xtime_lock

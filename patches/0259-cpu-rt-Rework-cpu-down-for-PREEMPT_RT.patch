@@ -1,4 +1,4 @@
-From 57eff052a645b5054c640f28eb05d8e04def3b57 Mon Sep 17 00:00:00 2001
+From 8741f3cb64f55618acb2663d1732b1043b455b0c Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Mon, 16 Jul 2012 08:07:43 +0000
 Subject: [PATCH 259/274] cpu/rt: Rework cpu down for PREEMPT_RT
