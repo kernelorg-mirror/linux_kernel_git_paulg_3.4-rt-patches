@@ -1,4 +1,4 @@
-From 4655ed27102f7bf8dabf7a5aecf8d3004fac7519 Mon Sep 17 00:00:00 2001
+From 6e56558178e5dc7191cef274844443b8fca69042 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang0@gmail.com>
 Date: Thu, 28 Jul 2011 11:16:00 +0800
 Subject: [PATCH 140/274] hotplug: Reread hotplug_pcp on pin_current_cpu()

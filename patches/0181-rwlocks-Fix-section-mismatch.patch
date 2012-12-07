@@ -1,4 +1,4 @@
-From 778f39d8104b7f69acb241f6271e735391896d5a Mon Sep 17 00:00:00 2001
+From 3ce9e87ecf840eb02aa757005e7f117af78b6037 Mon Sep 17 00:00:00 2001
 From: John Kacur <jkacur@redhat.com>
 Date: Mon, 19 Sep 2011 11:09:27 +0200
 Subject: [PATCH 181/274] rwlocks: Fix section mismatch

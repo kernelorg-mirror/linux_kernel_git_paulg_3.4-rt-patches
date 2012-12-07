@@ -1,4 +1,4 @@
-From baff76996d55f21ebbdc6d154bab61dcd19c382f Mon Sep 17 00:00:00 2001
+From 88dc3c8373806897a64efe6dc1299f3c61c6687a Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Wed, 11 Jul 2012 22:05:18 +0000
 Subject: [PATCH 253/274] Latency histograms: Adjust timer, if already elapsed

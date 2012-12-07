@@ -1,4 +1,4 @@
-From 223a5ae82db92867aad05c080175cdaa7d87806d Mon Sep 17 00:00:00 2001
+From af7e9151301882ade9299c28c51598b903e1cd88 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 16 Oct 2012 18:36:51 +0200
 Subject: [PATCH 270/274] rcu: rcutiny: Prevent RCU stall

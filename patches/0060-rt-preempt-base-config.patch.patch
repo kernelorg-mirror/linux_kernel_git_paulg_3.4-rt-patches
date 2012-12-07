@@ -1,4 +1,4 @@
-From 166a49b1fc96f3406dbba183f1d38736581d60bd Mon Sep 17 00:00:00 2001
+From a529f445e75dd4de864a7e5ab063984698eed803 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Fri, 17 Jun 2011 12:39:57 +0200
 Subject: [PATCH 060/274] rt-preempt-base-config.patch

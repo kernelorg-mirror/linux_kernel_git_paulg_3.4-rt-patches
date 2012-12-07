@@ -1,4 +1,4 @@
-From 2b185892b1e9b1a2e3ff601f78c5f65ad39ca9ac Mon Sep 17 00:00:00 2001
+From 5c793d82d5e7e5f4d2cb45e26c5eacfbe3b64122 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 1 Mar 2012 13:55:32 -0500
 Subject: [PATCH 233/274] ring-buffer/rt: Check for irqs disabled before

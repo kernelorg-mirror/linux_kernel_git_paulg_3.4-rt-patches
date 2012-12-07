@@ -1,4 +1,4 @@
-From f4afe5baa5980f5efc17a0382b9759b00dab282a Mon Sep 17 00:00:00 2001
+From fcdd70373600ed3c7045549d7a353df920217dd2 Mon Sep 17 00:00:00 2001
 From: Arnaldo Carvalho de Melo <acme@redhat.com>
 Date: Fri, 3 Jul 2009 08:30:00 -0500
 Subject: [PATCH 122/274] posix-timers: Shorten posix_cpu_timers/<CPU> kernel

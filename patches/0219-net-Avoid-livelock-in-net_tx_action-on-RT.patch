@@ -1,4 +1,4 @@
-From abfbd1eaad572a7d1126b05c396af07f212280ae Mon Sep 17 00:00:00 2001
+From 34ca0e14a800b38237ee61f5a8c986b8f7cea06c Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <srostedt@redhat.com>
 Date: Thu, 6 Oct 2011 10:48:39 -0400
 Subject: [PATCH 219/274] net: Avoid livelock in net_tx_action() on RT
@@ -43,7 +43,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 31 insertions(+), 1 deletion(-)
 
 diff --git a/net/core/dev.c b/net/core/dev.c
-index fceda8f..9808893 100644
+index 4c2c8b3..96d3928 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -2970,6 +2970,36 @@ int netif_rx_ni(struct sk_buff *skb)

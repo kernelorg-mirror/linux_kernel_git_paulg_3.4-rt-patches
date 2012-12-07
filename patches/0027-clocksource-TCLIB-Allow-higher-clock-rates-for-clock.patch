@@ -1,4 +1,4 @@
-From fb44782d30d19432d785a0227a5681fc7c825d68 Mon Sep 17 00:00:00 2001
+From d9ce70cbbd0b5e60b90b28421526075b76286605 Mon Sep 17 00:00:00 2001
 From: Benedikt Spranger <b.spranger@linutronix.de>
 Date: Mon, 8 Mar 2010 18:57:04 +0100
 Subject: [PATCH 027/274] clocksource: TCLIB: Allow higher clock rates for

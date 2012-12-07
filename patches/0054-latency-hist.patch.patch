@@ -1,4 +1,4 @@
-From 28720e807be10d6ab2087804b63d6e43c0acaa56 Mon Sep 17 00:00:00 2001
+From 68407d26efde48c2e69cda73d165cba82a63f2e1 Mon Sep 17 00:00:00 2001
 From: Carsten Emde <C.Emde@osadl.org>
 Date: Tue, 19 Jul 2011 14:03:41 +0100
 Subject: [PATCH 054/274] latency-hist.patch

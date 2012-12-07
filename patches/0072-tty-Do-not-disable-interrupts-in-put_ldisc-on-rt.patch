@@ -1,4 +1,4 @@
-From 121023cf6c6301322c2c685738eb3fe17e192847 Mon Sep 17 00:00:00 2001
+From 8a699a5ca4b61456f0b3f067e0c3e42599443793 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Mon, 17 Aug 2009 19:49:19 +0200
 Subject: [PATCH 072/274] tty: Do not disable interrupts in put_ldisc on -rt

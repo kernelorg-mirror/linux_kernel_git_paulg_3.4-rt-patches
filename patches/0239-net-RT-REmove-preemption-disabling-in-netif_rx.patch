@@ -1,4 +1,4 @@
-From e8bb071a250d190502ac0fb1fc5063e1f9b13f87 Mon Sep 17 00:00:00 2001
+From 3cc482586d25744ef94a6d908b3eb789f82a3c3d Mon Sep 17 00:00:00 2001
 From: Priyanka Jain <Priyanka.Jain@freescale.com>
 Date: Thu, 17 May 2012 09:35:11 +0530
 Subject: [PATCH 239/274] net,RT:REmove preemption disabling in netif_rx()
@@ -35,7 +35,7 @@ Signed-off-by: Thomas Gleixner <tglx@linutronix.de>
  1 file changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 7a150ab..f5e1c79 100644
+index 7edea2b..31b006a 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -2937,7 +2937,7 @@ int netif_rx(struct sk_buff *skb)

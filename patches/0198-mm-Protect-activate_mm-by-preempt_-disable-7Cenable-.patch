@@ -1,4 +1,4 @@
-From dc0231cb1eb5ca4ee706c8847a7c34dc97e0cd08 Mon Sep 17 00:00:00 2001
+From 2210165f6942f730c2d9c393b66d4444b142ad31 Mon Sep 17 00:00:00 2001
 From: Yong Zhang <yong.zhang@windriver.com>
 Date: Tue, 15 May 2012 13:53:56 +0800
 Subject: [PATCH 198/274] mm: Protect activate_mm() by

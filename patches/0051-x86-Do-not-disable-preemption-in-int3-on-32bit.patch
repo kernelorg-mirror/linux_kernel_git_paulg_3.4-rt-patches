@@ -1,4 +1,4 @@
-From 2bbef270b62479e77baf4525f37f323f4398f97c Mon Sep 17 00:00:00 2001
+From 4bef4d5c6f7cf5d175de49ee771ddf9004ec6420 Mon Sep 17 00:00:00 2001
 From: Steven Rostedt <rostedt@goodmis.org>
 Date: Thu, 7 Jun 2012 07:46:49 -0400
 Subject: [PATCH 051/274] x86: Do not disable preemption in int3 on 32bit

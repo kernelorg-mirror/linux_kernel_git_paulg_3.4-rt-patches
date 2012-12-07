@@ -1,4 +1,4 @@
-From 65b83ddde370dda63bc32c06d8851f61d9a4f452 Mon Sep 17 00:00:00 2001
+From 6928f80895a74fb1f626e48720bc1a96651b4016 Mon Sep 17 00:00:00 2001
 From: Peter Zijlstra <a.p.zijlstra@chello.nl>
 Date: Fri, 12 Aug 2011 17:39:54 +0200
 Subject: [PATCH 117/274] hrtimer: Don't call the timer handler from

@@ -1,4 +1,4 @@
-From 0bf4c30ece289c362c9fe9085ad5a54e586bfd4d Mon Sep 17 00:00:00 2001
+From 8cf9c88f41429c5f7cf8c8d50f65cd8d3ba4900b Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Tue, 12 Jul 2011 15:38:34 +0200
 Subject: [PATCH 210/274] skbufhead-raw-lock.patch
@@ -48,7 +48,7 @@ index c1bae8d..2249b11 100644
  		struct lock_class_key *class)
  {
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 11b785f..fceda8f 100644
+index 4e351c8..4c2c8b3 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -220,14 +220,14 @@ static inline struct hlist_head *dev_index_hash(struct net *net, int ifindex)

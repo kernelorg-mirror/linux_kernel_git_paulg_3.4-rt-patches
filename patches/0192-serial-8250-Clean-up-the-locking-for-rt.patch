@@ -1,4 +1,4 @@
-From 05e929d294ed8115df809409dd35bfeb58d9bd51 Mon Sep 17 00:00:00 2001
+From 4a508e5ae7d68a4edef567a01d5ccc43489d64f9 Mon Sep 17 00:00:00 2001
 From: Ingo Molnar <mingo@elte.hu>
 Date: Fri, 3 Jul 2009 08:30:01 -0500
 Subject: [PATCH 192/274] serial: 8250: Clean up the locking for -rt

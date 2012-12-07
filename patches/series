@@ -271,4 +271,4 @@
 0271-hrtimer-Raise-softirq-if-hrtimer-irq-stalled.patch
 0272-rcu-Disable-RCU_FAST_NO_HZ-on-RT.patch
 0273-net-netfilter-Serialize-xt_write_recseq-sections-on-.patch
-0274-Linux-3.4.18-rt29-REBASE.patch
+0274-Linux-3.4.19-rt30-REBASE.patch

@@ -1,4 +1,4 @@
-From d4ed7e1bd84194afad1ab650bb8b3e2c3d780388 Mon Sep 17 00:00:00 2001
+From 3a65fdfe1323f195e26f2da8e50e4a24bf975c7f Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 17 Jul 2011 22:51:33 +0200
 Subject: [PATCH 131/274] cond-resched-lock-rt-tweak.patch

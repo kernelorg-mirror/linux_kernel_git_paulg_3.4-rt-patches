@@ -1,4 +1,4 @@
-From d600d6ef9e87fb49cfaafaff1c6276d50e5877f8 Mon Sep 17 00:00:00 2001
+From fa384155a1d8d76696e23202bcfc7e78f0c30a00 Mon Sep 17 00:00:00 2001
 From: Thomas Gleixner <tglx@linutronix.de>
 Date: Sun, 13 Nov 2011 17:17:09 +0100
 Subject: [PATCH 237/274] softirq: Check preemption after reenabling
@@ -102,7 +102,7 @@ index 5af46d0..5e71285 100644
  #endif /* CONFIG_PREEMPT_COUNT */
  
 diff --git a/net/core/dev.c b/net/core/dev.c
-index 9808893..7a150ab 100644
+index 96d3928..7edea2b 100644
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -1823,6 +1823,7 @@ static inline void __netif_reschedule(struct Qdisc *q)
